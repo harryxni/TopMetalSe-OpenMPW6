@@ -1,4 +1,4 @@
-v {xschem version=3.4.0 file_version=1.2
+v {xschem version=3.4.5 file_version=1.2
 }
 G {}
 K {}
@@ -10,17 +10,18 @@ lab=VDD}
 N 180 -250 220 -250 {
 lab=GND}
 N 520 -270 550 -270 {
-lab=#net1}
+lab=OUT_IB
+}
 N 520 -250 620 -250 {
-lab=#net2}
+lab=NB1}
 N 660 -230 690 -230 {
 lab=#net3}
 N 660 -210 760 -210 {
 lab=#net4}
 N 520 -210 660 -210 {
-lab=#net4}
+lab=NB2}
 N 520 -190 830 -190 {
-lab=#net5}
+lab=AMP_IB}
 N 550 -410 550 -390 {
 lab=OUT_DAC}
 N 620 -440 620 -370 {
@@ -50,7 +51,7 @@ lab=SF_DAC}
 N 350 -510 350 -490 {
 lab=AMP_DAC}
 N 520 -230 660 -230 {
-lab=#net3}
+lab=SF_IB}
 C {devices/code.sym} -60 100 0 0 {name=STIMULI1 
 only_toplevel=true
 place=end

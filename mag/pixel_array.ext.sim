@@ -1,0 +1,2886 @@
+| units: 500000 tech: sky130A format: MIT
+x pixel_0/GND.t14 pixel_0/GND.t16 pixel_0/GND.t17 pixel_0/GND.t15 d=140000,1500 l=400 w=400 x=2320 y=161 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/VDD.t0 pixel_0/VDD.t2 pixel_0/VDD.t3 pixel_0/VDD.t1 d=11700,440 l=130 w=130 x=230 y=2361 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/VBIAS.t0 pixel_0/a_4120_n750# pixel_0/a_4120_n520# pixel_0/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=320 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_4600_n810# pixel_0/GND.t5 pixel_0/test_net.t0 pixel_0/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=2330 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/SF_IB.t0 pixel_0/test_net.t1 pixel_0/VDD.t15 pixel_0/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=2630 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/a_4350_10# pixel_0/VDD.t9 pixel_0/a_5460_10# pixel_0/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=1260 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/VBIAS.t1 pixel_0/a_3860_n1150# pixel_0/a_3860_n520# pixel_0/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=60 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_4120_n520# pixel_0/a_4600_n810# pixel_0/VDD.t5 pixel_0/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=800 y=1991 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_3860_n520# pixel_0/a_3860_n520# pixel_0/a_4350_10# pixel_0/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=150 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/AMP_IN.t1 pixel_0/a_4050_n2590# pixel_0/a_4120_n750# pixel_0/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=330 y=481 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/GND.t10 pixel_0/GND.t12 pixel_0/GND.t13 pixel_0/GND.t11 d=124775,1430 l=670 w=400 x=1450 y=831 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_3860_n520# pixel_0/a_5460_10# pixel_0/a_4120_n520# pixel_0/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=1730 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/NB1.t0 pixel_0/a_4050_n2590# pixel_0/GND.t20 pixel_0/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=320 y=111 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/ROW_SEL.t0 pixel_0/PIX_OUT.t0 pixel_0/a_5750_n920# pixel_0/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=1950 y=1581 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/VREF.t0 pixel_0/a_3860_n1150# pixel_0/a_4050_n2590# pixel_0/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=220 y=481 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/NB2.t0 pixel_0/GND.t2 pixel_0/a_4600_n810# pixel_0/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=800 y=1661 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/AMP_IN.t2 pixel_0/a_4600_n810# s=233000,2320 l=400 w=400 x=1540 y=1891 sky130_fd_pr__cap_mim_m3_1
+x pixel_0/a_4350_10# pixel_0/a_4350_10# pixel_0/VDD.t7 pixel_0/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=620 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/test_net.t2 pixel_0/a_5750_n920# pixel_0/VDD.t11 pixel_0/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=1950 y=1971 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/CSA_VREF.t0 pixel_0/a_4600_n810# pixel_0/AMP_IN.t0 pixel_0/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=1220 y=2381 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/GND.t6 pixel_0/GND.t8 pixel_0/GND.t9 pixel_0/GND.t7 d=428600,3180 l=70 w=520 x=850 y=341 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/GND.t14 pixel_1/GND.t16 pixel_1/GND.t17 pixel_1/GND.t15 d=140000,1500 l=400 w=400 x=5320 y=161 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/VDD.t0 pixel_1/VDD.t2 pixel_1/VDD.t3 pixel_1/VDD.t1 d=11700,440 l=130 w=130 x=3230 y=2361 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/VBIAS.t0 pixel_1/a_4120_n750# pixel_1/a_4120_n520# pixel_1/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=3320 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_4600_n810# pixel_1/GND.t5 pixel_1/test_net.t0 pixel_1/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=5330 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/SF_IB.t0 pixel_1/test_net.t1 pixel_1/VDD.t15 pixel_1/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=5630 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/a_4350_10# pixel_1/VDD.t9 pixel_1/a_5460_10# pixel_1/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=4260 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/VBIAS.t1 pixel_1/a_3860_n1150# pixel_1/a_3860_n520# pixel_1/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=3060 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_4120_n520# pixel_1/a_4600_n810# pixel_1/VDD.t5 pixel_1/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=3800 y=1991 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_3860_n520# pixel_1/a_3860_n520# pixel_1/a_4350_10# pixel_1/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=3150 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/AMP_IN.t1 pixel_1/a_4050_n2590# pixel_1/a_4120_n750# pixel_1/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=3330 y=481 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/GND.t10 pixel_1/GND.t12 pixel_1/GND.t13 pixel_1/GND.t11 d=124775,1430 l=670 w=400 x=4450 y=831 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_3860_n520# pixel_1/a_5460_10# pixel_1/a_4120_n520# pixel_1/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=4730 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/NB1.t0 pixel_1/a_4050_n2590# pixel_1/GND.t20 pixel_1/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=3320 y=111 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/ROW_SEL.t0 pixel_1/PIX_OUT.t0 pixel_1/a_5750_n920# pixel_1/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=4950 y=1581 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/VREF.t0 pixel_1/a_3860_n1150# pixel_1/a_4050_n2590# pixel_1/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=3220 y=481 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/NB2.t0 pixel_1/GND.t2 pixel_1/a_4600_n810# pixel_1/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=3800 y=1661 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/AMP_IN.t2 pixel_1/a_4600_n810# s=233000,2320 l=400 w=400 x=4540 y=1891 sky130_fd_pr__cap_mim_m3_1
+x pixel_1/a_4350_10# pixel_1/a_4350_10# pixel_1/VDD.t7 pixel_1/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=3620 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/test_net.t2 pixel_1/a_5750_n920# pixel_1/VDD.t11 pixel_1/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=4950 y=1971 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/CSA_VREF.t0 pixel_1/a_4600_n810# pixel_1/AMP_IN.t0 pixel_1/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=4220 y=2381 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/GND.t6 pixel_1/GND.t8 pixel_1/GND.t9 pixel_1/GND.t7 d=428600,3180 l=70 w=520 x=3850 y=341 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/GND.t14 pixel_2/GND.t16 pixel_2/GND.t17 pixel_2/GND.t15 d=140000,1500 l=400 w=400 x=8320 y=161 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/VDD.t0 pixel_2/VDD.t2 pixel_2/VDD.t3 pixel_2/VDD.t1 d=11700,440 l=130 w=130 x=6230 y=2361 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/VBIAS.t0 pixel_2/a_4120_n750# pixel_2/a_4120_n520# pixel_2/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=6320 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_4600_n810# pixel_2/GND.t5 pixel_2/test_net.t0 pixel_2/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=8330 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/SF_IB.t0 pixel_2/test_net.t1 pixel_2/VDD.t15 pixel_2/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=8630 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/a_4350_10# pixel_2/VDD.t9 pixel_2/a_5460_10# pixel_2/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=7260 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/VBIAS.t1 pixel_2/a_3860_n1150# pixel_2/a_3860_n520# pixel_2/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=6060 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_4120_n520# pixel_2/a_4600_n810# pixel_2/VDD.t5 pixel_2/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=6800 y=1991 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_3860_n520# pixel_2/a_3860_n520# pixel_2/a_4350_10# pixel_2/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=6150 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/AMP_IN.t1 pixel_2/a_4050_n2590# pixel_2/a_4120_n750# pixel_2/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=6330 y=481 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/GND.t10 pixel_2/GND.t12 pixel_2/GND.t13 pixel_2/GND.t11 d=124775,1430 l=670 w=400 x=7450 y=831 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_3860_n520# pixel_2/a_5460_10# pixel_2/a_4120_n520# pixel_2/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=7730 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/NB1.t0 pixel_2/a_4050_n2590# pixel_2/GND.t20 pixel_2/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=6320 y=111 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/ROW_SEL.t0 pixel_2/PIX_OUT.t0 pixel_2/a_5750_n920# pixel_2/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=7950 y=1581 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/VREF.t0 pixel_2/a_3860_n1150# pixel_2/a_4050_n2590# pixel_2/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=6220 y=481 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/NB2.t0 pixel_2/GND.t2 pixel_2/a_4600_n810# pixel_2/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=6800 y=1661 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/AMP_IN.t2 pixel_2/a_4600_n810# s=233000,2320 l=400 w=400 x=7540 y=1891 sky130_fd_pr__cap_mim_m3_1
+x pixel_2/a_4350_10# pixel_2/a_4350_10# pixel_2/VDD.t7 pixel_2/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=6620 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/test_net.t2 pixel_2/a_5750_n920# pixel_2/VDD.t11 pixel_2/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=7950 y=1971 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/CSA_VREF.t0 pixel_2/a_4600_n810# pixel_2/AMP_IN.t0 pixel_2/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=7220 y=2381 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/GND.t6 pixel_2/GND.t8 pixel_2/GND.t9 pixel_2/GND.t7 d=428600,3180 l=70 w=520 x=6850 y=341 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/GND.t14 pixel_3/GND.t16 pixel_3/GND.t17 pixel_3/GND.t15 d=140000,1500 l=400 w=400 x=2320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/VDD.t0 pixel_3/VDD.t2 pixel_3/VDD.t3 pixel_3/VDD.t1 d=11700,440 l=130 w=130 x=230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/VBIAS.t0 pixel_3/a_4120_n750# pixel_3/a_4120_n520# pixel_3/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_4600_n810# pixel_3/GND.t5 pixel_3/test_net.t0 pixel_3/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=2330 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/SF_IB.t0 pixel_3/test_net.t1 pixel_3/VDD.t15 pixel_3/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=2630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/a_4350_10# pixel_3/VDD.t9 pixel_3/a_5460_10# pixel_3/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=1260 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/VBIAS.t1 pixel_3/a_3860_n1150# pixel_3/a_3860_n520# pixel_3/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=60 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_4120_n520# pixel_3/a_4600_n810# pixel_3/VDD.t5 pixel_3/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=800 y=-1009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_3860_n520# pixel_3/a_3860_n520# pixel_3/a_4350_10# pixel_3/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=150 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/AMP_IN.t1 pixel_3/a_4050_n2590# pixel_3/a_4120_n750# pixel_3/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/GND.t10 pixel_3/GND.t12 pixel_3/GND.t13 pixel_3/GND.t11 d=124775,1430 l=670 w=400 x=1450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_3860_n520# pixel_3/a_5460_10# pixel_3/a_4120_n520# pixel_3/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=1730 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/NB1.t0 pixel_3/a_4050_n2590# pixel_3/GND.t20 pixel_3/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/ROW_SEL.t0 pixel_3/PIX_OUT.t0 pixel_3/a_5750_n920# pixel_3/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=1950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/VREF.t0 pixel_3/a_3860_n1150# pixel_3/a_4050_n2590# pixel_3/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/NB2.t0 pixel_3/GND.t2 pixel_3/a_4600_n810# pixel_3/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/AMP_IN.t2 pixel_3/a_4600_n810# s=233000,2320 l=400 w=400 x=1540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x pixel_3/a_4350_10# pixel_3/a_4350_10# pixel_3/VDD.t7 pixel_3/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=620 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/test_net.t2 pixel_3/a_5750_n920# pixel_3/VDD.t11 pixel_3/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=1950 y=-1029 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/CSA_VREF.t0 pixel_3/a_4600_n810# pixel_3/AMP_IN.t0 pixel_3/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=1220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/GND.t6 pixel_3/GND.t8 pixel_3/GND.t9 pixel_3/GND.t7 d=428600,3180 l=70 w=520 x=850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/GND.t14 pixel_4/GND.t16 pixel_4/GND.t17 pixel_4/GND.t15 d=140000,1500 l=400 w=400 x=5320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/VDD.t0 pixel_4/VDD.t2 pixel_4/VDD.t3 pixel_4/VDD.t1 d=11700,440 l=130 w=130 x=3230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/VBIAS.t0 pixel_4/a_4120_n750# pixel_4/a_4120_n520# pixel_4/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=3320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_4600_n810# pixel_4/GND.t5 pixel_4/test_net.t0 pixel_4/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=5330 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/SF_IB.t0 pixel_4/test_net.t1 pixel_4/VDD.t15 pixel_4/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=5630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/a_4350_10# pixel_4/VDD.t9 pixel_4/a_5460_10# pixel_4/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=4260 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/VBIAS.t1 pixel_4/a_3860_n1150# pixel_4/a_3860_n520# pixel_4/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=3060 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_4120_n520# pixel_4/a_4600_n810# pixel_4/VDD.t5 pixel_4/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=3800 y=-1009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_3860_n520# pixel_4/a_3860_n520# pixel_4/a_4350_10# pixel_4/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=3150 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/AMP_IN.t1 pixel_4/a_4050_n2590# pixel_4/a_4120_n750# pixel_4/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=3330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/GND.t10 pixel_4/GND.t12 pixel_4/GND.t13 pixel_4/GND.t11 d=124775,1430 l=670 w=400 x=4450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_3860_n520# pixel_4/a_5460_10# pixel_4/a_4120_n520# pixel_4/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=4730 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/NB1.t0 pixel_4/a_4050_n2590# pixel_4/GND.t20 pixel_4/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=3320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/ROW_SEL.t0 pixel_4/PIX_OUT.t0 pixel_4/a_5750_n920# pixel_4/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=4950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/VREF.t0 pixel_4/a_3860_n1150# pixel_4/a_4050_n2590# pixel_4/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=3220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/NB2.t0 pixel_4/GND.t2 pixel_4/a_4600_n810# pixel_4/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=3800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/AMP_IN.t2 pixel_4/a_4600_n810# s=233000,2320 l=400 w=400 x=4540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x pixel_4/a_4350_10# pixel_4/a_4350_10# pixel_4/VDD.t7 pixel_4/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=3620 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/test_net.t2 pixel_4/a_5750_n920# pixel_4/VDD.t11 pixel_4/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=4950 y=-1029 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/CSA_VREF.t0 pixel_4/a_4600_n810# pixel_4/AMP_IN.t0 pixel_4/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=4220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/GND.t6 pixel_4/GND.t8 pixel_4/GND.t9 pixel_4/GND.t7 d=428600,3180 l=70 w=520 x=3850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/GND.t14 pixel_5/GND.t16 pixel_5/GND.t17 pixel_5/GND.t15 d=140000,1500 l=400 w=400 x=8320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/VDD.t0 pixel_5/VDD.t2 pixel_5/VDD.t3 pixel_5/VDD.t1 d=11700,440 l=130 w=130 x=6230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/VBIAS.t0 pixel_5/a_4120_n750# pixel_5/a_4120_n520# pixel_5/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=6320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_4600_n810# pixel_5/GND.t5 pixel_5/test_net.t0 pixel_5/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=8330 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/SF_IB.t0 pixel_5/test_net.t1 pixel_5/VDD.t15 pixel_5/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=8630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/a_4350_10# pixel_5/VDD.t9 pixel_5/a_5460_10# pixel_5/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=7260 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/VBIAS.t1 pixel_5/a_3860_n1150# pixel_5/a_3860_n520# pixel_5/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=6060 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_4120_n520# pixel_5/a_4600_n810# pixel_5/VDD.t5 pixel_5/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=6800 y=-1009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_3860_n520# pixel_5/a_3860_n520# pixel_5/a_4350_10# pixel_5/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=6150 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/AMP_IN.t1 pixel_5/a_4050_n2590# pixel_5/a_4120_n750# pixel_5/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=6330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/GND.t10 pixel_5/GND.t12 pixel_5/GND.t13 pixel_5/GND.t11 d=124775,1430 l=670 w=400 x=7450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_3860_n520# pixel_5/a_5460_10# pixel_5/a_4120_n520# pixel_5/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=7730 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/NB1.t0 pixel_5/a_4050_n2590# pixel_5/GND.t20 pixel_5/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=6320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/ROW_SEL.t0 pixel_5/PIX_OUT.t0 pixel_5/a_5750_n920# pixel_5/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=7950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/VREF.t0 pixel_5/a_3860_n1150# pixel_5/a_4050_n2590# pixel_5/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=6220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/NB2.t0 pixel_5/GND.t2 pixel_5/a_4600_n810# pixel_5/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=6800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/AMP_IN.t2 pixel_5/a_4600_n810# s=233000,2320 l=400 w=400 x=7540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x pixel_5/a_4350_10# pixel_5/a_4350_10# pixel_5/VDD.t7 pixel_5/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=6620 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/test_net.t2 pixel_5/a_5750_n920# pixel_5/VDD.t11 pixel_5/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=7950 y=-1029 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/CSA_VREF.t0 pixel_5/a_4600_n810# pixel_5/AMP_IN.t0 pixel_5/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=7220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/GND.t6 pixel_5/GND.t8 pixel_5/GND.t9 pixel_5/GND.t7 d=428600,3180 l=70 w=520 x=6850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/GND.t14 pixel_6/GND.t16 pixel_6/GND.t17 pixel_6/GND.t15 d=140000,1500 l=400 w=400 x=2320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/VDD.t0 pixel_6/VDD.t2 pixel_6/VDD.t3 pixel_6/VDD.t1 d=11700,440 l=130 w=130 x=230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/VBIAS.t0 pixel_6/a_4120_n750# pixel_6/a_4120_n520# pixel_6/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_4600_n810# pixel_6/GND.t5 pixel_6/test_net.t0 pixel_6/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=2330 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/SF_IB.t0 pixel_6/test_net.t1 pixel_6/VDD.t15 pixel_6/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=2630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/a_4350_10# pixel_6/VDD.t9 pixel_6/a_5460_10# pixel_6/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=1260 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/VBIAS.t1 pixel_6/a_3860_n1150# pixel_6/a_3860_n520# pixel_6/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=60 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_4120_n520# pixel_6/a_4600_n810# pixel_6/VDD.t5 pixel_6/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=800 y=-4009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_3860_n520# pixel_6/a_3860_n520# pixel_6/a_4350_10# pixel_6/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=150 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/AMP_IN.t1 pixel_6/a_4050_n2590# pixel_6/a_4120_n750# pixel_6/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/GND.t10 pixel_6/GND.t12 pixel_6/GND.t13 pixel_6/GND.t11 d=124775,1430 l=670 w=400 x=1450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_3860_n520# pixel_6/a_5460_10# pixel_6/a_4120_n520# pixel_6/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=1730 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/NB1.t0 pixel_6/a_4050_n2590# pixel_6/GND.t20 pixel_6/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/ROW_SEL.t0 pixel_6/PIX_OUT.t0 pixel_6/a_5750_n920# pixel_6/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=1950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/VREF.t0 pixel_6/a_3860_n1150# pixel_6/a_4050_n2590# pixel_6/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/NB2.t0 pixel_6/GND.t2 pixel_6/a_4600_n810# pixel_6/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/AMP_IN.t2 pixel_6/a_4600_n810# s=233000,2320 l=400 w=400 x=1540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x pixel_6/a_4350_10# pixel_6/a_4350_10# pixel_6/VDD.t7 pixel_6/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=620 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/test_net.t2 pixel_6/a_5750_n920# pixel_6/VDD.t11 pixel_6/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=1950 y=-4029 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/CSA_VREF.t0 pixel_6/a_4600_n810# pixel_6/AMP_IN.t0 pixel_6/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=1220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/GND.t6 pixel_6/GND.t8 pixel_6/GND.t9 pixel_6/GND.t7 d=428600,3180 l=70 w=520 x=850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/GND.t14 pixel_7/GND.t16 pixel_7/GND.t17 pixel_7/GND.t15 d=140000,1500 l=400 w=400 x=5320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/VDD.t0 pixel_7/VDD.t2 pixel_7/VDD.t3 pixel_7/VDD.t1 d=11700,440 l=130 w=130 x=3230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/VBIAS.t0 pixel_7/a_4120_n750# pixel_7/a_4120_n520# pixel_7/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=3320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_4600_n810# pixel_7/GND.t5 pixel_7/test_net.t0 pixel_7/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=5330 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/SF_IB.t0 pixel_7/test_net.t1 pixel_7/VDD.t15 pixel_7/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=5630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/a_4350_10# pixel_7/VDD.t9 pixel_7/a_5460_10# pixel_7/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=4260 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/VBIAS.t1 pixel_7/a_3860_n1150# pixel_7/a_3860_n520# pixel_7/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=3060 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_4120_n520# pixel_7/a_4600_n810# pixel_7/VDD.t5 pixel_7/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=3800 y=-4009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_3860_n520# pixel_7/a_3860_n520# pixel_7/a_4350_10# pixel_7/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=3150 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/AMP_IN.t1 pixel_7/a_4050_n2590# pixel_7/a_4120_n750# pixel_7/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=3330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/GND.t10 pixel_7/GND.t12 pixel_7/GND.t13 pixel_7/GND.t11 d=124775,1430 l=670 w=400 x=4450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_3860_n520# pixel_7/a_5460_10# pixel_7/a_4120_n520# pixel_7/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=4730 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/NB1.t0 pixel_7/a_4050_n2590# pixel_7/GND.t20 pixel_7/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=3320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/ROW_SEL.t0 pixel_7/PIX_OUT.t0 pixel_7/a_5750_n920# pixel_7/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=4950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/VREF.t0 pixel_7/a_3860_n1150# pixel_7/a_4050_n2590# pixel_7/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=3220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/NB2.t0 pixel_7/GND.t2 pixel_7/a_4600_n810# pixel_7/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=3800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/AMP_IN.t2 pixel_7/a_4600_n810# s=233000,2320 l=400 w=400 x=4540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x pixel_7/a_4350_10# pixel_7/a_4350_10# pixel_7/VDD.t7 pixel_7/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=3620 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/test_net.t2 pixel_7/a_5750_n920# pixel_7/VDD.t11 pixel_7/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=4950 y=-4029 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/CSA_VREF.t0 pixel_7/a_4600_n810# pixel_7/AMP_IN.t0 pixel_7/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=4220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/GND.t6 pixel_7/GND.t8 pixel_7/GND.t9 pixel_7/GND.t7 d=428600,3180 l=70 w=520 x=3850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/GND.t14 pixel_8/GND.t16 pixel_8/GND.t17 pixel_8/GND.t15 d=140000,1500 l=400 w=400 x=8320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/VDD.t0 pixel_8/VDD.t2 pixel_8/VDD.t3 pixel_8/VDD.t1 d=11700,440 l=130 w=130 x=6230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/VBIAS.t0 pixel_8/a_4120_n750# pixel_8/a_4120_n520# pixel_8/GND.t18 s=79800,1760 d=14000,540 l=160 w=200 x=6320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_4600_n810# pixel_8/GND.t5 pixel_8/test_net.t0 pixel_8/VDD.t4 s=14000,540 d=10000,300 l=200 w=200 x=8330 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/SF_IB.t0 pixel_8/test_net.t1 pixel_8/VDD.t15 pixel_8/VDD.t14 s=10000,300 d=14000,540 l=200 w=200 x=8630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/a_4350_10# pixel_8/VDD.t9 pixel_8/a_5460_10# pixel_8/VDD.t8 s=14000,540 d=7000,270 l=400 w=200 x=7260 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/VBIAS.t1 pixel_8/a_3860_n1150# pixel_8/a_3860_n520# pixel_8/GND.t21 s=70400,1760 d=14000,540 l=160 w=200 x=6060 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_4120_n520# pixel_8/a_4600_n810# pixel_8/VDD.t5 pixel_8/GND.t1 s=10000,300 d=12000,520 l=200 w=200 x=6800 y=-4009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_3860_n520# pixel_8/a_3860_n520# pixel_8/a_4350_10# pixel_8/VDD.t13 s=14000,540 d=7000,270 l=400 w=200 x=6150 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/AMP_IN.t1 pixel_8/a_4050_n2590# pixel_8/a_4120_n750# pixel_8/GND.t4 s=56000,1480 d=79800,1760 l=30 w=1400 x=6330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/GND.t10 pixel_8/GND.t12 pixel_8/GND.t13 pixel_8/GND.t11 d=124775,1430 l=670 w=400 x=7450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_3860_n520# pixel_8/a_5460_10# pixel_8/a_4120_n520# pixel_8/VDD.t12 s=7000,270 d=14000,540 l=400 w=200 x=7730 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/NB1.t0 pixel_8/a_4050_n2590# pixel_8/GND.t20 pixel_8/GND.t18 s=16800,620 d=16800,620 l=200 w=240 x=6320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/ROW_SEL.t0 pixel_8/PIX_OUT.t0 pixel_8/a_5750_n920# pixel_8/GND.t0 s=216000,1880 d=24000,590 l=200 w=400 x=7950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/VREF.t0 pixel_8/a_3860_n1150# pixel_8/a_4050_n2590# pixel_8/GND.t3 s=70400,1760 d=56000,1480 l=30 w=1400 x=6220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/NB2.t0 pixel_8/GND.t2 pixel_8/a_4600_n810# pixel_8/GND.t1 s=20000,600 d=10000,300 l=230 w=200 x=6800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/AMP_IN.t2 pixel_8/a_4600_n810# s=233000,2320 l=400 w=400 x=7540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x pixel_8/a_4350_10# pixel_8/a_4350_10# pixel_8/VDD.t7 pixel_8/VDD.t6 s=7000,270 d=14000,540 l=400 w=200 x=6620 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/test_net.t2 pixel_8/a_5750_n920# pixel_8/VDD.t11 pixel_8/GND.t19 s=24000,590 d=14000,540 l=30 w=200 x=7950 y=-4029 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/CSA_VREF.t0 pixel_8/a_4600_n810# pixel_8/AMP_IN.t0 pixel_8/VDD.t10 s=10920,428 d=11760,448 l=1600 w=84 x=7220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/GND.t6 pixel_8/GND.t8 pixel_8/GND.t9 pixel_8/GND.t7 d=428600,3180 l=70 w=520 x=6850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x GND.t34 GND.t36 GND.t37 GND.t35 d=140000,1500 l=0 w=0 x=2320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x VREF.t0 pixel_0/a_3860_n1150# pixel_0/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=220 y=480 sky130_fd_pr__nfet_01v8_lvt
+x PIX8_IN.t1 pixel_8/a_4600_n810# s=233000,2320 l=0 w=0 x=7540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x GND.t102 GND.t104 GND.t105 GND.t103 d=124775,1430 l=0 w=0 x=1450 y=830 sky130_fd_pr__nfet_01v8_lvt
+x GND.t58 GND.t60 GND.t61 GND.t59 d=140000,1500 l=0 w=0 x=5320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x GND.t62 GND.t64 GND.t65 GND.t63 d=428600,3180 l=0 w=0 x=850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x PIX1_IN.t0 pixel_1/a_4050_n2590# pixel_1/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=3330 y=480 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t11 pixel_5/a_3860_n1150# pixel_5/a_3860_n520# GND.t1 s=70400,1760 d=14000,540 l=0 w=0 x=6060 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x GND.t106 GND.t108 GND.t109 GND.t107 d=140000,1500 l=0 w=0 x=2320 y=160 sky130_fd_pr__nfet_01v8_lvt
+x GND.t70 GND.t72 GND.t73 GND.t71 d=140000,1500 l=0 w=0 x=2320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL0.t1 PIX_OUT1 pixel_1/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=4950 y=1580 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t5 pixel_2/a_3860_n1150# pixel_2/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=6060 y=2020 sky130_fd_pr__nfet_01v8_lvt
+x SF_IB.t0 pixel_0/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=2630 y=2680 sky130_fd_pr__pfet_01v8_lvt
+x CSA_VREF.t8 pixel_8/a_4600_n810# PIX8_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=7220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x CSA_VREF.t1 pixel_1/a_4600_n810# PIX1_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=4220 y=2380 sky130_fd_pr__pfet_01v8_lvt
+x PIX8_IN.t0 pixel_8/a_4050_n2590# pixel_8/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=6330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x SF_IB.t4 pixel_4/test_net VDD.t37 VDD.t36 s=10000,300 d=14000,540 l=0 w=0 x=5630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x NB2.t1 GND pixel_1/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=3800 y=1660 sky130_fd_pr__nfet_01v8_lvt
+x VDD.t32 VDD.t34 VDD.t35 VDD.t33 d=11700,440 l=0 w=0 x=230 y=2360 sky130_fd_pr__pfet_01v8_lvt
+x CSA_VREF.t7 pixel_7/a_4600_n810# PIX7_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=4220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x PIX7_IN.t0 pixel_7/a_4050_n2590# pixel_7/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=3330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x PIX3_IN.t1 pixel_3/a_4600_n810# s=233000,2320 l=0 w=0 x=1540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x PIX2_IN.t1 pixel_2/a_4600_n810# s=233000,2320 l=0 w=0 x=7540 y=1890 sky130_fd_pr__cap_mim_m3_1
+x GND.t6 GND.t8 GND.t9 GND.t7 d=124775,1430 l=0 w=0 x=7450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x GND.t90 GND.t92 GND.t93 GND.t91 d=124775,1430 l=0 w=0 x=4450 y=830 sky130_fd_pr__nfet_01v8_lvt
+x PIX5_IN.t0 pixel_5/a_4050_n2590# pixel_5/a_4120_n750# GND.t110 s=56000,1480 d=79800,1760 l=0 w=0 x=6330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t13 pixel_6/a_3860_n1150# pixel_6/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=60 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF.t6 pixel_6/a_4600_n810# PIX6_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=1220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x VDD.t24 VDD.t26 VDD.t27 VDD.t25 d=11700,440 l=0 w=0 x=6230 y=2360 sky130_fd_pr__pfet_01v8_lvt
+x PIX2_IN.t0 pixel_2/a_4050_n2590# pixel_2/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=6330 y=480 sky130_fd_pr__nfet_01v8_lvt
+x PIX1_IN.t1 pixel_1/a_4600_n810# s=233000,2320 l=0 w=0 x=4540 y=1890 sky130_fd_pr__cap_mim_m3_1
+x VDD.t0 VDD.t2 VDD.t3 VDD.t1 d=11700,440 l=0 w=0 x=6230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS.t9 pixel_4/a_3860_n1150# pixel_4/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=3060 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x GND.t94 GND.t96 GND.t97 GND.t95 d=140000,1500 l=0 w=0 x=5320 y=160 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t8 pixel_8/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=6320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x GND.t18 GND.t20 GND.t21 GND.t19 d=124775,1430 l=0 w=0 x=4450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x PIX4_IN.t0 pixel_4/a_4050_n2590# pixel_4/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=3330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL0.t0 PIX_OUT0 pixel_0/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=1950 y=1580 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t1 pixel_1/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=3320 y=110 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF.t5 pixel_5/a_4600_n810# PIX5_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=7220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x PIX6_IN.t0 pixel_6/a_4050_n2590# pixel_6/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x GND.t42 GND.t44 GND.t45 GND.t43 d=124775,1430 l=0 w=0 x=7450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x PIX0_IN.t1 pixel_0/a_4600_n810# s=233000,2320 l=0 w=0 x=1540 y=1890 sky130_fd_pr__cap_mim_m3_1
+x PIX7_IN.t1 pixel_7/a_4600_n810# s=233000,2320 l=0 w=0 x=4540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x VDD.t4 VDD.t6 VDD.t7 VDD.t5 d=11700,440 l=0 w=0 x=3230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS.t3 pixel_1/a_3860_n1150# pixel_1/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=3060 y=2020 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t7 pixel_7/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=3320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x GND.t30 GND.t32 GND.t33 GND.t31 d=124775,1430 l=0 w=0 x=1450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t16 pixel_8/a_4120_n750# pixel_8/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=6320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x PIX0_IN.t0 pixel_0/a_4050_n2590# pixel_0/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=330 y=480 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t6 pixel_3/a_4120_n750# pixel_3/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF.t0 pixel_0/a_4600_n810# PIX0_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=1220 y=2380 sky130_fd_pr__pfet_01v8_lvt
+x NB1.t5 pixel_5/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=6320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x GND.t54 GND.t56 GND.t57 GND.t55 d=124775,1430 l=0 w=0 x=4450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x VDD.t20 VDD.t22 VDD.t23 VDD.t21 d=11700,440 l=0 w=0 x=230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x ROW_SEL2.t2 PIX_OUT2 pixel_8/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=7950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x SF_IB.t8 pixel_8/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=8630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x PIX5_IN.t1 pixel_5/a_4600_n810# s=233000,2320 l=0 w=0 x=7540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x SF_IB.t3 pixel_3/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=2630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS.t14 pixel_7/a_4120_n750# pixel_7/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=3320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x NB2.t8 GND pixel_8/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=6800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x PIX3_IN.t0 pixel_3/a_4050_n2590# pixel_3/a_4120_n750# GND s=56000,1480 d=79800,1760 l=0 w=0 x=330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t0 pixel_0/a_4120_n750# pixel_0/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=320 y=2020 sky130_fd_pr__nfet_01v8_lvt
+x VREF.t8 pixel_8/a_3860_n1150# pixel_8/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=6220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t4 pixel_4/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=3320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x GND.t66 GND.t68 GND.t69 GND.t67 d=124775,1430 l=0 w=0 x=1450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x SF_IB.t7 pixel_7/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=5630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS.t10 pixel_5/a_4120_n750# pixel_5/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=6320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL2.t1 PIX_OUT1 pixel_7/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=4950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x VDD.t8 VDD.t10 VDD.t11 VDD.t9 d=11700,440 l=0 w=0 x=230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x VDD.t12 VDD.t14 VDD.t15 VDD.t13 d=11700,440 l=0 w=0 x=6230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x GND.t78 GND.t80 GND.t81 GND.t79 d=124775,1430 l=0 w=0 x=7450 y=830 sky130_fd_pr__nfet_01v8_lvt
+x NB2.t7 GND pixel_7/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=3800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t6 pixel_6/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x GND.t86 GND.t88 GND.t89 GND.t87 d=428600,3180 l=0 w=0 x=3850 y=340 sky130_fd_pr__nfet_01v8_lvt
+x VREF.t7 pixel_7/a_3860_n1150# pixel_7/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=3220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL1.t2 PIX_OUT2 pixel_5/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=7950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x VDD.t28 VDD.t30 VDD.t31 VDD.t29 d=11700,440 l=0 w=0 x=3230 y=2360 sky130_fd_pr__pfet_01v8_lvt
+x VREF.t1 pixel_1/a_3860_n1150# pixel_1/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=3220 y=480 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL2.t0 PIX_OUT0 pixel_6/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=1950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x SF_IB.t6 pixel_6/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=2630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x NB2.t5 GND pixel_5/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=6800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t4 pixel_2/a_4120_n750# pixel_2/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=6320 y=2020 sky130_fd_pr__nfet_01v8_lvt
+x VREF.t5 pixel_5/a_3860_n1150# pixel_5/a_4050_n2590# GND.t110 s=70400,1760 d=56000,1480 l=0 w=0 x=6220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x GND.t82 GND.t84 GND.t85 GND.t83 d=140000,1500 l=0 w=0 x=8320 y=160 sky130_fd_pr__nfet_01v8_lvt
+x SF_IB.t2 pixel_2/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=8630 y=2680 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS.t12 pixel_6/a_4120_n750# pixel_6/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF.t4 pixel_4/a_4600_n810# PIX4_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=4220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x ROW_SEL1.t1 PIX_OUT1 pixel_4/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=4950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t7 pixel_3/a_3860_n1150# pixel_3/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=60 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t2 pixel_2/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=6320 y=110 sky130_fd_pr__nfet_01v8_lvt
+x COL_SEL2.t0 ARRAY_OUT.t1 PIX_OUT2.t0 GND.t114 s=128000,3360 d=160000,3400 l=400 w=1600 x=6540 y=-6799 sky130_fd_pr__nfet_01v8_lvt
+x NB2.t4 GND pixel_4/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=3800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t3 pixel_3/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x VREF.t4 pixel_4/a_3860_n1150# pixel_4/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=3220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x GND.t2 GND.t4 GND.t5 GND.t3 d=428600,3180 l=0 w=0 x=6850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x NB2.t6 GND pixel_6/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL1.t0 PIX_OUT0 pixel_3/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=1950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t1 pixel_0/a_3860_n1150# pixel_0/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=60 y=2020 sky130_fd_pr__nfet_01v8_lvt
+x COL_SEl1.t0 ARRAY_OUT.t2 PIX_OUT1.t0 GND.t111 s=128000,3360 d=160000,3400 l=400 w=1600 x=3540 y=-6799 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t17 pixel_8/a_3860_n1150# pixel_8/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=6060 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x VREF.t6 pixel_6/a_3860_n1150# pixel_6/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x NB1.t0 pixel_0/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=0 w=0 x=320 y=110 sky130_fd_pr__nfet_01v8_lvt
+x GND.t14 GND.t16 GND.t17 GND.t15 d=428600,3180 l=0 w=0 x=3850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t15 pixel_7/a_3860_n1150# pixel_7/a_3860_n520# GND s=70400,1760 d=14000,540 l=0 w=0 x=3060 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x PIX6_IN.t1 pixel_6/a_4600_n810# s=233000,2320 l=0 w=0 x=1540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x VBIAS.t8 pixel_4/a_4120_n750# pixel_4/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=3320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x GND.t38 GND.t40 GND.t41 GND.t39 d=428600,3180 l=0 w=0 x=6850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x NB2.t3 GND pixel_3/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL0.t2 PIX_OUT2 pixel_2/a_5750_n920# GND s=216000,1880 d=24000,590 l=0 w=0 x=7950 y=1580 sky130_fd_pr__nfet_01v8_lvt
+x VDD.t16 VDD.t18 VDD.t19 VDD.t17 d=11700,440 l=0 w=0 x=3230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x VREF.t3 pixel_3/a_3860_n1150# pixel_3/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x GND.t10 GND.t12 GND.t13 GND.t11 d=140000,1500 l=0 w=0 x=8320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x GND.t74 GND.t76 GND.t77 GND.t75 d=428600,3180 l=0 w=0 x=6850 y=340 sky130_fd_pr__nfet_01v8_lvt
+x NB2.t0 GND pixel_0/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=800 y=1660 sky130_fd_pr__nfet_01v8_lvt
+x COL_SEL0.t0 ARRAY_OUT.t0 PIX_OUT0.t0 GND.t0 s=128000,3360 d=160000,3400 l=400 w=1600 x=540 y=-6799 sky130_fd_pr__nfet_01v8_lvt
+x PIX4_IN.t1 pixel_4/a_4600_n810# s=233000,2320 l=0 w=0 x=4540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x VREF.t2 pixel_2/a_3860_n1150# pixel_2/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=0 w=0 x=6220 y=480 sky130_fd_pr__nfet_01v8_lvt
+x GND.t50 GND.t52 GND.t53 GND.t51 d=428600,3180 l=0 w=0 x=3850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x VBIAS.t2 pixel_1/a_4120_n750# pixel_1/a_4120_n520# GND s=79800,1760 d=14000,540 l=0 w=0 x=3320 y=2020 sky130_fd_pr__nfet_01v8_lvt
+x SF_IB.t1 pixel_1/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=5630 y=2680 sky130_fd_pr__pfet_01v8_lvt
+x GND.t22 GND.t24 GND.t25 GND.t23 d=140000,1500 l=0 w=0 x=5320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF.t2 pixel_2/a_4600_n810# PIX2_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=7220 y=2380 sky130_fd_pr__pfet_01v8_lvt
+x GND.t26 GND.t28 GND.t29 GND.t27 d=428600,3180 l=0 w=0 x=850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF.t3 pixel_3/a_4600_n810# PIX3_IN VDD s=10920,428 d=11760,448 l=0 w=0 x=1220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB.t5 pixel_5/test_net VDD VDD s=10000,300 d=14000,540 l=0 w=0 x=8630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x GND.t46 GND.t48 GND.t49 GND.t47 d=140000,1500 l=0 w=0 x=8320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x NB2.t2 GND pixel_2/a_4600_n810# GND s=20000,600 d=10000,300 l=0 w=0 x=6800 y=1660 sky130_fd_pr__nfet_01v8_lvt
+x GND.t98 GND.t100 GND.t101 GND.t99 d=428600,3180 l=0 w=0 x=850 y=340 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_4600_n810# GND pixel_4/test_net VDD.t36 s=14000,540 d=10000,300 l=0 w=0 x=5020 y=-319 sky130_fd_pr__pfet_01v8_lvt
+C PIX5_IN GRING 3.1
+C GRING PIX_OUT0 4.5
+C PIX7_IN GRING 3.1
+C VDD CSA_VREF 9.7
+C NB2 VBIAS 3.1
+C VDD NB2 4.0
+C GRING PIX2_IN 3.1
+C SF_IB VDD 9.2
+C PIX3_IN GRING 3.1
+C GRING PIX6_IN 3.1
+C SF_IB GRING 2.8
+C SF_IB NB1 4.1
+C VDD VBIAS 4.0
+C PIX4_IN GRING 3.1
+C PIX1_IN GRING 3.1
+C GRING PIX8_IN 3.1
+C PIX_OUT1 GRING 4.5
+C PIX0_IN GRING 3.1
+C VDD GRING 7.9
+C VDD NB1 2.0
+C VREF VBIAS 4.5
+C PIX_OUT2 GRING 4.4
+C NB1 GRING 2.8
+C VDD VREF 4.1
+C SF_IB CSA_VREF 8.4
+r pixel_0/GND.t7 pixel_0/GND.t11 958.066
+r pixel_0/GND.t11 pixel_0/GND.t19 709.678
+r pixel_0/GND.t0 pixel_0/GND.t15 656.452
+r pixel_0/GND.n16 pixel_0/GND.t1 461.291
+r pixel_0/GND.n16 pixel_0/GND.t18 390.324
+r pixel_0/GND.t1 pixel_0/GND.t7 372.582
+r pixel_0/GND.n22 pixel_0/GND.n21 292.5
+r pixel_0/GND.n19 pixel_0/GND.n18 292.5
+r pixel_0/GND.n3 pixel_0/GND.t5 285.709
+r pixel_0/GND.n8 pixel_0/GND.t6 268.543
+r pixel_0/GND.t4 pixel_0/GND.t3 195.161
+r pixel_0/GND.t19 pixel_0/GND.t0 177.419
+r pixel_0/GND.n12 pixel_0/GND.t2 142.139
+r pixel_0/GND.n5 pixel_0/GND.t12 134.793
+r pixel_0/GND.t18 pixel_0/GND.t4 133.065
+r pixel_0/GND.t3 pixel_0/GND.t21 133.065
+r pixel_0/GND.n17 pixel_0/GND.n16 113.704
+r pixel_0/GND.n1 pixel_0/GND.t14 79.0825
+r pixel_0/GND.n1 pixel_0/GND.t16 70.6073
+r pixel_0/GND.n18 pixel_0/GND.n17 65.0939
+r pixel_0/GND.n5 pixel_0/GND.t10 49.3485
+r pixel_0/GND.n7 pixel_0/GND.t13 47.8278
+r pixel_0/GND.n6 pixel_0/GND.t8 47.6517
+r pixel_0/GND.n15 pixel_0/GND.n14 44.9684
+r pixel_0/GND.n8 pixel_0/GND.n7 32.0005
+r pixel_0/GND.n9 pixel_0/GND.n8 27.9283
+r pixel_0/GND.n2 pixel_0/GND.n1 25.0476
+r pixel_0/GND.n13 pixel_0/GND.t9 24.462
+r pixel_0/GND.n23 pixel_0/GND.n22 22.2048
+r pixel_0/GND.n14 pixel_0/GND.t20 20.0005
+r pixel_0/GND.n6 pixel_0/GND.n5 18.2405
+r pixel_0/GND.n2 pixel_0/GND.t17 16.7741
+r pixel_0/GND.n7 pixel_0/GND.n6 8.3205
+r pixel_0/GND.n20 pixel_0/GND.n19 5.7605
+r pixel_0/GND.n19 pixel_0/GND.n15 3.2445
+r pixel_0/GND.n4 pixel_0/GND.n3 0.509252
+r pixel_0/GND.n22 pixel_0/GND.n20 0.457643
+r pixel_0/GND.n23 pixel_0/GND.n13 0.4255
+r GND pixel_0/GND.n23 0.408833
+r pixel_0/GND.n12 pixel_0/GND.n11 0.189667
+r pixel_0/GND.n3 pixel_0/GND.n2 0.150958
+r pixel_0/GND.n13 pixel_0/GND.n12 0.113
+r pixel_0/GND.n11 pixel_0/GND.n10 0.028
+r pixel_0/GND.n10 pixel_0/GND.n4 0.00516678
+r pixel_0/GND.n4 pixel_0/GND.n0 0.00103931
+r pixel_0/GND.n10 pixel_0/GND.n9 0.001
+r pixel_0/VDD.t8 pixel_0/VDD.t12 656.619
+r pixel_0/VDD.t6 pixel_0/VDD.t13 656.619
+r pixel_0/VDD.t10 pixel_0/VDD.t4 572.794
+r pixel_0/VDD.n2 pixel_0/VDD.t8 447.06
+r pixel_0/VDD.n2 pixel_0/VDD.t6 447.06
+r pixel_0/VDD.t4 pixel_0/VDD.t14 419.118
+r pixel_0/VDD.n0 pixel_0/VDD.t0 241.002
+r pixel_0/VDD.n1 pixel_0/VDD.t15 233.395
+r pixel_0/VDD.n3 pixel_0/VDD.t9 190.77
+r pixel_0/VDD.n3 pixel_0/VDD.t7 190.77
+r pixel_0/VDD.n5 pixel_0/VDD.t5 151.244
+r pixel_0/VDD.t12 pixel_0/VDD.t10 125.736
+r pixel_0/VDD.n3 pixel_0/VDD.n2 92.5027
+r pixel_0/VDD.n1 pixel_0/VDD.t11 83.5426
+r pixel_0/VDD.t13 pixel_0/VDD.t1 76.8387
+r pixel_0/VDD.n0 pixel_0/VDD.t2 61.0662
+r pixel_0/VDD.n7 pixel_0/VDD.t3 60.5832
+r pixel_0/VDD.n4 pixel_0/VDD.n3 7.8505
+r pixel_0/VDD.n4 pixel_0/VDD.n1 0.713
+r pixel_0/VDD.n6 pixel_0/VDD.n5 0.458833
+r pixel_0/VDD.n6 pixel_0/VDD.n0 0.449336
+r pixel_0/VDD.n7 pixel_0/VDD.n6 0.192167
+r pixel_0/VDD.n5 pixel_0/VDD.n4 0.1505
+r VDD pixel_0/VDD.n7 0.1255
+r VBIAS pixel_0/VBIAS.t0 135.274
+r pixel_0/VBIAS.t0 pixel_0/VBIAS.t1 78.3255
+r pixel_0/test_net pixel_0/test_net.t2 445.067
+r pixel_0/test_net pixel_0/test_net.n0 294.003
+r pixel_0/test_net.n0 pixel_0/test_net.t1 49.2505
+r pixel_0/test_net.n0 pixel_0/test_net.t0 49.2505
+r SF_IB pixel_0/SF_IB.t0 193.865
+r pixel_0/AMP_IN.n16 pixel_0/AMP_IN.t1 1473.77
+r pixel_0/AMP_IN.n0 pixel_0/AMP_IN.t0 557.071
+r pixel_0/AMP_IN.n20 pixel_0/AMP_IN.n19 1.93695
+r pixel_0/AMP_IN.n13 pixel_0/AMP_IN.n2 1.70876
+r pixel_0/AMP_IN.n23 pixel_0/AMP_IN.n22 1.70535
+r pixel_0/AMP_IN.n12 pixel_0/AMP_IN.n11 1.70264
+r pixel_0/AMP_IN.n0 pixel_0/AMP_IN.t2 0.0393284
+r PIX0_IN pixel_0/AMP_IN.n25 0.0316958
+r pixel_0/AMP_IN.n22 pixel_0/AMP_IN.n21 0.0226154
+r pixel_0/AMP_IN.n5 pixel_0/AMP_IN.n4 0.0168462
+r pixel_0/AMP_IN.n2 pixel_0/AMP_IN.n1 0.0158846
+r pixel_0/AMP_IN.n11 pixel_0/AMP_IN.n10 0.0125252
+r pixel_0/AMP_IN.n17 pixel_0/AMP_IN.n16 0.00991089
+r pixel_0/AMP_IN.n18 pixel_0/AMP_IN.n17 0.00991089
+r pixel_0/AMP_IN.n10 pixel_0/AMP_IN.n9 0.00819231
+r pixel_0/AMP_IN.n21 pixel_0/AMP_IN.n20 0.00803229
+r pixel_0/AMP_IN.n11 pixel_0/AMP_IN.n6 0.00771751
+r pixel_0/AMP_IN.n9 pixel_0/AMP_IN.n8 0.00723077
+r PIX0_IN pixel_0/AMP_IN.n0 0.00673758
+r pixel_0/AMP_IN.n8 pixel_0/AMP_IN.n7 0.00595856
+r pixel_0/AMP_IN.n19 pixel_0/AMP_IN.n18 0.00585714
+r pixel_0/AMP_IN.n22 pixel_0/AMP_IN.n15 0.00530769
+r pixel_0/AMP_IN.n12 pixel_0/AMP_IN.n3 0.0030931
+r pixel_0/AMP_IN.n13 pixel_0/AMP_IN.n12 0.0027013
+r pixel_0/AMP_IN.n24 pixel_0/AMP_IN.n23 0.00229606
+r pixel_0/AMP_IN.n23 pixel_0/AMP_IN.n14 0.00229606
+r pixel_0/AMP_IN.n6 pixel_0/AMP_IN.n5 0.00146154
+r pixel_0/AMP_IN.n14 pixel_0/AMP_IN.n13 0.0012435
+r pixel_0/AMP_IN.n25 pixel_0/AMP_IN.n24 0.00116642
+r NB1 pixel_0/NB1.t0 787.41
+r ROW_SEL0 pixel_0/ROW_SEL.t0 208.02
+r pixel_0/PIX_OUT.n2 pixel_0/PIX_OUT.t0 48.288
+r PIX_OUT0 pixel_0/PIX_OUT.n8 0.400391
+r pixel_0/PIX_OUT.n7 pixel_0/PIX_OUT.n1 0.0160842
+r pixel_0/PIX_OUT.n7 pixel_0/PIX_OUT.n6 0.0160842
+r pixel_0/PIX_OUT.n5 pixel_0/PIX_OUT.n3 0.00270588
+r pixel_0/PIX_OUT.n8 pixel_0/PIX_OUT.n7 0.00100108
+r pixel_0/PIX_OUT.n5 pixel_0/PIX_OUT.n4 0.00100001
+r pixel_0/PIX_OUT.n8 pixel_0/PIX_OUT.n0 0.00100001
+r pixel_0/PIX_OUT.n3 pixel_0/PIX_OUT.n2 0.00050218
+r pixel_0/PIX_OUT.n7 pixel_0/PIX_OUT.n5 0.000500851
+r VREF pixel_0/VREF.t0 1432.19
+r NB2 pixel_0/NB2.t0 85.5503
+r CSA_VREF pixel_0/CSA_VREF.t0 467.942
+r pixel_1/GND.t7 pixel_1/GND.t11 958.066
+r pixel_1/GND.t11 pixel_1/GND.t19 709.678
+r pixel_1/GND.t0 pixel_1/GND.t15 656.452
+r pixel_1/GND.n16 pixel_1/GND.t1 461.291
+r pixel_1/GND.n16 pixel_1/GND.t18 390.324
+r pixel_1/GND.t1 pixel_1/GND.t7 372.582
+r pixel_1/GND.n22 pixel_1/GND.n21 292.5
+r pixel_1/GND.n19 pixel_1/GND.n18 292.5
+r pixel_1/GND.n3 pixel_1/GND.t5 285.709
+r pixel_1/GND.n8 pixel_1/GND.t6 268.543
+r pixel_1/GND.t4 pixel_1/GND.t3 195.161
+r pixel_1/GND.t19 pixel_1/GND.t0 177.419
+r pixel_1/GND.n12 pixel_1/GND.t2 142.139
+r pixel_1/GND.n5 pixel_1/GND.t12 134.793
+r pixel_1/GND.t18 pixel_1/GND.t4 133.065
+r pixel_1/GND.t3 pixel_1/GND.t21 133.065
+r pixel_1/GND.n17 pixel_1/GND.n16 113.704
+r pixel_1/GND.n1 pixel_1/GND.t14 79.0825
+r pixel_1/GND.n1 pixel_1/GND.t16 70.6073
+r pixel_1/GND.n18 pixel_1/GND.n17 65.0939
+r pixel_1/GND.n5 pixel_1/GND.t10 49.3485
+r pixel_1/GND.n7 pixel_1/GND.t13 47.8278
+r pixel_1/GND.n6 pixel_1/GND.t8 47.6517
+r pixel_1/GND.n15 pixel_1/GND.n14 44.9684
+r pixel_1/GND.n8 pixel_1/GND.n7 32.0005
+r pixel_1/GND.n9 pixel_1/GND.n8 27.9283
+r pixel_1/GND.n2 pixel_1/GND.n1 25.0476
+r pixel_1/GND.n13 pixel_1/GND.t9 24.462
+r pixel_1/GND.n23 pixel_1/GND.n22 22.2048
+r pixel_1/GND.n14 pixel_1/GND.t20 20.0005
+r pixel_1/GND.n6 pixel_1/GND.n5 18.2405
+r pixel_1/GND.n2 pixel_1/GND.t17 16.7741
+r pixel_1/GND.n7 pixel_1/GND.n6 8.3205
+r pixel_1/GND.n20 pixel_1/GND.n19 5.7605
+r pixel_1/GND.n19 pixel_1/GND.n15 3.2445
+r pixel_1/GND.n4 pixel_1/GND.n3 0.509252
+r pixel_1/GND.n22 pixel_1/GND.n20 0.457643
+r pixel_1/GND.n23 pixel_1/GND.n13 0.4255
+r GND pixel_1/GND.n23 0.408833
+r pixel_1/GND.n12 pixel_1/GND.n11 0.189667
+r pixel_1/GND.n3 pixel_1/GND.n2 0.150958
+r pixel_1/GND.n13 pixel_1/GND.n12 0.113
+r pixel_1/GND.n11 pixel_1/GND.n10 0.028
+r pixel_1/GND.n10 pixel_1/GND.n4 0.00516678
+r pixel_1/GND.n4 pixel_1/GND.n0 0.00103931
+r pixel_1/GND.n10 pixel_1/GND.n9 0.001
+r pixel_1/VDD.t8 pixel_1/VDD.t12 656.619
+r pixel_1/VDD.t6 pixel_1/VDD.t13 656.619
+r pixel_1/VDD.t10 pixel_1/VDD.t4 572.794
+r pixel_1/VDD.n2 pixel_1/VDD.t8 447.06
+r pixel_1/VDD.n2 pixel_1/VDD.t6 447.06
+r pixel_1/VDD.t4 pixel_1/VDD.t14 419.118
+r pixel_1/VDD.n0 pixel_1/VDD.t0 241.002
+r pixel_1/VDD.n1 pixel_1/VDD.t15 233.395
+r pixel_1/VDD.n3 pixel_1/VDD.t9 190.77
+r pixel_1/VDD.n3 pixel_1/VDD.t7 190.77
+r pixel_1/VDD.n5 pixel_1/VDD.t5 151.244
+r pixel_1/VDD.t12 pixel_1/VDD.t10 125.736
+r pixel_1/VDD.n3 pixel_1/VDD.n2 92.5027
+r pixel_1/VDD.n1 pixel_1/VDD.t11 83.5426
+r pixel_1/VDD.t13 pixel_1/VDD.t1 76.8387
+r pixel_1/VDD.n0 pixel_1/VDD.t2 61.0662
+r pixel_1/VDD.n7 pixel_1/VDD.t3 60.5832
+r pixel_1/VDD.n4 pixel_1/VDD.n3 7.8505
+r pixel_1/VDD.n4 pixel_1/VDD.n1 0.713
+r pixel_1/VDD.n6 pixel_1/VDD.n5 0.458833
+r pixel_1/VDD.n6 pixel_1/VDD.n0 0.449336
+r pixel_1/VDD.n7 pixel_1/VDD.n6 0.192167
+r pixel_1/VDD.n5 pixel_1/VDD.n4 0.1505
+r VDD pixel_1/VDD.n7 0.1255
+r VBIAS pixel_1/VBIAS.t0 135.274
+r pixel_1/VBIAS.t0 pixel_1/VBIAS.t1 78.3255
+r pixel_1/test_net pixel_1/test_net.t2 445.067
+r pixel_1/test_net pixel_1/test_net.n0 294.003
+r pixel_1/test_net.n0 pixel_1/test_net.t1 49.2505
+r pixel_1/test_net.n0 pixel_1/test_net.t0 49.2505
+r SF_IB pixel_1/SF_IB.t0 193.865
+r pixel_1/AMP_IN.n16 pixel_1/AMP_IN.t1 1473.77
+r pixel_1/AMP_IN.n0 pixel_1/AMP_IN.t0 557.071
+r pixel_1/AMP_IN.n20 pixel_1/AMP_IN.n19 1.93695
+r pixel_1/AMP_IN.n13 pixel_1/AMP_IN.n2 1.70876
+r pixel_1/AMP_IN.n23 pixel_1/AMP_IN.n22 1.70535
+r pixel_1/AMP_IN.n12 pixel_1/AMP_IN.n11 1.70264
+r pixel_1/AMP_IN.n0 pixel_1/AMP_IN.t2 0.0393284
+r PIX1_IN pixel_1/AMP_IN.n25 0.0316958
+r pixel_1/AMP_IN.n22 pixel_1/AMP_IN.n21 0.0226154
+r pixel_1/AMP_IN.n5 pixel_1/AMP_IN.n4 0.0168462
+r pixel_1/AMP_IN.n2 pixel_1/AMP_IN.n1 0.0158846
+r pixel_1/AMP_IN.n11 pixel_1/AMP_IN.n10 0.0125252
+r pixel_1/AMP_IN.n17 pixel_1/AMP_IN.n16 0.00991089
+r pixel_1/AMP_IN.n18 pixel_1/AMP_IN.n17 0.00991089
+r pixel_1/AMP_IN.n10 pixel_1/AMP_IN.n9 0.00819231
+r pixel_1/AMP_IN.n21 pixel_1/AMP_IN.n20 0.00803229
+r pixel_1/AMP_IN.n11 pixel_1/AMP_IN.n6 0.00771751
+r pixel_1/AMP_IN.n9 pixel_1/AMP_IN.n8 0.00723077
+r PIX1_IN pixel_1/AMP_IN.n0 0.00673758
+r pixel_1/AMP_IN.n8 pixel_1/AMP_IN.n7 0.00595856
+r pixel_1/AMP_IN.n19 pixel_1/AMP_IN.n18 0.00585714
+r pixel_1/AMP_IN.n22 pixel_1/AMP_IN.n15 0.00530769
+r pixel_1/AMP_IN.n12 pixel_1/AMP_IN.n3 0.0030931
+r pixel_1/AMP_IN.n13 pixel_1/AMP_IN.n12 0.0027013
+r pixel_1/AMP_IN.n24 pixel_1/AMP_IN.n23 0.00229606
+r pixel_1/AMP_IN.n23 pixel_1/AMP_IN.n14 0.00229606
+r pixel_1/AMP_IN.n6 pixel_1/AMP_IN.n5 0.00146154
+r pixel_1/AMP_IN.n14 pixel_1/AMP_IN.n13 0.0012435
+r pixel_1/AMP_IN.n25 pixel_1/AMP_IN.n24 0.00116642
+r NB1 pixel_1/NB1.t0 787.41
+r ROW_SEL0 pixel_1/ROW_SEL.t0 208.02
+r pixel_1/PIX_OUT.n2 pixel_1/PIX_OUT.t0 48.288
+r PIX_OUT1 pixel_1/PIX_OUT.n8 0.400391
+r pixel_1/PIX_OUT.n7 pixel_1/PIX_OUT.n1 0.0160842
+r pixel_1/PIX_OUT.n7 pixel_1/PIX_OUT.n6 0.0160842
+r pixel_1/PIX_OUT.n5 pixel_1/PIX_OUT.n3 0.00270588
+r pixel_1/PIX_OUT.n8 pixel_1/PIX_OUT.n7 0.00100108
+r pixel_1/PIX_OUT.n5 pixel_1/PIX_OUT.n4 0.00100001
+r pixel_1/PIX_OUT.n8 pixel_1/PIX_OUT.n0 0.00100001
+r pixel_1/PIX_OUT.n3 pixel_1/PIX_OUT.n2 0.00050218
+r pixel_1/PIX_OUT.n7 pixel_1/PIX_OUT.n5 0.000500851
+r VREF pixel_1/VREF.t0 1432.19
+r NB2 pixel_1/NB2.t0 85.5503
+r CSA_VREF pixel_1/CSA_VREF.t0 467.942
+r pixel_2/GND.t7 pixel_2/GND.t11 958.066
+r pixel_2/GND.t11 pixel_2/GND.t19 709.678
+r pixel_2/GND.t0 pixel_2/GND.t15 656.452
+r pixel_2/GND.n16 pixel_2/GND.t1 461.291
+r pixel_2/GND.n16 pixel_2/GND.t18 390.324
+r pixel_2/GND.t1 pixel_2/GND.t7 372.582
+r pixel_2/GND.n22 pixel_2/GND.n21 292.5
+r pixel_2/GND.n19 pixel_2/GND.n18 292.5
+r pixel_2/GND.n3 pixel_2/GND.t5 285.709
+r pixel_2/GND.n8 pixel_2/GND.t6 268.543
+r pixel_2/GND.t4 pixel_2/GND.t3 195.161
+r pixel_2/GND.t19 pixel_2/GND.t0 177.419
+r pixel_2/GND.n12 pixel_2/GND.t2 142.139
+r pixel_2/GND.n5 pixel_2/GND.t12 134.793
+r pixel_2/GND.t18 pixel_2/GND.t4 133.065
+r pixel_2/GND.t3 pixel_2/GND.t21 133.065
+r pixel_2/GND.n17 pixel_2/GND.n16 113.704
+r pixel_2/GND.n1 pixel_2/GND.t14 79.0825
+r pixel_2/GND.n1 pixel_2/GND.t16 70.6073
+r pixel_2/GND.n18 pixel_2/GND.n17 65.0939
+r pixel_2/GND.n5 pixel_2/GND.t10 49.3485
+r pixel_2/GND.n7 pixel_2/GND.t13 47.8278
+r pixel_2/GND.n6 pixel_2/GND.t8 47.6517
+r pixel_2/GND.n15 pixel_2/GND.n14 44.9684
+r pixel_2/GND.n8 pixel_2/GND.n7 32.0005
+r pixel_2/GND.n9 pixel_2/GND.n8 27.9283
+r pixel_2/GND.n2 pixel_2/GND.n1 25.0476
+r pixel_2/GND.n13 pixel_2/GND.t9 24.462
+r pixel_2/GND.n23 pixel_2/GND.n22 22.2048
+r pixel_2/GND.n14 pixel_2/GND.t20 20.0005
+r pixel_2/GND.n6 pixel_2/GND.n5 18.2405
+r pixel_2/GND.n2 pixel_2/GND.t17 16.7741
+r pixel_2/GND.n7 pixel_2/GND.n6 8.3205
+r pixel_2/GND.n20 pixel_2/GND.n19 5.7605
+r pixel_2/GND.n19 pixel_2/GND.n15 3.2445
+r pixel_2/GND.n4 pixel_2/GND.n3 0.509252
+r pixel_2/GND.n22 pixel_2/GND.n20 0.457643
+r pixel_2/GND.n23 pixel_2/GND.n13 0.4255
+r GND pixel_2/GND.n23 0.408833
+r pixel_2/GND.n12 pixel_2/GND.n11 0.189667
+r pixel_2/GND.n3 pixel_2/GND.n2 0.150958
+r pixel_2/GND.n13 pixel_2/GND.n12 0.113
+r pixel_2/GND.n11 pixel_2/GND.n10 0.028
+r pixel_2/GND.n10 pixel_2/GND.n4 0.00516678
+r pixel_2/GND.n4 pixel_2/GND.n0 0.00103931
+r pixel_2/GND.n10 pixel_2/GND.n9 0.001
+r pixel_2/VDD.t8 pixel_2/VDD.t12 656.619
+r pixel_2/VDD.t6 pixel_2/VDD.t13 656.619
+r pixel_2/VDD.t10 pixel_2/VDD.t4 572.794
+r pixel_2/VDD.n2 pixel_2/VDD.t8 447.06
+r pixel_2/VDD.n2 pixel_2/VDD.t6 447.06
+r pixel_2/VDD.t4 pixel_2/VDD.t14 419.118
+r pixel_2/VDD.n0 pixel_2/VDD.t0 241.002
+r pixel_2/VDD.n1 pixel_2/VDD.t15 233.395
+r pixel_2/VDD.n3 pixel_2/VDD.t9 190.77
+r pixel_2/VDD.n3 pixel_2/VDD.t7 190.77
+r pixel_2/VDD.n5 pixel_2/VDD.t5 151.244
+r pixel_2/VDD.t12 pixel_2/VDD.t10 125.736
+r pixel_2/VDD.n3 pixel_2/VDD.n2 92.5027
+r pixel_2/VDD.n1 pixel_2/VDD.t11 83.5426
+r pixel_2/VDD.t13 pixel_2/VDD.t1 76.8387
+r pixel_2/VDD.n0 pixel_2/VDD.t2 61.0662
+r pixel_2/VDD.n7 pixel_2/VDD.t3 60.5832
+r pixel_2/VDD.n4 pixel_2/VDD.n3 7.8505
+r pixel_2/VDD.n4 pixel_2/VDD.n1 0.713
+r pixel_2/VDD.n6 pixel_2/VDD.n5 0.458833
+r pixel_2/VDD.n6 pixel_2/VDD.n0 0.449336
+r pixel_2/VDD.n7 pixel_2/VDD.n6 0.192167
+r pixel_2/VDD.n5 pixel_2/VDD.n4 0.1505
+r VDD pixel_2/VDD.n7 0.1255
+r VBIAS pixel_2/VBIAS.t0 135.274
+r pixel_2/VBIAS.t0 pixel_2/VBIAS.t1 78.3255
+r pixel_2/test_net pixel_2/test_net.t2 445.067
+r pixel_2/test_net pixel_2/test_net.n0 294.003
+r pixel_2/test_net.n0 pixel_2/test_net.t1 49.2505
+r pixel_2/test_net.n0 pixel_2/test_net.t0 49.2505
+r SF_IB pixel_2/SF_IB.t0 193.865
+r pixel_2/AMP_IN.n16 pixel_2/AMP_IN.t1 1473.77
+r pixel_2/AMP_IN.n0 pixel_2/AMP_IN.t0 557.071
+r pixel_2/AMP_IN.n20 pixel_2/AMP_IN.n19 1.93695
+r pixel_2/AMP_IN.n13 pixel_2/AMP_IN.n2 1.70876
+r pixel_2/AMP_IN.n23 pixel_2/AMP_IN.n22 1.70535
+r pixel_2/AMP_IN.n12 pixel_2/AMP_IN.n11 1.70264
+r pixel_2/AMP_IN.n0 pixel_2/AMP_IN.t2 0.0393284
+r PIX2_IN pixel_2/AMP_IN.n25 0.0316958
+r pixel_2/AMP_IN.n22 pixel_2/AMP_IN.n21 0.0226154
+r pixel_2/AMP_IN.n5 pixel_2/AMP_IN.n4 0.0168462
+r pixel_2/AMP_IN.n2 pixel_2/AMP_IN.n1 0.0158846
+r pixel_2/AMP_IN.n11 pixel_2/AMP_IN.n10 0.0125252
+r pixel_2/AMP_IN.n17 pixel_2/AMP_IN.n16 0.00991089
+r pixel_2/AMP_IN.n18 pixel_2/AMP_IN.n17 0.00991089
+r pixel_2/AMP_IN.n10 pixel_2/AMP_IN.n9 0.00819231
+r pixel_2/AMP_IN.n21 pixel_2/AMP_IN.n20 0.00803229
+r pixel_2/AMP_IN.n11 pixel_2/AMP_IN.n6 0.00771751
+r pixel_2/AMP_IN.n9 pixel_2/AMP_IN.n8 0.00723077
+r PIX2_IN pixel_2/AMP_IN.n0 0.00673758
+r pixel_2/AMP_IN.n8 pixel_2/AMP_IN.n7 0.00595856
+r pixel_2/AMP_IN.n19 pixel_2/AMP_IN.n18 0.00585714
+r pixel_2/AMP_IN.n22 pixel_2/AMP_IN.n15 0.00530769
+r pixel_2/AMP_IN.n12 pixel_2/AMP_IN.n3 0.0030931
+r pixel_2/AMP_IN.n13 pixel_2/AMP_IN.n12 0.0027013
+r pixel_2/AMP_IN.n24 pixel_2/AMP_IN.n23 0.00229606
+r pixel_2/AMP_IN.n23 pixel_2/AMP_IN.n14 0.00229606
+r pixel_2/AMP_IN.n6 pixel_2/AMP_IN.n5 0.00146154
+r pixel_2/AMP_IN.n14 pixel_2/AMP_IN.n13 0.0012435
+r pixel_2/AMP_IN.n25 pixel_2/AMP_IN.n24 0.00116642
+r NB1 pixel_2/NB1.t0 787.41
+r ROW_SEL0 pixel_2/ROW_SEL.t0 208.02
+r pixel_2/PIX_OUT.n2 pixel_2/PIX_OUT.t0 48.288
+r PIX_OUT2 pixel_2/PIX_OUT.n8 0.400391
+r pixel_2/PIX_OUT.n7 pixel_2/PIX_OUT.n1 0.0160842
+r pixel_2/PIX_OUT.n7 pixel_2/PIX_OUT.n6 0.0160842
+r pixel_2/PIX_OUT.n5 pixel_2/PIX_OUT.n3 0.00270588
+r pixel_2/PIX_OUT.n8 pixel_2/PIX_OUT.n7 0.00100108
+r pixel_2/PIX_OUT.n5 pixel_2/PIX_OUT.n4 0.00100001
+r pixel_2/PIX_OUT.n8 pixel_2/PIX_OUT.n0 0.00100001
+r pixel_2/PIX_OUT.n3 pixel_2/PIX_OUT.n2 0.00050218
+r pixel_2/PIX_OUT.n7 pixel_2/PIX_OUT.n5 0.000500851
+r VREF pixel_2/VREF.t0 1432.19
+r NB2 pixel_2/NB2.t0 85.5503
+r CSA_VREF pixel_2/CSA_VREF.t0 467.942
+r pixel_3/GND.t7 pixel_3/GND.t11 958.066
+r pixel_3/GND.t11 pixel_3/GND.t19 709.678
+r pixel_3/GND.t0 pixel_3/GND.t15 656.452
+r pixel_3/GND.n16 pixel_3/GND.t1 461.291
+r pixel_3/GND.n16 pixel_3/GND.t18 390.324
+r pixel_3/GND.t1 pixel_3/GND.t7 372.582
+r pixel_3/GND.n22 pixel_3/GND.n21 292.5
+r pixel_3/GND.n19 pixel_3/GND.n18 292.5
+r pixel_3/GND.n3 pixel_3/GND.t5 285.709
+r pixel_3/GND.n8 pixel_3/GND.t6 268.543
+r pixel_3/GND.t4 pixel_3/GND.t3 195.161
+r pixel_3/GND.t19 pixel_3/GND.t0 177.419
+r pixel_3/GND.n12 pixel_3/GND.t2 142.139
+r pixel_3/GND.n5 pixel_3/GND.t12 134.793
+r pixel_3/GND.t18 pixel_3/GND.t4 133.065
+r pixel_3/GND.t3 pixel_3/GND.t21 133.065
+r pixel_3/GND.n17 pixel_3/GND.n16 113.704
+r pixel_3/GND.n1 pixel_3/GND.t14 79.0825
+r pixel_3/GND.n1 pixel_3/GND.t16 70.6073
+r pixel_3/GND.n18 pixel_3/GND.n17 65.0939
+r pixel_3/GND.n5 pixel_3/GND.t10 49.3485
+r pixel_3/GND.n7 pixel_3/GND.t13 47.8278
+r pixel_3/GND.n6 pixel_3/GND.t8 47.6517
+r pixel_3/GND.n15 pixel_3/GND.n14 44.9684
+r pixel_3/GND.n8 pixel_3/GND.n7 32.0005
+r pixel_3/GND.n9 pixel_3/GND.n8 27.9283
+r pixel_3/GND.n2 pixel_3/GND.n1 25.0476
+r pixel_3/GND.n13 pixel_3/GND.t9 24.462
+r pixel_3/GND.n23 pixel_3/GND.n22 22.2048
+r pixel_3/GND.n14 pixel_3/GND.t20 20.0005
+r pixel_3/GND.n6 pixel_3/GND.n5 18.2405
+r pixel_3/GND.n2 pixel_3/GND.t17 16.7741
+r pixel_3/GND.n7 pixel_3/GND.n6 8.3205
+r pixel_3/GND.n20 pixel_3/GND.n19 5.7605
+r pixel_3/GND.n19 pixel_3/GND.n15 3.2445
+r pixel_3/GND.n4 pixel_3/GND.n3 0.509252
+r pixel_3/GND.n22 pixel_3/GND.n20 0.457643
+r pixel_3/GND.n23 pixel_3/GND.n13 0.4255
+r GND pixel_3/GND.n23 0.408833
+r pixel_3/GND.n12 pixel_3/GND.n11 0.189667
+r pixel_3/GND.n3 pixel_3/GND.n2 0.150958
+r pixel_3/GND.n13 pixel_3/GND.n12 0.113
+r pixel_3/GND.n11 pixel_3/GND.n10 0.028
+r pixel_3/GND.n10 pixel_3/GND.n4 0.00516678
+r pixel_3/GND.n4 pixel_3/GND.n0 0.00103931
+r pixel_3/GND.n10 pixel_3/GND.n9 0.001
+r pixel_3/VDD.t8 pixel_3/VDD.t12 656.619
+r pixel_3/VDD.t6 pixel_3/VDD.t13 656.619
+r pixel_3/VDD.t10 pixel_3/VDD.t4 572.794
+r pixel_3/VDD.n2 pixel_3/VDD.t8 447.06
+r pixel_3/VDD.n2 pixel_3/VDD.t6 447.06
+r pixel_3/VDD.t4 pixel_3/VDD.t14 419.118
+r pixel_3/VDD.n0 pixel_3/VDD.t0 241.002
+r pixel_3/VDD.n1 pixel_3/VDD.t15 233.395
+r pixel_3/VDD.n3 pixel_3/VDD.t9 190.77
+r pixel_3/VDD.n3 pixel_3/VDD.t7 190.77
+r pixel_3/VDD.n5 pixel_3/VDD.t5 151.244
+r pixel_3/VDD.t12 pixel_3/VDD.t10 125.736
+r pixel_3/VDD.n3 pixel_3/VDD.n2 92.5027
+r pixel_3/VDD.n1 pixel_3/VDD.t11 83.5426
+r pixel_3/VDD.t13 pixel_3/VDD.t1 76.8387
+r pixel_3/VDD.n0 pixel_3/VDD.t2 61.0662
+r pixel_3/VDD.n7 pixel_3/VDD.t3 60.5832
+r pixel_3/VDD.n4 pixel_3/VDD.n3 7.8505
+r pixel_3/VDD.n4 pixel_3/VDD.n1 0.713
+r pixel_3/VDD.n6 pixel_3/VDD.n5 0.458833
+r pixel_3/VDD.n6 pixel_3/VDD.n0 0.449336
+r pixel_3/VDD.n7 pixel_3/VDD.n6 0.192167
+r pixel_3/VDD.n5 pixel_3/VDD.n4 0.1505
+r VDD pixel_3/VDD.n7 0.1255
+r VBIAS pixel_3/VBIAS.t0 135.274
+r pixel_3/VBIAS.t0 pixel_3/VBIAS.t1 78.3255
+r pixel_3/test_net pixel_3/test_net.t2 445.067
+r pixel_3/test_net pixel_3/test_net.n0 294.003
+r pixel_3/test_net.n0 pixel_3/test_net.t1 49.2505
+r pixel_3/test_net.n0 pixel_3/test_net.t0 49.2505
+r SF_IB pixel_3/SF_IB.t0 193.865
+r pixel_3/AMP_IN.n16 pixel_3/AMP_IN.t1 1473.77
+r pixel_3/AMP_IN.n0 pixel_3/AMP_IN.t0 557.071
+r pixel_3/AMP_IN.n20 pixel_3/AMP_IN.n19 1.93695
+r pixel_3/AMP_IN.n13 pixel_3/AMP_IN.n2 1.70876
+r pixel_3/AMP_IN.n23 pixel_3/AMP_IN.n22 1.70535
+r pixel_3/AMP_IN.n12 pixel_3/AMP_IN.n11 1.70264
+r pixel_3/AMP_IN.n0 pixel_3/AMP_IN.t2 0.0393284
+r PIX3_IN pixel_3/AMP_IN.n25 0.0316958
+r pixel_3/AMP_IN.n22 pixel_3/AMP_IN.n21 0.0226154
+r pixel_3/AMP_IN.n5 pixel_3/AMP_IN.n4 0.0168462
+r pixel_3/AMP_IN.n2 pixel_3/AMP_IN.n1 0.0158846
+r pixel_3/AMP_IN.n11 pixel_3/AMP_IN.n10 0.0125252
+r pixel_3/AMP_IN.n17 pixel_3/AMP_IN.n16 0.00991089
+r pixel_3/AMP_IN.n18 pixel_3/AMP_IN.n17 0.00991089
+r pixel_3/AMP_IN.n10 pixel_3/AMP_IN.n9 0.00819231
+r pixel_3/AMP_IN.n21 pixel_3/AMP_IN.n20 0.00803229
+r pixel_3/AMP_IN.n11 pixel_3/AMP_IN.n6 0.00771751
+r pixel_3/AMP_IN.n9 pixel_3/AMP_IN.n8 0.00723077
+r PIX3_IN pixel_3/AMP_IN.n0 0.00673758
+r pixel_3/AMP_IN.n8 pixel_3/AMP_IN.n7 0.00595856
+r pixel_3/AMP_IN.n19 pixel_3/AMP_IN.n18 0.00585714
+r pixel_3/AMP_IN.n22 pixel_3/AMP_IN.n15 0.00530769
+r pixel_3/AMP_IN.n12 pixel_3/AMP_IN.n3 0.0030931
+r pixel_3/AMP_IN.n13 pixel_3/AMP_IN.n12 0.0027013
+r pixel_3/AMP_IN.n24 pixel_3/AMP_IN.n23 0.00229606
+r pixel_3/AMP_IN.n23 pixel_3/AMP_IN.n14 0.00229606
+r pixel_3/AMP_IN.n6 pixel_3/AMP_IN.n5 0.00146154
+r pixel_3/AMP_IN.n14 pixel_3/AMP_IN.n13 0.0012435
+r pixel_3/AMP_IN.n25 pixel_3/AMP_IN.n24 0.00116642
+r NB1 pixel_3/NB1.t0 787.41
+r ROW_SEL1 pixel_3/ROW_SEL.t0 208.02
+r pixel_3/PIX_OUT.n2 pixel_3/PIX_OUT.t0 48.288
+r PIX_OUT0 pixel_3/PIX_OUT.n8 0.400391
+r pixel_3/PIX_OUT.n7 pixel_3/PIX_OUT.n1 0.0160842
+r pixel_3/PIX_OUT.n7 pixel_3/PIX_OUT.n6 0.0160842
+r pixel_3/PIX_OUT.n5 pixel_3/PIX_OUT.n3 0.00270588
+r pixel_3/PIX_OUT.n8 pixel_3/PIX_OUT.n7 0.00100108
+r pixel_3/PIX_OUT.n5 pixel_3/PIX_OUT.n4 0.00100001
+r pixel_3/PIX_OUT.n8 pixel_3/PIX_OUT.n0 0.00100001
+r pixel_3/PIX_OUT.n3 pixel_3/PIX_OUT.n2 0.00050218
+r pixel_3/PIX_OUT.n7 pixel_3/PIX_OUT.n5 0.000500851
+r VREF pixel_3/VREF.t0 1432.19
+r NB2 pixel_3/NB2.t0 85.5503
+r CSA_VREF pixel_3/CSA_VREF.t0 467.942
+r pixel_4/GND.t7 pixel_4/GND.t11 958.066
+r pixel_4/GND.t11 pixel_4/GND.t19 709.678
+r pixel_4/GND.t0 pixel_4/GND.t15 656.452
+r pixel_4/GND.n16 pixel_4/GND.t1 461.291
+r pixel_4/GND.n16 pixel_4/GND.t18 390.324
+r pixel_4/GND.t1 pixel_4/GND.t7 372.582
+r pixel_4/GND.n22 pixel_4/GND.n21 292.5
+r pixel_4/GND.n19 pixel_4/GND.n18 292.5
+r pixel_4/GND.n3 pixel_4/GND.t5 285.709
+r pixel_4/GND.n8 pixel_4/GND.t6 268.543
+r pixel_4/GND.t4 pixel_4/GND.t3 195.161
+r pixel_4/GND.t19 pixel_4/GND.t0 177.419
+r pixel_4/GND.n12 pixel_4/GND.t2 142.139
+r pixel_4/GND.n5 pixel_4/GND.t12 134.793
+r pixel_4/GND.t18 pixel_4/GND.t4 133.065
+r pixel_4/GND.t3 pixel_4/GND.t21 133.065
+r pixel_4/GND.n17 pixel_4/GND.n16 113.704
+r pixel_4/GND.n1 pixel_4/GND.t14 79.0825
+r pixel_4/GND.n1 pixel_4/GND.t16 70.6073
+r pixel_4/GND.n18 pixel_4/GND.n17 65.0939
+r pixel_4/GND.n5 pixel_4/GND.t10 49.3485
+r pixel_4/GND.n7 pixel_4/GND.t13 47.8278
+r pixel_4/GND.n6 pixel_4/GND.t8 47.6517
+r pixel_4/GND.n15 pixel_4/GND.n14 44.9684
+r pixel_4/GND.n8 pixel_4/GND.n7 32.0005
+r pixel_4/GND.n9 pixel_4/GND.n8 27.9283
+r pixel_4/GND.n2 pixel_4/GND.n1 25.0476
+r pixel_4/GND.n13 pixel_4/GND.t9 24.462
+r pixel_4/GND.n23 pixel_4/GND.n22 22.2048
+r pixel_4/GND.n14 pixel_4/GND.t20 20.0005
+r pixel_4/GND.n6 pixel_4/GND.n5 18.2405
+r pixel_4/GND.n2 pixel_4/GND.t17 16.7741
+r pixel_4/GND.n7 pixel_4/GND.n6 8.3205
+r pixel_4/GND.n20 pixel_4/GND.n19 5.7605
+r pixel_4/GND.n19 pixel_4/GND.n15 3.2445
+r pixel_4/GND.n4 pixel_4/GND.n3 0.509252
+r pixel_4/GND.n22 pixel_4/GND.n20 0.457643
+r pixel_4/GND.n23 pixel_4/GND.n13 0.4255
+r GND pixel_4/GND.n23 0.408833
+r pixel_4/GND.n12 pixel_4/GND.n11 0.189667
+r pixel_4/GND.n3 pixel_4/GND.n2 0.150958
+r pixel_4/GND.n13 pixel_4/GND.n12 0.113
+r pixel_4/GND.n11 pixel_4/GND.n10 0.028
+r pixel_4/GND.n10 pixel_4/GND.n4 0.00516678
+r pixel_4/GND.n4 pixel_4/GND.n0 0.00103931
+r pixel_4/GND.n10 pixel_4/GND.n9 0.001
+r pixel_4/VDD.t8 pixel_4/VDD.t12 656.619
+r pixel_4/VDD.t6 pixel_4/VDD.t13 656.619
+r pixel_4/VDD.t10 pixel_4/VDD.t4 572.794
+r pixel_4/VDD.n2 pixel_4/VDD.t8 447.06
+r pixel_4/VDD.n2 pixel_4/VDD.t6 447.06
+r pixel_4/VDD.t4 pixel_4/VDD.t14 419.118
+r pixel_4/VDD.n0 pixel_4/VDD.t0 241.002
+r pixel_4/VDD.n1 pixel_4/VDD.t15 233.395
+r pixel_4/VDD.n3 pixel_4/VDD.t9 190.77
+r pixel_4/VDD.n3 pixel_4/VDD.t7 190.77
+r pixel_4/VDD.n5 pixel_4/VDD.t5 151.244
+r pixel_4/VDD.t12 pixel_4/VDD.t10 125.736
+r pixel_4/VDD.n3 pixel_4/VDD.n2 92.5027
+r pixel_4/VDD.n1 pixel_4/VDD.t11 83.5426
+r pixel_4/VDD.t13 pixel_4/VDD.t1 76.8387
+r pixel_4/VDD.n0 pixel_4/VDD.t2 61.0662
+r pixel_4/VDD.n7 pixel_4/VDD.t3 60.5832
+r pixel_4/VDD.n4 pixel_4/VDD.n3 7.8505
+r pixel_4/VDD.n4 pixel_4/VDD.n1 0.713
+r pixel_4/VDD.n6 pixel_4/VDD.n5 0.458833
+r pixel_4/VDD.n6 pixel_4/VDD.n0 0.449336
+r pixel_4/VDD.n7 pixel_4/VDD.n6 0.192167
+r pixel_4/VDD.n5 pixel_4/VDD.n4 0.1505
+r VDD pixel_4/VDD.n7 0.1255
+r VBIAS pixel_4/VBIAS.t0 135.274
+r pixel_4/VBIAS.t0 pixel_4/VBIAS.t1 78.3255
+r pixel_4/test_net pixel_4/test_net.t2 445.067
+r pixel_4/test_net pixel_4/test_net.n0 294.003
+r pixel_4/test_net.n0 pixel_4/test_net.t1 49.2505
+r pixel_4/test_net.n0 pixel_4/test_net.t0 49.2505
+r SF_IB pixel_4/SF_IB.t0 193.865
+r pixel_4/AMP_IN.n16 pixel_4/AMP_IN.t1 1473.77
+r pixel_4/AMP_IN.n0 pixel_4/AMP_IN.t0 557.071
+r pixel_4/AMP_IN.n20 pixel_4/AMP_IN.n19 1.93695
+r pixel_4/AMP_IN.n13 pixel_4/AMP_IN.n2 1.70876
+r pixel_4/AMP_IN.n23 pixel_4/AMP_IN.n22 1.70535
+r pixel_4/AMP_IN.n12 pixel_4/AMP_IN.n11 1.70264
+r pixel_4/AMP_IN.n0 pixel_4/AMP_IN.t2 0.0393284
+r PIX4_IN pixel_4/AMP_IN.n25 0.0316958
+r pixel_4/AMP_IN.n22 pixel_4/AMP_IN.n21 0.0226154
+r pixel_4/AMP_IN.n5 pixel_4/AMP_IN.n4 0.0168462
+r pixel_4/AMP_IN.n2 pixel_4/AMP_IN.n1 0.0158846
+r pixel_4/AMP_IN.n11 pixel_4/AMP_IN.n10 0.0125252
+r pixel_4/AMP_IN.n17 pixel_4/AMP_IN.n16 0.00991089
+r pixel_4/AMP_IN.n18 pixel_4/AMP_IN.n17 0.00991089
+r pixel_4/AMP_IN.n10 pixel_4/AMP_IN.n9 0.00819231
+r pixel_4/AMP_IN.n21 pixel_4/AMP_IN.n20 0.00803229
+r pixel_4/AMP_IN.n11 pixel_4/AMP_IN.n6 0.00771751
+r pixel_4/AMP_IN.n9 pixel_4/AMP_IN.n8 0.00723077
+r PIX4_IN pixel_4/AMP_IN.n0 0.00673758
+r pixel_4/AMP_IN.n8 pixel_4/AMP_IN.n7 0.00595856
+r pixel_4/AMP_IN.n19 pixel_4/AMP_IN.n18 0.00585714
+r pixel_4/AMP_IN.n22 pixel_4/AMP_IN.n15 0.00530769
+r pixel_4/AMP_IN.n12 pixel_4/AMP_IN.n3 0.0030931
+r pixel_4/AMP_IN.n13 pixel_4/AMP_IN.n12 0.0027013
+r pixel_4/AMP_IN.n24 pixel_4/AMP_IN.n23 0.00229606
+r pixel_4/AMP_IN.n23 pixel_4/AMP_IN.n14 0.00229606
+r pixel_4/AMP_IN.n6 pixel_4/AMP_IN.n5 0.00146154
+r pixel_4/AMP_IN.n14 pixel_4/AMP_IN.n13 0.0012435
+r pixel_4/AMP_IN.n25 pixel_4/AMP_IN.n24 0.00116642
+r NB1 pixel_4/NB1.t0 787.41
+r ROW_SEL1 pixel_4/ROW_SEL.t0 208.02
+r pixel_4/PIX_OUT.n2 pixel_4/PIX_OUT.t0 48.288
+r PIX_OUT1 pixel_4/PIX_OUT.n8 0.400391
+r pixel_4/PIX_OUT.n7 pixel_4/PIX_OUT.n1 0.0160842
+r pixel_4/PIX_OUT.n7 pixel_4/PIX_OUT.n6 0.0160842
+r pixel_4/PIX_OUT.n5 pixel_4/PIX_OUT.n3 0.00270588
+r pixel_4/PIX_OUT.n8 pixel_4/PIX_OUT.n7 0.00100108
+r pixel_4/PIX_OUT.n5 pixel_4/PIX_OUT.n4 0.00100001
+r pixel_4/PIX_OUT.n8 pixel_4/PIX_OUT.n0 0.00100001
+r pixel_4/PIX_OUT.n3 pixel_4/PIX_OUT.n2 0.00050218
+r pixel_4/PIX_OUT.n7 pixel_4/PIX_OUT.n5 0.000500851
+r VREF pixel_4/VREF.t0 1432.19
+r NB2 pixel_4/NB2.t0 85.5503
+r CSA_VREF pixel_4/CSA_VREF.t0 467.942
+r pixel_5/GND.t7 pixel_5/GND.t11 958.066
+r pixel_5/GND.t11 pixel_5/GND.t19 709.678
+r pixel_5/GND.t0 pixel_5/GND.t15 656.452
+r pixel_5/GND.n16 pixel_5/GND.t1 461.291
+r pixel_5/GND.n16 pixel_5/GND.t18 390.324
+r pixel_5/GND.t1 pixel_5/GND.t7 372.582
+r pixel_5/GND.n22 pixel_5/GND.n21 292.5
+r pixel_5/GND.n19 pixel_5/GND.n18 292.5
+r pixel_5/GND.n3 pixel_5/GND.t5 285.709
+r pixel_5/GND.n8 pixel_5/GND.t6 268.543
+r pixel_5/GND.t4 pixel_5/GND.t3 195.161
+r pixel_5/GND.t19 pixel_5/GND.t0 177.419
+r pixel_5/GND.n12 pixel_5/GND.t2 142.139
+r pixel_5/GND.n5 pixel_5/GND.t12 134.793
+r pixel_5/GND.t18 pixel_5/GND.t4 133.065
+r pixel_5/GND.t3 pixel_5/GND.t21 133.065
+r pixel_5/GND.n17 pixel_5/GND.n16 113.704
+r pixel_5/GND.n1 pixel_5/GND.t14 79.0825
+r pixel_5/GND.n1 pixel_5/GND.t16 70.6073
+r pixel_5/GND.n18 pixel_5/GND.n17 65.0939
+r pixel_5/GND.n5 pixel_5/GND.t10 49.3485
+r pixel_5/GND.n7 pixel_5/GND.t13 47.8278
+r pixel_5/GND.n6 pixel_5/GND.t8 47.6517
+r pixel_5/GND.n15 pixel_5/GND.n14 44.9684
+r pixel_5/GND.n8 pixel_5/GND.n7 32.0005
+r pixel_5/GND.n9 pixel_5/GND.n8 27.9283
+r pixel_5/GND.n2 pixel_5/GND.n1 25.0476
+r pixel_5/GND.n13 pixel_5/GND.t9 24.462
+r pixel_5/GND.n23 pixel_5/GND.n22 22.2048
+r pixel_5/GND.n14 pixel_5/GND.t20 20.0005
+r pixel_5/GND.n6 pixel_5/GND.n5 18.2405
+r pixel_5/GND.n2 pixel_5/GND.t17 16.7741
+r pixel_5/GND.n7 pixel_5/GND.n6 8.3205
+r pixel_5/GND.n20 pixel_5/GND.n19 5.7605
+r pixel_5/GND.n19 pixel_5/GND.n15 3.2445
+r pixel_5/GND.n4 pixel_5/GND.n3 0.509252
+r pixel_5/GND.n22 pixel_5/GND.n20 0.457643
+r pixel_5/GND.n23 pixel_5/GND.n13 0.4255
+r GND pixel_5/GND.n23 0.408833
+r pixel_5/GND.n12 pixel_5/GND.n11 0.189667
+r pixel_5/GND.n3 pixel_5/GND.n2 0.150958
+r pixel_5/GND.n13 pixel_5/GND.n12 0.113
+r pixel_5/GND.n11 pixel_5/GND.n10 0.028
+r pixel_5/GND.n10 pixel_5/GND.n4 0.00516678
+r pixel_5/GND.n4 pixel_5/GND.n0 0.00103931
+r pixel_5/GND.n10 pixel_5/GND.n9 0.001
+r pixel_5/VDD.t8 pixel_5/VDD.t12 656.619
+r pixel_5/VDD.t6 pixel_5/VDD.t13 656.619
+r pixel_5/VDD.t10 pixel_5/VDD.t4 572.794
+r pixel_5/VDD.n2 pixel_5/VDD.t8 447.06
+r pixel_5/VDD.n2 pixel_5/VDD.t6 447.06
+r pixel_5/VDD.t4 pixel_5/VDD.t14 419.118
+r pixel_5/VDD.n0 pixel_5/VDD.t0 241.002
+r pixel_5/VDD.n1 pixel_5/VDD.t15 233.395
+r pixel_5/VDD.n3 pixel_5/VDD.t9 190.77
+r pixel_5/VDD.n3 pixel_5/VDD.t7 190.77
+r pixel_5/VDD.n5 pixel_5/VDD.t5 151.244
+r pixel_5/VDD.t12 pixel_5/VDD.t10 125.736
+r pixel_5/VDD.n3 pixel_5/VDD.n2 92.5027
+r pixel_5/VDD.n1 pixel_5/VDD.t11 83.5426
+r pixel_5/VDD.t13 pixel_5/VDD.t1 76.8387
+r pixel_5/VDD.n0 pixel_5/VDD.t2 61.0662
+r pixel_5/VDD.n7 pixel_5/VDD.t3 60.5832
+r pixel_5/VDD.n4 pixel_5/VDD.n3 7.8505
+r pixel_5/VDD.n4 pixel_5/VDD.n1 0.713
+r pixel_5/VDD.n6 pixel_5/VDD.n5 0.458833
+r pixel_5/VDD.n6 pixel_5/VDD.n0 0.449336
+r pixel_5/VDD.n7 pixel_5/VDD.n6 0.192167
+r pixel_5/VDD.n5 pixel_5/VDD.n4 0.1505
+r VDD pixel_5/VDD.n7 0.1255
+r VBIAS pixel_5/VBIAS.t0 135.274
+r pixel_5/VBIAS.t0 pixel_5/VBIAS.t1 78.3255
+r pixel_5/test_net pixel_5/test_net.t2 445.067
+r pixel_5/test_net pixel_5/test_net.n0 294.003
+r pixel_5/test_net.n0 pixel_5/test_net.t1 49.2505
+r pixel_5/test_net.n0 pixel_5/test_net.t0 49.2505
+r SF_IB pixel_5/SF_IB.t0 193.865
+r pixel_5/AMP_IN.n16 pixel_5/AMP_IN.t1 1473.77
+r pixel_5/AMP_IN.n0 pixel_5/AMP_IN.t0 557.071
+r pixel_5/AMP_IN.n20 pixel_5/AMP_IN.n19 1.93695
+r pixel_5/AMP_IN.n13 pixel_5/AMP_IN.n2 1.70876
+r pixel_5/AMP_IN.n23 pixel_5/AMP_IN.n22 1.70535
+r pixel_5/AMP_IN.n12 pixel_5/AMP_IN.n11 1.70264
+r pixel_5/AMP_IN.n0 pixel_5/AMP_IN.t2 0.0393284
+r PIX5_IN pixel_5/AMP_IN.n25 0.0316958
+r pixel_5/AMP_IN.n22 pixel_5/AMP_IN.n21 0.0226154
+r pixel_5/AMP_IN.n5 pixel_5/AMP_IN.n4 0.0168462
+r pixel_5/AMP_IN.n2 pixel_5/AMP_IN.n1 0.0158846
+r pixel_5/AMP_IN.n11 pixel_5/AMP_IN.n10 0.0125252
+r pixel_5/AMP_IN.n17 pixel_5/AMP_IN.n16 0.00991089
+r pixel_5/AMP_IN.n18 pixel_5/AMP_IN.n17 0.00991089
+r pixel_5/AMP_IN.n10 pixel_5/AMP_IN.n9 0.00819231
+r pixel_5/AMP_IN.n21 pixel_5/AMP_IN.n20 0.00803229
+r pixel_5/AMP_IN.n11 pixel_5/AMP_IN.n6 0.00771751
+r pixel_5/AMP_IN.n9 pixel_5/AMP_IN.n8 0.00723077
+r PIX5_IN pixel_5/AMP_IN.n0 0.00673758
+r pixel_5/AMP_IN.n8 pixel_5/AMP_IN.n7 0.00595856
+r pixel_5/AMP_IN.n19 pixel_5/AMP_IN.n18 0.00585714
+r pixel_5/AMP_IN.n22 pixel_5/AMP_IN.n15 0.00530769
+r pixel_5/AMP_IN.n12 pixel_5/AMP_IN.n3 0.0030931
+r pixel_5/AMP_IN.n13 pixel_5/AMP_IN.n12 0.0027013
+r pixel_5/AMP_IN.n24 pixel_5/AMP_IN.n23 0.00229606
+r pixel_5/AMP_IN.n23 pixel_5/AMP_IN.n14 0.00229606
+r pixel_5/AMP_IN.n6 pixel_5/AMP_IN.n5 0.00146154
+r pixel_5/AMP_IN.n14 pixel_5/AMP_IN.n13 0.0012435
+r pixel_5/AMP_IN.n25 pixel_5/AMP_IN.n24 0.00116642
+r NB1 pixel_5/NB1.t0 787.41
+r ROW_SEL1 pixel_5/ROW_SEL.t0 208.02
+r pixel_5/PIX_OUT.n2 pixel_5/PIX_OUT.t0 48.288
+r PIX_OUT2 pixel_5/PIX_OUT.n8 0.400391
+r pixel_5/PIX_OUT.n7 pixel_5/PIX_OUT.n1 0.0160842
+r pixel_5/PIX_OUT.n7 pixel_5/PIX_OUT.n6 0.0160842
+r pixel_5/PIX_OUT.n5 pixel_5/PIX_OUT.n3 0.00270588
+r pixel_5/PIX_OUT.n8 pixel_5/PIX_OUT.n7 0.00100108
+r pixel_5/PIX_OUT.n5 pixel_5/PIX_OUT.n4 0.00100001
+r pixel_5/PIX_OUT.n8 pixel_5/PIX_OUT.n0 0.00100001
+r pixel_5/PIX_OUT.n3 pixel_5/PIX_OUT.n2 0.00050218
+r pixel_5/PIX_OUT.n7 pixel_5/PIX_OUT.n5 0.000500851
+r VREF pixel_5/VREF.t0 1432.19
+r NB2 pixel_5/NB2.t0 85.5503
+r CSA_VREF pixel_5/CSA_VREF.t0 467.942
+r pixel_6/GND.t7 pixel_6/GND.t11 958.066
+r pixel_6/GND.t11 pixel_6/GND.t19 709.678
+r pixel_6/GND.t0 pixel_6/GND.t15 656.452
+r pixel_6/GND.n16 pixel_6/GND.t1 461.291
+r pixel_6/GND.n16 pixel_6/GND.t18 390.324
+r pixel_6/GND.t1 pixel_6/GND.t7 372.582
+r pixel_6/GND.n22 pixel_6/GND.n21 292.5
+r pixel_6/GND.n19 pixel_6/GND.n18 292.5
+r pixel_6/GND.n3 pixel_6/GND.t5 285.709
+r pixel_6/GND.n8 pixel_6/GND.t6 268.543
+r pixel_6/GND.t4 pixel_6/GND.t3 195.161
+r pixel_6/GND.t19 pixel_6/GND.t0 177.419
+r pixel_6/GND.n12 pixel_6/GND.t2 142.139
+r pixel_6/GND.n5 pixel_6/GND.t12 134.793
+r pixel_6/GND.t18 pixel_6/GND.t4 133.065
+r pixel_6/GND.t3 pixel_6/GND.t21 133.065
+r pixel_6/GND.n17 pixel_6/GND.n16 113.704
+r pixel_6/GND.n1 pixel_6/GND.t14 79.0825
+r pixel_6/GND.n1 pixel_6/GND.t16 70.6073
+r pixel_6/GND.n18 pixel_6/GND.n17 65.0939
+r pixel_6/GND.n5 pixel_6/GND.t10 49.3485
+r pixel_6/GND.n7 pixel_6/GND.t13 47.8278
+r pixel_6/GND.n6 pixel_6/GND.t8 47.6517
+r pixel_6/GND.n15 pixel_6/GND.n14 44.9684
+r pixel_6/GND.n8 pixel_6/GND.n7 32.0005
+r pixel_6/GND.n9 pixel_6/GND.n8 27.9283
+r pixel_6/GND.n2 pixel_6/GND.n1 25.0476
+r pixel_6/GND.n13 pixel_6/GND.t9 24.462
+r pixel_6/GND.n23 pixel_6/GND.n22 22.2048
+r pixel_6/GND.n14 pixel_6/GND.t20 20.0005
+r pixel_6/GND.n6 pixel_6/GND.n5 18.2405
+r pixel_6/GND.n2 pixel_6/GND.t17 16.7741
+r pixel_6/GND.n7 pixel_6/GND.n6 8.3205
+r pixel_6/GND.n20 pixel_6/GND.n19 5.7605
+r pixel_6/GND.n19 pixel_6/GND.n15 3.2445
+r pixel_6/GND.n4 pixel_6/GND.n3 0.509252
+r pixel_6/GND.n22 pixel_6/GND.n20 0.457643
+r pixel_6/GND.n23 pixel_6/GND.n13 0.4255
+r GND pixel_6/GND.n23 0.408833
+r pixel_6/GND.n12 pixel_6/GND.n11 0.189667
+r pixel_6/GND.n3 pixel_6/GND.n2 0.150958
+r pixel_6/GND.n13 pixel_6/GND.n12 0.113
+r pixel_6/GND.n11 pixel_6/GND.n10 0.028
+r pixel_6/GND.n10 pixel_6/GND.n4 0.00516678
+r pixel_6/GND.n4 pixel_6/GND.n0 0.00103931
+r pixel_6/GND.n10 pixel_6/GND.n9 0.001
+r pixel_6/VDD.t8 pixel_6/VDD.t12 656.619
+r pixel_6/VDD.t6 pixel_6/VDD.t13 656.619
+r pixel_6/VDD.t10 pixel_6/VDD.t4 572.794
+r pixel_6/VDD.n2 pixel_6/VDD.t8 447.06
+r pixel_6/VDD.n2 pixel_6/VDD.t6 447.06
+r pixel_6/VDD.t4 pixel_6/VDD.t14 419.118
+r pixel_6/VDD.n0 pixel_6/VDD.t0 241.002
+r pixel_6/VDD.n1 pixel_6/VDD.t15 233.395
+r pixel_6/VDD.n3 pixel_6/VDD.t9 190.77
+r pixel_6/VDD.n3 pixel_6/VDD.t7 190.77
+r pixel_6/VDD.n5 pixel_6/VDD.t5 151.244
+r pixel_6/VDD.t12 pixel_6/VDD.t10 125.736
+r pixel_6/VDD.n3 pixel_6/VDD.n2 92.5027
+r pixel_6/VDD.n1 pixel_6/VDD.t11 83.5426
+r pixel_6/VDD.t13 pixel_6/VDD.t1 76.8387
+r pixel_6/VDD.n0 pixel_6/VDD.t2 61.0662
+r pixel_6/VDD.n7 pixel_6/VDD.t3 60.5832
+r pixel_6/VDD.n4 pixel_6/VDD.n3 7.8505
+r pixel_6/VDD.n4 pixel_6/VDD.n1 0.713
+r pixel_6/VDD.n6 pixel_6/VDD.n5 0.458833
+r pixel_6/VDD.n6 pixel_6/VDD.n0 0.449336
+r pixel_6/VDD.n7 pixel_6/VDD.n6 0.192167
+r pixel_6/VDD.n5 pixel_6/VDD.n4 0.1505
+r VDD pixel_6/VDD.n7 0.1255
+r VBIAS pixel_6/VBIAS.t0 135.274
+r pixel_6/VBIAS.t0 pixel_6/VBIAS.t1 78.3255
+r pixel_6/test_net pixel_6/test_net.t2 445.067
+r pixel_6/test_net pixel_6/test_net.n0 294.003
+r pixel_6/test_net.n0 pixel_6/test_net.t1 49.2505
+r pixel_6/test_net.n0 pixel_6/test_net.t0 49.2505
+r SF_IB pixel_6/SF_IB.t0 193.865
+r pixel_6/AMP_IN.n16 pixel_6/AMP_IN.t1 1473.77
+r pixel_6/AMP_IN.n0 pixel_6/AMP_IN.t0 557.071
+r pixel_6/AMP_IN.n20 pixel_6/AMP_IN.n19 1.93695
+r pixel_6/AMP_IN.n13 pixel_6/AMP_IN.n2 1.70876
+r pixel_6/AMP_IN.n23 pixel_6/AMP_IN.n22 1.70535
+r pixel_6/AMP_IN.n12 pixel_6/AMP_IN.n11 1.70264
+r pixel_6/AMP_IN.n0 pixel_6/AMP_IN.t2 0.0393284
+r PIX6_IN pixel_6/AMP_IN.n25 0.0316958
+r pixel_6/AMP_IN.n22 pixel_6/AMP_IN.n21 0.0226154
+r pixel_6/AMP_IN.n5 pixel_6/AMP_IN.n4 0.0168462
+r pixel_6/AMP_IN.n2 pixel_6/AMP_IN.n1 0.0158846
+r pixel_6/AMP_IN.n11 pixel_6/AMP_IN.n10 0.0125252
+r pixel_6/AMP_IN.n17 pixel_6/AMP_IN.n16 0.00991089
+r pixel_6/AMP_IN.n18 pixel_6/AMP_IN.n17 0.00991089
+r pixel_6/AMP_IN.n10 pixel_6/AMP_IN.n9 0.00819231
+r pixel_6/AMP_IN.n21 pixel_6/AMP_IN.n20 0.00803229
+r pixel_6/AMP_IN.n11 pixel_6/AMP_IN.n6 0.00771751
+r pixel_6/AMP_IN.n9 pixel_6/AMP_IN.n8 0.00723077
+r PIX6_IN pixel_6/AMP_IN.n0 0.00673758
+r pixel_6/AMP_IN.n8 pixel_6/AMP_IN.n7 0.00595856
+r pixel_6/AMP_IN.n19 pixel_6/AMP_IN.n18 0.00585714
+r pixel_6/AMP_IN.n22 pixel_6/AMP_IN.n15 0.00530769
+r pixel_6/AMP_IN.n12 pixel_6/AMP_IN.n3 0.0030931
+r pixel_6/AMP_IN.n13 pixel_6/AMP_IN.n12 0.0027013
+r pixel_6/AMP_IN.n24 pixel_6/AMP_IN.n23 0.00229606
+r pixel_6/AMP_IN.n23 pixel_6/AMP_IN.n14 0.00229606
+r pixel_6/AMP_IN.n6 pixel_6/AMP_IN.n5 0.00146154
+r pixel_6/AMP_IN.n14 pixel_6/AMP_IN.n13 0.0012435
+r pixel_6/AMP_IN.n25 pixel_6/AMP_IN.n24 0.00116642
+r NB1 pixel_6/NB1.t0 787.41
+r ROW_SEL2 pixel_6/ROW_SEL.t0 208.02
+r pixel_6/PIX_OUT.n2 pixel_6/PIX_OUT.t0 48.288
+r PIX_OUT0 pixel_6/PIX_OUT.n8 0.400391
+r pixel_6/PIX_OUT.n7 pixel_6/PIX_OUT.n1 0.0160842
+r pixel_6/PIX_OUT.n7 pixel_6/PIX_OUT.n6 0.0160842
+r pixel_6/PIX_OUT.n5 pixel_6/PIX_OUT.n3 0.00270588
+r pixel_6/PIX_OUT.n8 pixel_6/PIX_OUT.n7 0.00100108
+r pixel_6/PIX_OUT.n5 pixel_6/PIX_OUT.n4 0.00100001
+r pixel_6/PIX_OUT.n8 pixel_6/PIX_OUT.n0 0.00100001
+r pixel_6/PIX_OUT.n3 pixel_6/PIX_OUT.n2 0.00050218
+r pixel_6/PIX_OUT.n7 pixel_6/PIX_OUT.n5 0.000500851
+r VREF pixel_6/VREF.t0 1432.19
+r NB2 pixel_6/NB2.t0 85.5503
+r CSA_VREF pixel_6/CSA_VREF.t0 467.942
+r pixel_7/GND.t7 pixel_7/GND.t11 958.066
+r pixel_7/GND.t11 pixel_7/GND.t19 709.678
+r pixel_7/GND.t0 pixel_7/GND.t15 656.452
+r pixel_7/GND.n16 pixel_7/GND.t1 461.291
+r pixel_7/GND.n16 pixel_7/GND.t18 390.324
+r pixel_7/GND.t1 pixel_7/GND.t7 372.582
+r pixel_7/GND.n22 pixel_7/GND.n21 292.5
+r pixel_7/GND.n19 pixel_7/GND.n18 292.5
+r pixel_7/GND.n3 pixel_7/GND.t5 285.709
+r pixel_7/GND.n8 pixel_7/GND.t6 268.543
+r pixel_7/GND.t4 pixel_7/GND.t3 195.161
+r pixel_7/GND.t19 pixel_7/GND.t0 177.419
+r pixel_7/GND.n12 pixel_7/GND.t2 142.139
+r pixel_7/GND.n5 pixel_7/GND.t12 134.793
+r pixel_7/GND.t18 pixel_7/GND.t4 133.065
+r pixel_7/GND.t3 pixel_7/GND.t21 133.065
+r pixel_7/GND.n17 pixel_7/GND.n16 113.704
+r pixel_7/GND.n1 pixel_7/GND.t14 79.0825
+r pixel_7/GND.n1 pixel_7/GND.t16 70.6073
+r pixel_7/GND.n18 pixel_7/GND.n17 65.0939
+r pixel_7/GND.n5 pixel_7/GND.t10 49.3485
+r pixel_7/GND.n7 pixel_7/GND.t13 47.8278
+r pixel_7/GND.n6 pixel_7/GND.t8 47.6517
+r pixel_7/GND.n15 pixel_7/GND.n14 44.9684
+r pixel_7/GND.n8 pixel_7/GND.n7 32.0005
+r pixel_7/GND.n9 pixel_7/GND.n8 27.9283
+r pixel_7/GND.n2 pixel_7/GND.n1 25.0476
+r pixel_7/GND.n13 pixel_7/GND.t9 24.462
+r pixel_7/GND.n23 pixel_7/GND.n22 22.2048
+r pixel_7/GND.n14 pixel_7/GND.t20 20.0005
+r pixel_7/GND.n6 pixel_7/GND.n5 18.2405
+r pixel_7/GND.n2 pixel_7/GND.t17 16.7741
+r pixel_7/GND.n7 pixel_7/GND.n6 8.3205
+r pixel_7/GND.n20 pixel_7/GND.n19 5.7605
+r pixel_7/GND.n19 pixel_7/GND.n15 3.2445
+r pixel_7/GND.n4 pixel_7/GND.n3 0.509252
+r pixel_7/GND.n22 pixel_7/GND.n20 0.457643
+r pixel_7/GND.n23 pixel_7/GND.n13 0.4255
+r GND pixel_7/GND.n23 0.408833
+r pixel_7/GND.n12 pixel_7/GND.n11 0.189667
+r pixel_7/GND.n3 pixel_7/GND.n2 0.150958
+r pixel_7/GND.n13 pixel_7/GND.n12 0.113
+r pixel_7/GND.n11 pixel_7/GND.n10 0.028
+r pixel_7/GND.n10 pixel_7/GND.n4 0.00516678
+r pixel_7/GND.n4 pixel_7/GND.n0 0.00103931
+r pixel_7/GND.n10 pixel_7/GND.n9 0.001
+r pixel_7/VDD.t8 pixel_7/VDD.t12 656.619
+r pixel_7/VDD.t6 pixel_7/VDD.t13 656.619
+r pixel_7/VDD.t10 pixel_7/VDD.t4 572.794
+r pixel_7/VDD.n2 pixel_7/VDD.t8 447.06
+r pixel_7/VDD.n2 pixel_7/VDD.t6 447.06
+r pixel_7/VDD.t4 pixel_7/VDD.t14 419.118
+r pixel_7/VDD.n0 pixel_7/VDD.t0 241.002
+r pixel_7/VDD.n1 pixel_7/VDD.t15 233.395
+r pixel_7/VDD.n3 pixel_7/VDD.t9 190.77
+r pixel_7/VDD.n3 pixel_7/VDD.t7 190.77
+r pixel_7/VDD.n5 pixel_7/VDD.t5 151.244
+r pixel_7/VDD.t12 pixel_7/VDD.t10 125.736
+r pixel_7/VDD.n3 pixel_7/VDD.n2 92.5027
+r pixel_7/VDD.n1 pixel_7/VDD.t11 83.5426
+r pixel_7/VDD.t13 pixel_7/VDD.t1 76.8387
+r pixel_7/VDD.n0 pixel_7/VDD.t2 61.0662
+r pixel_7/VDD.n7 pixel_7/VDD.t3 60.5832
+r pixel_7/VDD.n4 pixel_7/VDD.n3 7.8505
+r pixel_7/VDD.n4 pixel_7/VDD.n1 0.713
+r pixel_7/VDD.n6 pixel_7/VDD.n5 0.458833
+r pixel_7/VDD.n6 pixel_7/VDD.n0 0.449336
+r pixel_7/VDD.n7 pixel_7/VDD.n6 0.192167
+r pixel_7/VDD.n5 pixel_7/VDD.n4 0.1505
+r VDD pixel_7/VDD.n7 0.1255
+r VBIAS pixel_7/VBIAS.t0 135.274
+r pixel_7/VBIAS.t0 pixel_7/VBIAS.t1 78.3255
+r pixel_7/test_net pixel_7/test_net.t2 445.067
+r pixel_7/test_net pixel_7/test_net.n0 294.003
+r pixel_7/test_net.n0 pixel_7/test_net.t1 49.2505
+r pixel_7/test_net.n0 pixel_7/test_net.t0 49.2505
+r SF_IB pixel_7/SF_IB.t0 193.865
+r pixel_7/AMP_IN.n16 pixel_7/AMP_IN.t1 1473.77
+r pixel_7/AMP_IN.n0 pixel_7/AMP_IN.t0 557.071
+r pixel_7/AMP_IN.n20 pixel_7/AMP_IN.n19 1.93695
+r pixel_7/AMP_IN.n13 pixel_7/AMP_IN.n2 1.70876
+r pixel_7/AMP_IN.n23 pixel_7/AMP_IN.n22 1.70535
+r pixel_7/AMP_IN.n12 pixel_7/AMP_IN.n11 1.70264
+r pixel_7/AMP_IN.n0 pixel_7/AMP_IN.t2 0.0393284
+r PIX7_IN pixel_7/AMP_IN.n25 0.0316958
+r pixel_7/AMP_IN.n22 pixel_7/AMP_IN.n21 0.0226154
+r pixel_7/AMP_IN.n5 pixel_7/AMP_IN.n4 0.0168462
+r pixel_7/AMP_IN.n2 pixel_7/AMP_IN.n1 0.0158846
+r pixel_7/AMP_IN.n11 pixel_7/AMP_IN.n10 0.0125252
+r pixel_7/AMP_IN.n17 pixel_7/AMP_IN.n16 0.00991089
+r pixel_7/AMP_IN.n18 pixel_7/AMP_IN.n17 0.00991089
+r pixel_7/AMP_IN.n10 pixel_7/AMP_IN.n9 0.00819231
+r pixel_7/AMP_IN.n21 pixel_7/AMP_IN.n20 0.00803229
+r pixel_7/AMP_IN.n11 pixel_7/AMP_IN.n6 0.00771751
+r pixel_7/AMP_IN.n9 pixel_7/AMP_IN.n8 0.00723077
+r PIX7_IN pixel_7/AMP_IN.n0 0.00673758
+r pixel_7/AMP_IN.n8 pixel_7/AMP_IN.n7 0.00595856
+r pixel_7/AMP_IN.n19 pixel_7/AMP_IN.n18 0.00585714
+r pixel_7/AMP_IN.n22 pixel_7/AMP_IN.n15 0.00530769
+r pixel_7/AMP_IN.n12 pixel_7/AMP_IN.n3 0.0030931
+r pixel_7/AMP_IN.n13 pixel_7/AMP_IN.n12 0.0027013
+r pixel_7/AMP_IN.n24 pixel_7/AMP_IN.n23 0.00229606
+r pixel_7/AMP_IN.n23 pixel_7/AMP_IN.n14 0.00229606
+r pixel_7/AMP_IN.n6 pixel_7/AMP_IN.n5 0.00146154
+r pixel_7/AMP_IN.n14 pixel_7/AMP_IN.n13 0.0012435
+r pixel_7/AMP_IN.n25 pixel_7/AMP_IN.n24 0.00116642
+r NB1 pixel_7/NB1.t0 787.41
+r ROW_SEL2 pixel_7/ROW_SEL.t0 208.02
+r pixel_7/PIX_OUT.n2 pixel_7/PIX_OUT.t0 48.288
+r PIX_OUT1 pixel_7/PIX_OUT.n8 0.400391
+r pixel_7/PIX_OUT.n7 pixel_7/PIX_OUT.n1 0.0160842
+r pixel_7/PIX_OUT.n7 pixel_7/PIX_OUT.n6 0.0160842
+r pixel_7/PIX_OUT.n5 pixel_7/PIX_OUT.n3 0.00270588
+r pixel_7/PIX_OUT.n8 pixel_7/PIX_OUT.n7 0.00100108
+r pixel_7/PIX_OUT.n5 pixel_7/PIX_OUT.n4 0.00100001
+r pixel_7/PIX_OUT.n8 pixel_7/PIX_OUT.n0 0.00100001
+r pixel_7/PIX_OUT.n3 pixel_7/PIX_OUT.n2 0.00050218
+r pixel_7/PIX_OUT.n7 pixel_7/PIX_OUT.n5 0.000500851
+r VREF pixel_7/VREF.t0 1432.19
+r NB2 pixel_7/NB2.t0 85.5503
+r CSA_VREF pixel_7/CSA_VREF.t0 467.942
+r pixel_8/GND.t7 pixel_8/GND.t11 958.066
+r pixel_8/GND.t11 pixel_8/GND.t19 709.678
+r pixel_8/GND.t0 pixel_8/GND.t15 656.452
+r pixel_8/GND.n16 pixel_8/GND.t1 461.291
+r pixel_8/GND.n16 pixel_8/GND.t18 390.324
+r pixel_8/GND.t1 pixel_8/GND.t7 372.582
+r pixel_8/GND.n22 pixel_8/GND.n21 292.5
+r pixel_8/GND.n19 pixel_8/GND.n18 292.5
+r pixel_8/GND.n3 pixel_8/GND.t5 285.709
+r pixel_8/GND.n8 pixel_8/GND.t6 268.543
+r pixel_8/GND.t4 pixel_8/GND.t3 195.161
+r pixel_8/GND.t19 pixel_8/GND.t0 177.419
+r pixel_8/GND.n12 pixel_8/GND.t2 142.139
+r pixel_8/GND.n5 pixel_8/GND.t12 134.793
+r pixel_8/GND.t18 pixel_8/GND.t4 133.065
+r pixel_8/GND.t3 pixel_8/GND.t21 133.065
+r pixel_8/GND.n17 pixel_8/GND.n16 113.704
+r pixel_8/GND.n1 pixel_8/GND.t14 79.0825
+r pixel_8/GND.n1 pixel_8/GND.t16 70.6073
+r pixel_8/GND.n18 pixel_8/GND.n17 65.0939
+r pixel_8/GND.n5 pixel_8/GND.t10 49.3485
+r pixel_8/GND.n7 pixel_8/GND.t13 47.8278
+r pixel_8/GND.n6 pixel_8/GND.t8 47.6517
+r pixel_8/GND.n15 pixel_8/GND.n14 44.9684
+r pixel_8/GND.n8 pixel_8/GND.n7 32.0005
+r pixel_8/GND.n9 pixel_8/GND.n8 27.9283
+r pixel_8/GND.n2 pixel_8/GND.n1 25.0476
+r pixel_8/GND.n13 pixel_8/GND.t9 24.462
+r pixel_8/GND.n23 pixel_8/GND.n22 22.2048
+r pixel_8/GND.n14 pixel_8/GND.t20 20.0005
+r pixel_8/GND.n6 pixel_8/GND.n5 18.2405
+r pixel_8/GND.n2 pixel_8/GND.t17 16.7741
+r pixel_8/GND.n7 pixel_8/GND.n6 8.3205
+r pixel_8/GND.n20 pixel_8/GND.n19 5.7605
+r pixel_8/GND.n19 pixel_8/GND.n15 3.2445
+r pixel_8/GND.n4 pixel_8/GND.n3 0.509252
+r pixel_8/GND.n22 pixel_8/GND.n20 0.457643
+r pixel_8/GND.n23 pixel_8/GND.n13 0.4255
+r GND pixel_8/GND.n23 0.408833
+r pixel_8/GND.n12 pixel_8/GND.n11 0.189667
+r pixel_8/GND.n3 pixel_8/GND.n2 0.150958
+r pixel_8/GND.n13 pixel_8/GND.n12 0.113
+r pixel_8/GND.n11 pixel_8/GND.n10 0.028
+r pixel_8/GND.n10 pixel_8/GND.n4 0.00516678
+r pixel_8/GND.n4 pixel_8/GND.n0 0.00103931
+r pixel_8/GND.n10 pixel_8/GND.n9 0.001
+r pixel_8/VDD.t8 pixel_8/VDD.t12 656.619
+r pixel_8/VDD.t6 pixel_8/VDD.t13 656.619
+r pixel_8/VDD.t10 pixel_8/VDD.t4 572.794
+r pixel_8/VDD.n2 pixel_8/VDD.t8 447.06
+r pixel_8/VDD.n2 pixel_8/VDD.t6 447.06
+r pixel_8/VDD.t4 pixel_8/VDD.t14 419.118
+r pixel_8/VDD.n0 pixel_8/VDD.t0 241.002
+r pixel_8/VDD.n1 pixel_8/VDD.t15 233.395
+r pixel_8/VDD.n3 pixel_8/VDD.t9 190.77
+r pixel_8/VDD.n3 pixel_8/VDD.t7 190.77
+r pixel_8/VDD.n5 pixel_8/VDD.t5 151.244
+r pixel_8/VDD.t12 pixel_8/VDD.t10 125.736
+r pixel_8/VDD.n3 pixel_8/VDD.n2 92.5027
+r pixel_8/VDD.n1 pixel_8/VDD.t11 83.5426
+r pixel_8/VDD.t13 pixel_8/VDD.t1 76.8387
+r pixel_8/VDD.n0 pixel_8/VDD.t2 61.0662
+r pixel_8/VDD.n7 pixel_8/VDD.t3 60.5832
+r pixel_8/VDD.n4 pixel_8/VDD.n3 7.8505
+r pixel_8/VDD.n4 pixel_8/VDD.n1 0.713
+r pixel_8/VDD.n6 pixel_8/VDD.n5 0.458833
+r pixel_8/VDD.n6 pixel_8/VDD.n0 0.449336
+r pixel_8/VDD.n7 pixel_8/VDD.n6 0.192167
+r pixel_8/VDD.n5 pixel_8/VDD.n4 0.1505
+r VDD pixel_8/VDD.n7 0.1255
+r VBIAS pixel_8/VBIAS.t0 135.274
+r pixel_8/VBIAS.t0 pixel_8/VBIAS.t1 78.3255
+r pixel_8/test_net pixel_8/test_net.t2 445.067
+r pixel_8/test_net pixel_8/test_net.n0 294.003
+r pixel_8/test_net.n0 pixel_8/test_net.t1 49.2505
+r pixel_8/test_net.n0 pixel_8/test_net.t0 49.2505
+r SF_IB pixel_8/SF_IB.t0 193.865
+r pixel_8/AMP_IN.n16 pixel_8/AMP_IN.t1 1473.77
+r pixel_8/AMP_IN.n0 pixel_8/AMP_IN.t0 557.071
+r pixel_8/AMP_IN.n20 pixel_8/AMP_IN.n19 1.93695
+r pixel_8/AMP_IN.n13 pixel_8/AMP_IN.n2 1.70876
+r pixel_8/AMP_IN.n23 pixel_8/AMP_IN.n22 1.70535
+r pixel_8/AMP_IN.n12 pixel_8/AMP_IN.n11 1.70264
+r pixel_8/AMP_IN.n0 pixel_8/AMP_IN.t2 0.0393284
+r PIX8_IN pixel_8/AMP_IN.n25 0.0316958
+r pixel_8/AMP_IN.n22 pixel_8/AMP_IN.n21 0.0226154
+r pixel_8/AMP_IN.n5 pixel_8/AMP_IN.n4 0.0168462
+r pixel_8/AMP_IN.n2 pixel_8/AMP_IN.n1 0.0158846
+r pixel_8/AMP_IN.n11 pixel_8/AMP_IN.n10 0.0125252
+r pixel_8/AMP_IN.n17 pixel_8/AMP_IN.n16 0.00991089
+r pixel_8/AMP_IN.n18 pixel_8/AMP_IN.n17 0.00991089
+r pixel_8/AMP_IN.n10 pixel_8/AMP_IN.n9 0.00819231
+r pixel_8/AMP_IN.n21 pixel_8/AMP_IN.n20 0.00803229
+r pixel_8/AMP_IN.n11 pixel_8/AMP_IN.n6 0.00771751
+r pixel_8/AMP_IN.n9 pixel_8/AMP_IN.n8 0.00723077
+r PIX8_IN pixel_8/AMP_IN.n0 0.00673758
+r pixel_8/AMP_IN.n8 pixel_8/AMP_IN.n7 0.00595856
+r pixel_8/AMP_IN.n19 pixel_8/AMP_IN.n18 0.00585714
+r pixel_8/AMP_IN.n22 pixel_8/AMP_IN.n15 0.00530769
+r pixel_8/AMP_IN.n12 pixel_8/AMP_IN.n3 0.0030931
+r pixel_8/AMP_IN.n13 pixel_8/AMP_IN.n12 0.0027013
+r pixel_8/AMP_IN.n24 pixel_8/AMP_IN.n23 0.00229606
+r pixel_8/AMP_IN.n23 pixel_8/AMP_IN.n14 0.00229606
+r pixel_8/AMP_IN.n6 pixel_8/AMP_IN.n5 0.00146154
+r pixel_8/AMP_IN.n14 pixel_8/AMP_IN.n13 0.0012435
+r pixel_8/AMP_IN.n25 pixel_8/AMP_IN.n24 0.00116642
+r NB1 pixel_8/NB1.t0 787.41
+r ROW_SEL2 pixel_8/ROW_SEL.t0 208.02
+r pixel_8/PIX_OUT.n2 pixel_8/PIX_OUT.t0 48.288
+r PIX_OUT2 pixel_8/PIX_OUT.n8 0.400391
+r pixel_8/PIX_OUT.n7 pixel_8/PIX_OUT.n1 0.0160842
+r pixel_8/PIX_OUT.n7 pixel_8/PIX_OUT.n6 0.0160842
+r pixel_8/PIX_OUT.n5 pixel_8/PIX_OUT.n3 0.00270588
+r pixel_8/PIX_OUT.n8 pixel_8/PIX_OUT.n7 0.00100108
+r pixel_8/PIX_OUT.n5 pixel_8/PIX_OUT.n4 0.00100001
+r pixel_8/PIX_OUT.n8 pixel_8/PIX_OUT.n0 0.00100001
+r pixel_8/PIX_OUT.n3 pixel_8/PIX_OUT.n2 0.00050218
+r pixel_8/PIX_OUT.n7 pixel_8/PIX_OUT.n5 0.000500851
+r VREF pixel_8/VREF.t0 1432.19
+r NB2 pixel_8/NB2.t0 85.5503
+r CSA_VREF pixel_8/CSA_VREF.t0 467.942
+r GND.n9 GND.n8 8619.56
+r GND.n162 GND.n12 7150
+r GND.n153 GND.n13 7150
+r GND.n153 GND.n14 7150
+r GND.n163 GND.n162 7150
+r GND.n184 GND.n183 5563.75
+r GND.n8 GND.n7 4680.85
+r GND.n184 GND.n9 3548.39
+r GND.n15 GND.t83 2829.84
+r GND.t47 GND.n16 2829.84
+r GND.t43 GND.t47 1543.55
+r GND.n99 GND.n13 1135.48
+r GND.n67 GND.n12 1135.48
+r GND.n74 GND.n9 1135.48
+r GND.n162 GND.n161 1135.48
+r GND.n185 GND.n184 1135.48
+r GND.n16 GND.n15 1026.01
+r GND.t75 GND.t79 958.066
+r GND.t87 GND.t91 958.066
+r GND.t99 GND.t103 958.066
+r GND.t39 GND.t43 958.066
+r GND.n156 GND.n155 958.066
+r GND.t63 GND.t67 958.066
+r GND.n13 GND.t95 851.614
+r GND.n12 GND.t107 851.614
+r GND.n162 GND.t71 851.614
+r GND.n99 GND.t75 833.871
+r GND.n67 GND.t87 833.871
+r GND.n74 GND.t99 833.871
+r GND.n152 GND.t39 833.871
+r GND.n185 GND.t63 833.871
+r GND.t7 GND.t11 778.049
+r GND.t19 GND.t23 778.049
+r GND.t31 GND.t35 778.049
+r GND.n161 GND.t51 612.097
+r GND.t59 GND.n154 585.485
+r GND.n25 GND.n14 572.359
+r GND.n164 GND.n163 572.359
+r GND.t110 GND.n152 567.742
+r GND.n153 GND.t110 567.742
+r GND.t51 GND.t55 541.13
+r GND.n25 GND.t3 420.325
+r GND.n164 GND.t15 420.325
+r GND.n183 GND.t27 420.325
+r GND.n157 GND.n156 372.582
+r GND.t114 GND.t7 277.236
+r GND.t111 GND.t19 277.236
+r GND.t0 GND.t31 277.236
+r GND.n126 GND.t38 268.543
+r GND.n5 GND.t62 268.543
+r GND.n59 GND.t74 268.543
+r GND.n65 GND.t86 268.543
+r GND.n72 GND.t98 268.543
+r GND.n23 GND.t2 268.543
+r GND.n30 GND.t14 268.543
+r GND.n177 GND.t26 268.543
+r GND.n100 GND.n99 220.529
+r GND.n87 GND.n67 220.529
+r GND.n75 GND.n74 220.529
+r GND.n152 GND.n151 220.529
+r GND.n161 GND.n0 220.529
+r GND.n186 GND.n185 220.529
+r GND.n165 GND.n164 220.529
+r GND.n183 GND.n182 220.529
+r GND.n42 GND.n25 220.528
+r GND.t3 GND.t114 205.691
+r GND.t15 GND.t111 205.691
+r GND.t27 GND.t0 205.691
+r GND.n154 GND.t1 177.419
+r GND.n123 GND.t44 134.793
+r GND.n132 GND.t56 134.793
+r GND.n2 GND.t68 134.793
+r GND.n56 GND.t80 134.793
+r GND.n62 GND.t92 134.793
+r GND.n69 GND.t104 134.793
+r GND.n20 GND.t8 134.793
+r GND.n27 GND.t20 134.793
+r GND.n174 GND.t32 134.793
+r GND.n155 GND.t59 124.195
+r GND.n138 GND.t50 106.73
+r GND.t1 GND.n153 88.7102
+r GND.t55 GND.n157 88.7102
+r GND.n192 GND.t70 79.0825
+r GND.n145 GND.t58 79.0825
+r GND.n119 GND.t46 79.0825
+r GND.n170 GND.t34 79.0825
+r GND.n36 GND.t22 79.0825
+r GND.n81 GND.t106 79.0825
+r GND.n93 GND.t94 79.0825
+r GND.n106 GND.t82 79.0825
+r GND.n48 GND.t10 79.0825
+r GND.n192 GND.t72 70.6073
+r GND.n145 GND.t60 70.6073
+r GND.n119 GND.t48 70.6073
+r GND.n170 GND.t36 70.6073
+r GND.n36 GND.t24 70.6073
+r GND.n81 GND.t108 70.6073
+r GND.n93 GND.t96 70.6073
+r GND.n106 GND.t84 70.6073
+r GND.n48 GND.t12 70.6073
+r GND.n160 GND.n158 62.2865
+r GND.n123 GND.t42 49.3485
+r GND.n132 GND.t54 49.3485
+r GND.n2 GND.t66 49.3485
+r GND.n56 GND.t78 49.3485
+r GND.n62 GND.t90 49.3485
+r GND.n69 GND.t102 49.3485
+r GND.n20 GND.t6 49.3485
+r GND.n27 GND.t18 49.3485
+r GND.n174 GND.t30 49.3485
+r GND.n125 GND.t45 47.8278
+r GND.n4 GND.t69 47.8278
+r GND.n58 GND.t81 47.8278
+r GND.n64 GND.t93 47.8278
+r GND.n71 GND.t105 47.8278
+r GND.n22 GND.t9 47.8278
+r GND.n29 GND.t21 47.8278
+r GND.n176 GND.t33 47.8278
+r GND.n124 GND.t40 47.6517
+r GND.n3 GND.t64 47.6517
+r GND.n57 GND.t76 47.6517
+r GND.n63 GND.t88 47.6517
+r GND.n70 GND.t100 47.6517
+r GND.n21 GND.t4 47.6517
+r GND.n28 GND.t16 47.6517
+r GND.n175 GND.t28 47.6517
+r GND.n160 GND.n159 41.5247
+r GND.n137 GND.n136 37.7033
+r GND.n140 GND.t53 37.1275
+r GND.t52 GND.n133 37.1202
+r GND.n126 GND.n125 32.0005
+r GND.n138 GND.n137 32.0005
+r GND.n5 GND.n4 32.0005
+r GND.n59 GND.n58 32.0005
+r GND.n65 GND.n64 32.0005
+r GND.n72 GND.n71 32.0005
+r GND.n23 GND.n22 32.0005
+r GND.n30 GND.n29 32.0005
+r GND.n177 GND.n176 32.0005
+r GND.n134 GND.t52 28.6628
+r GND.t51 GND.n160 28.3126
+r GND.n127 GND.n126 27.9283
+r GND.n139 GND.n138 27.9283
+r GND.n6 GND.n5 27.9283
+r GND.n60 GND.n59 27.9283
+r GND.n66 GND.n65 27.9283
+r GND.n73 GND.n72 27.9283
+r GND.n24 GND.n23 27.9283
+r GND.n31 GND.n30 27.9283
+r GND.n178 GND.n177 27.9283
+r GND.n136 GND.n135 26.5655
+r GND.n187 GND.t65 24.462
+r GND.n130 GND.t41 24.462
+r GND.n181 GND.t29 24.462
+r GND.n11 GND.t17 24.462
+r GND.n43 GND.t5 24.462
+r GND.n76 GND.t101 24.462
+r GND.n88 GND.t89 24.462
+r GND.n101 GND.t77 24.462
+r GND.n124 GND.n123 18.2405
+r GND.n134 GND.n132 18.2405
+r GND.n3 GND.n2 18.2405
+r GND.n57 GND.n56 18.2405
+r GND.n63 GND.n62 18.2405
+r GND.n70 GND.n69 18.2405
+r GND.n21 GND.n20 18.2405
+r GND.n28 GND.n27 18.2405
+r GND.n175 GND.n174 18.2405
+r GND.n193 GND.n192 18.0369
+r GND.n146 GND.n145 18.0369
+r GND.n120 GND.n119 18.0369
+r GND.n171 GND.n170 18.0369
+r GND.n37 GND.n36 18.0369
+r GND.n82 GND.n81 18.0369
+r GND.n94 GND.n93 18.0369
+r GND.n107 GND.n106 18.0369
+r GND.n49 GND.n48 18.0369
+r GND.n136 GND.t57 13.501
+r GND.n55 GND.t85 11.8958
+r GND.n61 GND.t97 11.8958
+r GND.n68 GND.t109 11.8958
+r GND.n19 GND.t13 11.8958
+r GND.n26 GND.t25 11.8958
+r GND.n166 GND.t37 11.8958
+r GND.n115 GND.t49 11.8958
+r GND.n131 GND.t61 11.8958
+r GND.n1 GND.t73 11.8958
+r GND.n108 GND.n107 9.3005
+r GND.n95 GND.n94 9.3005
+r GND.n83 GND.n82 9.3005
+r GND.n50 GND.n49 9.3005
+r GND.n38 GND.n37 9.3005
+r GND.n172 GND.n171 9.3005
+r GND.n121 GND.n120 9.3005
+r GND.n147 GND.n146 9.3005
+r GND.n194 GND.n193 9.3005
+r GND.n125 GND.n124 8.3205
+r GND.n137 GND.n134 8.3205
+r GND.n4 GND.n3 8.3205
+r GND.n58 GND.n57 8.3205
+r GND.n64 GND.n63 8.3205
+r GND.n71 GND.n70 8.3205
+r GND.n22 GND.n21 8.3205
+r GND.n29 GND.n28 8.3205
+r GND.n176 GND.n175 8.3205
+r GND.n111 GND.n55 7.48267
+r GND.n98 GND.n61 7.48267
+r GND.n86 GND.n68 7.48267
+r GND.n53 GND.n19 7.48267
+r GND.n41 GND.n26 7.48267
+r GND.n167 GND.n166 7.48267
+r GND.n116 GND.n115 7.48267
+r GND.n150 GND.n131 7.48267
+r GND.n197 GND.n1 7.48267
+r GND.n112 GND 2.07591
+r GND.n114 GND.n18 1.48648
+r GND.n113 GND.n54 1.11472
+r GND.n113 GND.n112 0.762332
+r GND GND.n113 0.636594
+r GND.n108 GND.n105 0.621752
+r GND.n95 GND.n92 0.621752
+r GND.n83 GND.n80 0.621752
+r GND.n50 GND.n47 0.621752
+r GND.n38 GND.n35 0.621752
+r GND.n173 GND.n172 0.621752
+r GND.n122 GND.n121 0.621752
+r GND.n147 GND.n144 0.621752
+r GND.n194 GND.n191 0.621752
+r GND GND.n98 0.462524
+r GND GND.n86 0.462524
+r GND GND.n41 0.462524
+r GND.n167 GND 0.462524
+r GND GND.n150 0.462524
+r GND GND.n197 0.462524
+r GND.n101 GND.n100 0.4255
+r GND.n88 GND.n87 0.4255
+r GND.n76 GND.n75 0.4255
+r GND.n43 GND.n42 0.4255
+r GND.n165 GND.n11 0.4255
+r GND.n182 GND.n181 0.4255
+r GND.n151 GND.n130 0.4255
+r GND.n140 GND.n0 0.4255
+r GND.n187 GND.n186 0.4255
+r GND.n100 GND 0.408833
+r GND.n87 GND 0.408833
+r GND.n75 GND 0.408833
+r GND.n42 GND 0.408833
+r GND GND.n165 0.408833
+r GND.n182 GND 0.408833
+r GND.n151 GND 0.408833
+r GND GND.n0 0.408833
+r GND.n186 GND 0.408833
+r GND GND.n111 0.370857
+r GND GND.n53 0.370857
+r GND.n116 GND 0.370857
+r GND.n54 GND 0.333833
+r GND GND.n114 0.333833
+r GND.n102 GND.n101 0.302167
+r GND.n89 GND.n88 0.302167
+r GND.n77 GND.n76 0.302167
+r GND.n44 GND.n43 0.302167
+r GND.n32 GND.n11 0.302167
+r GND.n181 GND.n180 0.302167
+r GND.n130 GND.n129 0.302167
+r GND.n141 GND.n140 0.302167
+r GND.n188 GND.n187 0.302167
+r GND GND.n18 0.257336
+r GND.n112 GND.n18 0.1943
+r GND.n110 GND.n108 0.154667
+r GND.n97 GND.n95 0.154667
+r GND.n85 GND.n83 0.154667
+r GND.n52 GND.n50 0.154667
+r GND.n40 GND.n38 0.154667
+r GND.n172 GND.n169 0.154667
+r GND.n121 GND.n118 0.154667
+r GND.n149 GND.n147 0.154667
+r GND.n196 GND.n194 0.154667
+r GND.n111 GND.n110 0.0973177
+r GND.n98 GND.n97 0.0973177
+r GND.n86 GND.n85 0.0973177
+r GND.n53 GND.n52 0.0973177
+r GND.n41 GND.n40 0.0973177
+r GND.n169 GND.n167 0.0973177
+r GND.n118 GND.n116 0.0973177
+r GND.n150 GND.n149 0.0973177
+r GND.n197 GND.n196 0.0973177
+r GND.n54 GND 0.047375
+r GND.n114 GND 0.047375
+r GND.n103 GND.n102 0.028
+r GND.n90 GND.n89 0.028
+r GND.n78 GND.n77 0.028
+r GND.n45 GND.n44 0.028
+r GND.n33 GND.n32 0.028
+r GND.n180 GND.n179 0.028
+r GND.n129 GND.n128 0.028
+r GND.n142 GND.n141 0.028
+r GND.n189 GND.n188 0.028
+r GND.n105 GND.n103 0.00516678
+r GND.n92 GND.n90 0.00516678
+r GND.n80 GND.n78 0.00516678
+r GND.n47 GND.n45 0.00516678
+r GND.n35 GND.n33 0.00516678
+r GND.n179 GND.n173 0.00516678
+r GND.n128 GND.n122 0.00516678
+r GND.n144 GND.n142 0.00516678
+r GND.n191 GND.n189 0.00516678
+r GND.n105 GND.n104 0.00103931
+r GND.n92 GND.n91 0.00103931
+r GND.n80 GND.n79 0.00103931
+r GND.n47 GND.n46 0.00103931
+r GND.n35 GND.n34 0.00103931
+r GND.n173 GND.n10 0.00103931
+r GND.n122 GND.n17 0.00103931
+r GND.n144 GND.n143 0.00103931
+r GND.n191 GND.n190 0.00103931
+r GND.n78 GND.n73 0.001
+r GND.n90 GND.n66 0.001
+r GND.n103 GND.n60 0.001
+r GND.n179 GND.n178 0.001
+r GND.n33 GND.n31 0.001
+r GND.n45 GND.n24 0.001
+r GND.n189 GND.n6 0.001
+r GND.n142 GND.n139 0.001
+r GND.n128 GND.n127 0.001
+r GND.n110 GND.n109 0.000501898
+r GND.n97 GND.n96 0.000501898
+r GND.n85 GND.n84 0.000501898
+r GND.n52 GND.n51 0.000501898
+r GND.n40 GND.n39 0.000501898
+r GND.n169 GND.n168 0.000501898
+r GND.n118 GND.n117 0.000501898
+r GND.n149 GND.n148 0.000501898
+r GND.n196 GND.n195 0.000501898
+r VDD.t17 VDD.n65 3010.66
+r VDD.n18 VDD.t1 3010.66
+r VDD.n19 VDD.t5 3010.66
+r VDD.n40 VDD.t25 3010.66
+r VDD.n41 VDD.t29 3010.66
+r VDD.n12 VDD.t1 1281.48
+r VDD.n34 VDD.t25 1281.48
+r VDD.n65 VDD.t21 1180.51
+r VDD.t5 VDD.n18 1180.51
+r VDD.n19 VDD.t9 1180.51
+r VDD.t29 VDD.n40 1180.51
+r VDD.n41 VDD.t33 1180.51
+r VDD.n66 VDD.t17 1091.1
+r VDD.n3 VDD.n2 953.167
+r VDD.n1 VDD.t36 572.794
+r VDD.n70 VDD.t37 419.185
+r VDD.n2 VDD.t13 328.31
+r VDD.n10 VDD.t8 241.805
+r VDD.n14 VDD.t4 241.805
+r VDD.n32 VDD.t32 241.805
+r VDD.n36 VDD.t28 241.805
+r VDD.n8 VDD.t20 241.805
+r VDD.n5 VDD.t16 241.805
+r VDD.n11 VDD.t0 241.002
+r VDD.n33 VDD.t24 241.002
+r VDD.n0 VDD.t12 241.002
+r VDD.n68 VDD.n67 224.657
+r VDD.n68 VDD.n66 110.466
+r VDD.n65 VDD.n64 100.353
+r VDD.n18 VDD.n17 100.353
+r VDD.n20 VDD.n19 100.353
+r VDD.n40 VDD.n39 100.353
+r VDD.n42 VDD.n41 100.353
+r VDD.t13 VDD.n1 90.8093
+r VDD.n10 VDD.t10 61.0662
+r VDD.n14 VDD.t6 61.0662
+r VDD.n11 VDD.t2 61.0662
+r VDD.n32 VDD.t34 61.0662
+r VDD.n36 VDD.t30 61.0662
+r VDD.n33 VDD.t26 61.0662
+r VDD.n8 VDD.t22 61.0662
+r VDD.n5 VDD.t18 61.0662
+r VDD.n0 VDD.t14 61.0662
+r VDD.n22 VDD.t11 60.5832
+r VDD.n15 VDD.t7 60.5832
+r VDD.n13 VDD.t3 60.5832
+r VDD.n44 VDD.t35 60.5832
+r VDD.n37 VDD.t31 60.5832
+r VDD.n35 VDD.t27 60.5832
+r VDD.n62 VDD.t23 60.5832
+r VDD.n7 VDD.t19 60.5832
+r VDD.n4 VDD.t15 60.5832
+r VDD.n69 VDD.n68 7.8505
+r VDD.n57 VDD.n56 3.5563
+r VDD.n26 VDD.n23 3.44837
+r VDD.n47 VDD.n46 3.44837
+r VDD.n51 VDD.n9 3.43291
+r VDD.n58 VDD.n57 1.89031
+r VDD.n60 VDD.n59 1.86122
+r VDD.n17 VDD 1.5755
+r VDD.n20 VDD 1.5755
+r VDD.n39 VDD 1.5755
+r VDD.n42 VDD 1.5755
+r VDD.n64 VDD 1.5755
+r VDD.n45 VDD 1.54764
+r VDD.n70 VDD.n69 1.44217
+r VDD.n45 VDD 1.29243
+r VDD.n59 VDD 1.02883
+r VDD VDD.n61 1.02883
+r VDD.n17 VDD.n16 0.608833
+r VDD.n21 VDD.n20 0.608833
+r VDD.n39 VDD.n38 0.608833
+r VDD.n43 VDD.n42 0.608833
+r VDD.n69 VDD.n6 0.608833
+r VDD.n64 VDD.n63 0.608833
+r VDD.n21 VDD.n10 0.449336
+r VDD.n16 VDD.n14 0.449336
+r VDD.n12 VDD.n11 0.449336
+r VDD.n43 VDD.n32 0.449336
+r VDD.n38 VDD.n36 0.449336
+r VDD.n34 VDD.n33 0.449336
+r VDD.n63 VDD.n8 0.449336
+r VDD.n6 VDD.n5 0.449336
+r VDD.n3 VDD.n0 0.449336
+r VDD.n27 VDD.n25 0.402214
+r VDD.n48 VDD.n31 0.402214
+r VDD.n52 VDD.n50 0.400322
+r VDD.n51 VDD.n50 0.384906
+r VDD.n55 VDD.n29 0.249285
+r VDD.n57 VDD.n29 0.236927
+r VDD.n13 VDD.n12 0.192167
+r VDD.n16 VDD.n15 0.192167
+r VDD.n22 VDD.n21 0.192167
+r VDD.n35 VDD.n34 0.192167
+r VDD.n38 VDD.n37 0.192167
+r VDD.n44 VDD.n43 0.192167
+r VDD.n4 VDD.n3 0.192167
+r VDD.n7 VDD.n6 0.192167
+r VDD.n63 VDD.n62 0.192167
+r VDD.n28 VDD.n24 0.191
+r VDD.n49 VDD.n30 0.191
+r VDD.n56 VDD.n55 0.173979
+r VDD VDD.n70 0.133833
+r VDD VDD.n13 0.1255
+r VDD.n15 VDD 0.1255
+r VDD VDD.n22 0.1255
+r VDD VDD.n35 0.1255
+r VDD.n37 VDD 0.1255
+r VDD VDD.n44 0.1255
+r VDD VDD.n4 0.1255
+r VDD VDD.n7 0.1255
+r VDD.n62 VDD 0.1255
+r VDD.n55 VDD.n54 0.0689741
+r VDD.n29 VDD.n28 0.0639824
+r VDD.n56 VDD.n49 0.0639734
+r VDD.n61 VDD 0.0631179
+r VDD.n59 VDD.n58 0.0217379
+r VDD.n53 VDD.n51 0.0156281
+r VDD.n61 VDD.n60 0.00934434
+r VDD.n28 VDD.n27 0.00612228
+r VDD.n49 VDD.n48 0.00612228
+r VDD.n54 VDD.n53 0.00100008
+r VDD.n52 VDD.n9 0.00100007
+r VDD.n27 VDD.n26 0.00100004
+r VDD.n48 VDD.n47 0.00100004
+r VDD.n25 VDD.n23 0.00100004
+r VDD.n25 VDD.n24 0.00100004
+r VDD.n46 VDD.n31 0.00100004
+r VDD.n31 VDD.n30 0.00100004
+r VDD.n26 VDD.n24 0.00100004
+r VDD.n47 VDD.n30 0.00100004
+r VDD.n54 VDD.n50 0.001
+r VDD.n53 VDD.n52 0.001
+r VDD.n46 VDD.n45 0.000500338
+r VDD.n58 VDD.n23 0.000500338
+r VDD.n60 VDD.n9 0.000500338
+r VBIAS VBIAS.t12 135.274
+r VBIAS VBIAS.t16 135.274
+r VBIAS VBIAS.t14 135.274
+r VBIAS.n4 VBIAS.t0 134.022
+r VBIAS.n3 VBIAS.t6 134.022
+r VBIAS.n1 VBIAS.t4 134.022
+r VBIAS.n0 VBIAS.t10 134.022
+r VBIAS.n10 VBIAS.t2 134.022
+r VBIAS.n9 VBIAS.t8 134.022
+r VBIAS.t0 VBIAS.t1 78.3255
+r VBIAS.t6 VBIAS.t7 78.3255
+r VBIAS.t12 VBIAS.t13 78.3255
+r VBIAS.t4 VBIAS.t5 78.3255
+r VBIAS.t10 VBIAS.t11 78.3255
+r VBIAS.t16 VBIAS.t17 78.3255
+r VBIAS.t2 VBIAS.t3 78.3255
+r VBIAS.t8 VBIAS.t9 78.3255
+r VBIAS.t14 VBIAS.t15 78.3255
+r VBIAS.n3 VBIAS 4.06836
+r VBIAS.n4 VBIAS 4.06836
+r VBIAS.n0 VBIAS 4.06836
+r VBIAS.n1 VBIAS 4.06836
+r VBIAS.n9 VBIAS 4.06836
+r VBIAS.n10 VBIAS 4.06836
+r VBIAS.n6 VBIAS 1.51091
+r VBIAS.n7 VBIAS.n2 1.34483
+r VBIAS.n7 VBIAS.n6 1.28232
+r VBIAS VBIAS.n3 1.25229
+r VBIAS VBIAS.n4 1.25229
+r VBIAS VBIAS.n0 1.25229
+r VBIAS VBIAS.n1 1.25229
+r VBIAS VBIAS.n9 1.25229
+r VBIAS VBIAS.n10 1.25229
+r VBIAS.n5 VBIAS 0.982643
+r VBIAS.n2 VBIAS 0.982643
+r VBIAS VBIAS.n8 0.982643
+r VBIAS.n5 VBIAS 0.6255
+r VBIAS.n2 VBIAS 0.6255
+r VBIAS.n8 VBIAS 0.6255
+r VBIAS.n8 VBIAS.n7 0.0630136
+r VBIAS.n6 VBIAS.n5 0.0630136
+r SF_IB.n8 SF_IB.t6 193.845
+r SF_IB.n7 SF_IB.t7 193.845
+r SF_IB.n6 SF_IB.t8 193.845
+r SF_IB.n5 SF_IB.t0 193.845
+r SF_IB.n4 SF_IB.t1 193.845
+r SF_IB.n3 SF_IB.t2 193.845
+r SF_IB.n2 SF_IB.t3 193.845
+r SF_IB.n1 SF_IB.t4 193.845
+r SF_IB.n0 SF_IB.t5 193.845
+r SF_IB SF_IB.n8 2.23785
+r SF_IB SF_IB.n2 2.23785
+r SF_IB SF_IB.n5 2.08118
+r SF_IB SF_IB.n6 1.98196
+r SF_IB SF_IB.n7 1.98196
+r SF_IB SF_IB.n3 1.98196
+r SF_IB SF_IB.n4 1.98196
+r SF_IB SF_IB.n0 1.98196
+r SF_IB SF_IB.n1 1.98196
+r SF_IB.n9 SF_IB 1.83089
+r SF_IB.n9 SF_IB 1.83089
+r SF_IB SF_IB.n9 0.311222
+r SF_IB.n6 SF_IB 0.0918889
+r SF_IB.n3 SF_IB 0.0918889
+r SF_IB.n0 SF_IB 0.0918889
+r SF_IB.n7 SF_IB 0.0213889
+r SF_IB.n8 SF_IB 0.0213889
+r SF_IB.n4 SF_IB 0.0213889
+r SF_IB.n5 SF_IB 0.0213889
+r SF_IB.n1 SF_IB 0.0213889
+r SF_IB.n2 SF_IB 0.0213889
+r PIX0_IN.n14 PIX0_IN.t0 1473.77
+r PIX0_IN.n15 PIX0_IN.n14 4.5005
+r PIX0_IN.n16 PIX0_IN.n15 4.5005
+r PIX0_IN.n8 PIX0_IN.n5 3.4105
+r PIX0_IN.n8 PIX0_IN.n6 3.4105
+r PIX0_IN.n9 PIX0_IN.n8 3.4105
+r PIX0_IN.n9 PIX0_IN.n0 3.4105
+r PIX0_IN.n20 PIX0_IN.n7 3.4105
+r PIX0_IN.n17 PIX0_IN.n12 3.4105
+r PIX0_IN.n21 PIX0_IN.n20 3.4105
+r PIX0_IN.n20 PIX0_IN.n19 3.4105
+r PIX0_IN.n23 PIX0_IN.n1 3.4105
+r PIX0_IN.n23 PIX0_IN.n3 3.4105
+r PIX0_IN.n23 PIX0_IN.n22 3.4105
+r PIX0_IN.n18 PIX0_IN.n11 2.25361
+r PIX0_IN.n18 PIX0_IN.n17 1.94062
+r PIX0_IN.n17 PIX0_IN.n13 1.93695
+r PIX0_IN.n5 PIX0_IN.n2 1.70876
+r PIX0_IN.n6 PIX0_IN.n4 1.70535
+r PIX0_IN.n20 PIX0_IN.n10 1.70264
+r PIX0_IN.n24 PIX0_IN.n23 0.68576
+r PIX0_IN.n22 PIX0_IN.n21 0.0572308
+r PIX0_IN PIX0_IN.t1 0.045538
+r PIX0_IN.n7 PIX0_IN.n6 0.0226154
+r PIX0_IN PIX0_IN.n24 0.0196125
+r PIX0_IN.n15 PIX0_IN.n3 0.0168462
+r PIX0_IN.n22 PIX0_IN.n5 0.0158846
+r PIX0_IN.n15 PIX0_IN.n13 0.0131648
+r PIX0_IN.n10 PIX0_IN.n9 0.0125252
+r PIX0_IN.n14 PIX0_IN.n11 0.00991089
+r PIX0_IN.n16 PIX0_IN.n11 0.00991089
+r PIX0_IN.n9 PIX0_IN.n1 0.00819231
+r PIX0_IN.n13 PIX0_IN.n7 0.00803229
+r PIX0_IN.n12 PIX0_IN.n10 0.00771751
+r PIX0_IN.n19 PIX0_IN.n1 0.00723077
+r PIX0_IN.n19 PIX0_IN.n18 0.00595856
+r PIX0_IN.n17 PIX0_IN.n16 0.00585714
+r PIX0_IN.n21 PIX0_IN.n6 0.00530769
+r PIX0_IN.n20 PIX0_IN.n8 0.0030931
+r PIX0_IN.n20 PIX0_IN.n2 0.0027013
+r PIX0_IN.n4 PIX0_IN.n0 0.00229606
+r PIX0_IN.n23 PIX0_IN.n4 0.00229606
+r PIX0_IN.n12 PIX0_IN.n3 0.00146154
+r PIX0_IN.n23 PIX0_IN.n2 0.0012435
+r PIX0_IN.n24 PIX0_IN.n0 0.00116642
+r NB1.n4 NB1.t0 786
+r NB1.n3 NB1.t1 786
+r NB1.n2 NB1.t2 786
+r NB1.n8 NB1.t3 786
+r NB1.n7 NB1.t4 786
+r NB1.n6 NB1.t5 786
+r NB1.n10 NB1.t6 786
+r NB1.n1 NB1.t7 786
+r NB1.n0 NB1.t8 786
+r NB1.n5 NB1 3.82436
+r NB1 NB1.n9 3.47488
+r NB1.n9 NB1.n5 3.40959
+r NB1.n2 NB1 1.41125
+r NB1.n3 NB1 1.41125
+r NB1.n4 NB1 1.41125
+r NB1.n6 NB1 1.41125
+r NB1.n7 NB1 1.41125
+r NB1.n8 NB1 1.41125
+r NB1.n0 NB1 1.41125
+r NB1.n1 NB1 1.41125
+r NB1 NB1.n10 1.41125
+r NB1 NB1.n4 0.858437
+r NB1 NB1.n8 0.858437
+r NB1.n10 NB1 0.858437
+r NB1 NB1.n2 0.592103
+r NB1 NB1.n3 0.592103
+r NB1 NB1.n6 0.592103
+r NB1 NB1.n7 0.592103
+r NB1 NB1.n0 0.592103
+r NB1 NB1.n1 0.592103
+r NB1.n5 NB1 0.0657924
+r NB1.n9 NB1 0.0657924
+r ROW_SEL0.n3 ROW_SEL0.t0 207.716
+r ROW_SEL0.n1 ROW_SEL0.t1 207.716
+r ROW_SEL0.n0 ROW_SEL0.t2 207.716
+r ROW_SEL0.n2 ROW_SEL0 3.61161
+r ROW_SEL0.n3 ROW_SEL0.n2 1.82417
+r ROW_SEL0 ROW_SEL0.n0 1.69436
+r ROW_SEL0 ROW_SEL0.n1 1.69436
+r ROW_SEL0.n0 ROW_SEL0 0.304508
+r ROW_SEL0.n1 ROW_SEL0 0.304508
+r ROW_SEL0 ROW_SEL0.n3 0.304508
+r ROW_SEL0.n2 ROW_SEL0 0.0840556
+r PIX_OUT0.n0 PIX_OUT0.t0 5.06982
+r PIX_OUT0 PIX_OUT0.n0 0.0412333
+r PIX_OUT0.n0 PIX_OUT0 0.00676667
+r VREF VREF.t6 1432.19
+r VREF VREF.t8 1432.19
+r VREF VREF.t7 1432.19
+r VREF.n12 VREF.t4 1427.91
+r VREF.n13 VREF.t1 1427.91
+r VREF.n5 VREF.t0 1427.91
+r VREF.n4 VREF.t3 1427.91
+r VREF.n0 VREF.t5 1427.91
+r VREF.n1 VREF.t2 1427.91
+r VREF VREF.n5 4.27729
+r VREF VREF.n4 4.27729
+r VREF VREF.n1 4.27729
+r VREF VREF.n0 4.27729
+r VREF VREF.n13 4.27729
+r VREF VREF.n12 4.27729
+r VREF.n8 VREF 3.51755
+r VREF.n9 VREF.n3 3.40959
+r VREF.n9 VREF.n8 3.40959
+r VREF.n5 VREF 1.08086
+r VREF.n4 VREF 1.08086
+r VREF.n1 VREF 1.08086
+r VREF.n0 VREF 1.08086
+r VREF.n13 VREF 1.08086
+r VREF.n12 VREF 1.08086
+r VREF.n7 VREF 0.884429
+r VREF.n3 VREF 0.884429
+r VREF.n10 VREF 0.884429
+r VREF.n6 VREF 0.6255
+r VREF.n2 VREF 0.6255
+r VREF VREF.n11 0.6255
+r VREF.n6 VREF 0.398227
+r VREF.n2 VREF 0.398227
+r VREF.n11 VREF 0.398227
+r VREF.n7 VREF.n6 0.063
+r VREF.n3 VREF.n2 0.063
+r VREF.n11 VREF.n10 0.063
+r VREF.n8 VREF.n7 0.000502613
+r VREF.n10 VREF.n9 0.000502613
+r NB2 NB2.t6 85.5503
+r NB2 NB2.t7 85.5503
+r NB2 NB2.t8 85.5503
+r NB2.n6 NB2.t0 83.3785
+r NB2.n5 NB2.t3 83.3785
+r NB2.n0 NB2.t4 83.3785
+r NB2.n1 NB2.t1 83.3785
+r NB2.n2 NB2.t5 83.3785
+r NB2.n3 NB2.t2 83.3785
+r NB2.n4 NB2 5.26673
+r NB2.n7 NB2.n4 3.40959
+r NB2.n6 NB2 2.51612
+r NB2.n5 NB2 2.51612
+r NB2.n1 NB2 2.51612
+r NB2.n0 NB2 2.51612
+r NB2.n3 NB2 2.51612
+r NB2.n2 NB2 2.51612
+r NB2 NB2.n6 2.17238
+r NB2 NB2.n5 2.17238
+r NB2 NB2.n1 2.17238
+r NB2 NB2.n0 2.17238
+r NB2 NB2.n3 2.17238
+r NB2 NB2.n2 2.17238
+r NB2.n4 NB2 1.85764
+r NB2.n7 NB2 1.85764
+r NB2 NB2.n7 1.19936
+r CSA_VREF CSA_VREF.t2 467.94
+r CSA_VREF CSA_VREF.t5 467.94
+r CSA_VREF CSA_VREF.t8 467.94
+r CSA_VREF.n4 CSA_VREF.t0 466.166
+r CSA_VREF.n3 CSA_VREF.t1 466.163
+r CSA_VREF.n9 CSA_VREF.t3 466.163
+r CSA_VREF.n8 CSA_VREF.t4 466.163
+r CSA_VREF.n1 CSA_VREF.t6 466.163
+r CSA_VREF.n0 CSA_VREF.t7 466.163
+r CSA_VREF CSA_VREF.n3 1.77643
+r CSA_VREF CSA_VREF.n8 1.77643
+r CSA_VREF CSA_VREF.n0 1.77643
+r CSA_VREF.n14 CSA_VREF 1.75445
+r CSA_VREF CSA_VREF.n4 1.69884
+r CSA_VREF CSA_VREF.n9 1.69884
+r CSA_VREF CSA_VREF.n1 1.69884
+r CSA_VREF.n13 CSA_VREF.n7 1.28236
+r CSA_VREF.n14 CSA_VREF.n13 1.28232
+r CSA_VREF.n3 CSA_VREF 0.225429
+r CSA_VREF.n4 CSA_VREF 0.225429
+r CSA_VREF.n8 CSA_VREF 0.225429
+r CSA_VREF.n9 CSA_VREF 0.225429
+r CSA_VREF.n0 CSA_VREF 0.225429
+r CSA_VREF.n1 CSA_VREF 0.225429
+r CSA_VREF.n5 CSA_VREF 0.193722
+r CSA_VREF.n10 CSA_VREF 0.193722
+r CSA_VREF.n2 CSA_VREF 0.193722
+r CSA_VREF.n5 CSA_VREF 0.0997222
+r CSA_VREF.n10 CSA_VREF 0.0997222
+r CSA_VREF.n2 CSA_VREF 0.0997222
+r CSA_VREF.n6 CSA_VREF 0.0422778
+r CSA_VREF.n11 CSA_VREF 0.0422778
+r CSA_VREF.n16 CSA_VREF 0.0422778
+r CSA_VREF.n6 CSA_VREF 0.0346818
+r CSA_VREF.n11 CSA_VREF 0.0346818
+r CSA_VREF CSA_VREF.n16 0.0346818
+r CSA_VREF.n7 CSA_VREF.n5 0.024
+r CSA_VREF.n7 CSA_VREF.n6 0.024
+r CSA_VREF.n12 CSA_VREF.n10 0.024
+r CSA_VREF.n12 CSA_VREF.n11 0.024
+r CSA_VREF.n15 CSA_VREF.n2 0.024
+r CSA_VREF.n16 CSA_VREF.n15 0.024
+r CSA_VREF.n13 CSA_VREF.n12 0.000544566
+r CSA_VREF.n15 CSA_VREF.n14 0.000544566
+r PIX1_IN.n14 PIX1_IN.t0 1473.77
+r PIX1_IN.n15 PIX1_IN.n14 4.5005
+r PIX1_IN.n16 PIX1_IN.n15 4.5005
+r PIX1_IN.n8 PIX1_IN.n5 3.4105
+r PIX1_IN.n8 PIX1_IN.n6 3.4105
+r PIX1_IN.n9 PIX1_IN.n8 3.4105
+r PIX1_IN.n9 PIX1_IN.n0 3.4105
+r PIX1_IN.n20 PIX1_IN.n7 3.4105
+r PIX1_IN.n17 PIX1_IN.n12 3.4105
+r PIX1_IN.n21 PIX1_IN.n20 3.4105
+r PIX1_IN.n20 PIX1_IN.n19 3.4105
+r PIX1_IN.n23 PIX1_IN.n1 3.4105
+r PIX1_IN.n23 PIX1_IN.n3 3.4105
+r PIX1_IN.n23 PIX1_IN.n22 3.4105
+r PIX1_IN.n18 PIX1_IN.n11 2.25361
+r PIX1_IN.n18 PIX1_IN.n17 1.94062
+r PIX1_IN.n17 PIX1_IN.n13 1.93695
+r PIX1_IN.n5 PIX1_IN.n2 1.70876
+r PIX1_IN.n6 PIX1_IN.n4 1.70535
+r PIX1_IN.n20 PIX1_IN.n10 1.70264
+r PIX1_IN.n24 PIX1_IN.n23 0.68576
+r PIX1_IN.n22 PIX1_IN.n21 0.0572308
+r PIX1_IN PIX1_IN.t1 0.045538
+r PIX1_IN.n7 PIX1_IN.n6 0.0226154
+r PIX1_IN PIX1_IN.n24 0.0196125
+r PIX1_IN.n15 PIX1_IN.n3 0.0168462
+r PIX1_IN.n22 PIX1_IN.n5 0.0158846
+r PIX1_IN.n15 PIX1_IN.n13 0.0131648
+r PIX1_IN.n10 PIX1_IN.n9 0.0125252
+r PIX1_IN.n14 PIX1_IN.n11 0.00991089
+r PIX1_IN.n16 PIX1_IN.n11 0.00991089
+r PIX1_IN.n9 PIX1_IN.n1 0.00819231
+r PIX1_IN.n13 PIX1_IN.n7 0.00803229
+r PIX1_IN.n12 PIX1_IN.n10 0.00771751
+r PIX1_IN.n19 PIX1_IN.n1 0.00723077
+r PIX1_IN.n19 PIX1_IN.n18 0.00595856
+r PIX1_IN.n17 PIX1_IN.n16 0.00585714
+r PIX1_IN.n21 PIX1_IN.n6 0.00530769
+r PIX1_IN.n20 PIX1_IN.n8 0.0030931
+r PIX1_IN.n20 PIX1_IN.n2 0.0027013
+r PIX1_IN.n4 PIX1_IN.n0 0.00229606
+r PIX1_IN.n23 PIX1_IN.n4 0.00229606
+r PIX1_IN.n12 PIX1_IN.n3 0.00146154
+r PIX1_IN.n23 PIX1_IN.n2 0.0012435
+r PIX1_IN.n24 PIX1_IN.n0 0.00116642
+r PIX_OUT1.n0 PIX_OUT1.t0 5.06982
+r PIX_OUT1 PIX_OUT1.n0 0.0412333
+r PIX_OUT1.n0 PIX_OUT1 0.00676667
+r PIX2_IN.n14 PIX2_IN.t0 1473.77
+r PIX2_IN.n15 PIX2_IN.n14 4.5005
+r PIX2_IN.n16 PIX2_IN.n15 4.5005
+r PIX2_IN.n8 PIX2_IN.n5 3.4105
+r PIX2_IN.n8 PIX2_IN.n6 3.4105
+r PIX2_IN.n9 PIX2_IN.n8 3.4105
+r PIX2_IN.n9 PIX2_IN.n0 3.4105
+r PIX2_IN.n20 PIX2_IN.n7 3.4105
+r PIX2_IN.n17 PIX2_IN.n12 3.4105
+r PIX2_IN.n21 PIX2_IN.n20 3.4105
+r PIX2_IN.n20 PIX2_IN.n19 3.4105
+r PIX2_IN.n23 PIX2_IN.n1 3.4105
+r PIX2_IN.n23 PIX2_IN.n3 3.4105
+r PIX2_IN.n23 PIX2_IN.n22 3.4105
+r PIX2_IN.n18 PIX2_IN.n11 2.25361
+r PIX2_IN.n18 PIX2_IN.n17 1.94062
+r PIX2_IN.n17 PIX2_IN.n13 1.93695
+r PIX2_IN.n5 PIX2_IN.n2 1.70876
+r PIX2_IN.n6 PIX2_IN.n4 1.70535
+r PIX2_IN.n20 PIX2_IN.n10 1.70264
+r PIX2_IN.n24 PIX2_IN.n23 0.68576
+r PIX2_IN.n22 PIX2_IN.n21 0.0572308
+r PIX2_IN PIX2_IN.t1 0.045538
+r PIX2_IN.n7 PIX2_IN.n6 0.0226154
+r PIX2_IN PIX2_IN.n24 0.0196125
+r PIX2_IN.n15 PIX2_IN.n3 0.0168462
+r PIX2_IN.n22 PIX2_IN.n5 0.0158846
+r PIX2_IN.n15 PIX2_IN.n13 0.0131648
+r PIX2_IN.n10 PIX2_IN.n9 0.0125252
+r PIX2_IN.n14 PIX2_IN.n11 0.00991089
+r PIX2_IN.n16 PIX2_IN.n11 0.00991089
+r PIX2_IN.n9 PIX2_IN.n1 0.00819231
+r PIX2_IN.n13 PIX2_IN.n7 0.00803229
+r PIX2_IN.n12 PIX2_IN.n10 0.00771751
+r PIX2_IN.n19 PIX2_IN.n1 0.00723077
+r PIX2_IN.n19 PIX2_IN.n18 0.00595856
+r PIX2_IN.n17 PIX2_IN.n16 0.00585714
+r PIX2_IN.n21 PIX2_IN.n6 0.00530769
+r PIX2_IN.n20 PIX2_IN.n8 0.0030931
+r PIX2_IN.n20 PIX2_IN.n2 0.0027013
+r PIX2_IN.n4 PIX2_IN.n0 0.00229606
+r PIX2_IN.n23 PIX2_IN.n4 0.00229606
+r PIX2_IN.n12 PIX2_IN.n3 0.00146154
+r PIX2_IN.n23 PIX2_IN.n2 0.0012435
+r PIX2_IN.n24 PIX2_IN.n0 0.00116642
+r PIX_OUT2.n0 PIX_OUT2.t0 5.06982
+r PIX_OUT2 PIX_OUT2.n0 0.0412333
+r PIX_OUT2.n0 PIX_OUT2 0.00676667
+r PIX3_IN.n14 PIX3_IN.t0 1473.77
+r PIX3_IN.n15 PIX3_IN.n14 4.5005
+r PIX3_IN.n16 PIX3_IN.n15 4.5005
+r PIX3_IN.n8 PIX3_IN.n5 3.4105
+r PIX3_IN.n8 PIX3_IN.n6 3.4105
+r PIX3_IN.n9 PIX3_IN.n8 3.4105
+r PIX3_IN.n9 PIX3_IN.n0 3.4105
+r PIX3_IN.n20 PIX3_IN.n7 3.4105
+r PIX3_IN.n17 PIX3_IN.n12 3.4105
+r PIX3_IN.n21 PIX3_IN.n20 3.4105
+r PIX3_IN.n20 PIX3_IN.n19 3.4105
+r PIX3_IN.n23 PIX3_IN.n1 3.4105
+r PIX3_IN.n23 PIX3_IN.n3 3.4105
+r PIX3_IN.n23 PIX3_IN.n22 3.4105
+r PIX3_IN.n18 PIX3_IN.n11 2.25361
+r PIX3_IN.n18 PIX3_IN.n17 1.94062
+r PIX3_IN.n17 PIX3_IN.n13 1.93695
+r PIX3_IN.n5 PIX3_IN.n2 1.70876
+r PIX3_IN.n6 PIX3_IN.n4 1.70535
+r PIX3_IN.n20 PIX3_IN.n10 1.70264
+r PIX3_IN.n24 PIX3_IN.n23 0.68576
+r PIX3_IN.n22 PIX3_IN.n21 0.0572308
+r PIX3_IN PIX3_IN.t1 0.045538
+r PIX3_IN.n7 PIX3_IN.n6 0.0226154
+r PIX3_IN PIX3_IN.n24 0.0196125
+r PIX3_IN.n15 PIX3_IN.n3 0.0168462
+r PIX3_IN.n22 PIX3_IN.n5 0.0158846
+r PIX3_IN.n15 PIX3_IN.n13 0.0131648
+r PIX3_IN.n10 PIX3_IN.n9 0.0125252
+r PIX3_IN.n14 PIX3_IN.n11 0.00991089
+r PIX3_IN.n16 PIX3_IN.n11 0.00991089
+r PIX3_IN.n9 PIX3_IN.n1 0.00819231
+r PIX3_IN.n13 PIX3_IN.n7 0.00803229
+r PIX3_IN.n12 PIX3_IN.n10 0.00771751
+r PIX3_IN.n19 PIX3_IN.n1 0.00723077
+r PIX3_IN.n19 PIX3_IN.n18 0.00595856
+r PIX3_IN.n17 PIX3_IN.n16 0.00585714
+r PIX3_IN.n21 PIX3_IN.n6 0.00530769
+r PIX3_IN.n20 PIX3_IN.n8 0.0030931
+r PIX3_IN.n20 PIX3_IN.n2 0.0027013
+r PIX3_IN.n4 PIX3_IN.n0 0.00229606
+r PIX3_IN.n23 PIX3_IN.n4 0.00229606
+r PIX3_IN.n12 PIX3_IN.n3 0.00146154
+r PIX3_IN.n23 PIX3_IN.n2 0.0012435
+r PIX3_IN.n24 PIX3_IN.n0 0.00116642
+r ROW_SEL1.n3 ROW_SEL1.t0 207.716
+r ROW_SEL1.n1 ROW_SEL1.t1 207.716
+r ROW_SEL1.n0 ROW_SEL1.t2 207.716
+r ROW_SEL1.n2 ROW_SEL1 3.61161
+r ROW_SEL1.n3 ROW_SEL1.n2 1.82417
+r ROW_SEL1 ROW_SEL1.n0 1.69436
+r ROW_SEL1 ROW_SEL1.n1 1.69436
+r ROW_SEL1.n0 ROW_SEL1 0.304508
+r ROW_SEL1.n1 ROW_SEL1 0.304508
+r ROW_SEL1 ROW_SEL1.n3 0.304508
+r ROW_SEL1.n2 ROW_SEL1 0.0840556
+r PIX4_IN.n24 PIX4_IN.t0 1473.77
+r PIX4_IN.n25 PIX4_IN.n24 4.5005
+r PIX4_IN.n26 PIX4_IN.n25 4.5005
+r PIX4_IN.n7 PIX4_IN.n6 3.42081
+r PIX4_IN.n18 PIX4_IN.n15 3.4105
+r PIX4_IN.n18 PIX4_IN.n16 3.4105
+r PIX4_IN.n19 PIX4_IN.n18 3.4105
+r PIX4_IN.n19 PIX4_IN.n10 3.4105
+r PIX4_IN.n30 PIX4_IN.n17 3.4105
+r PIX4_IN.n27 PIX4_IN.n22 3.4105
+r PIX4_IN.n31 PIX4_IN.n30 3.4105
+r PIX4_IN.n30 PIX4_IN.n29 3.4105
+r PIX4_IN.n33 PIX4_IN.n11 3.4105
+r PIX4_IN.n33 PIX4_IN.n13 3.4105
+r PIX4_IN.n33 PIX4_IN.n32 3.4105
+r PIX4_IN.n28 PIX4_IN.n21 2.25361
+r PIX4_IN.n28 PIX4_IN.n27 1.94062
+r PIX4_IN.n27 PIX4_IN.n23 1.93695
+r PIX4_IN.n15 PIX4_IN.n12 1.70876
+r PIX4_IN.n16 PIX4_IN.n14 1.70535
+r PIX4_IN.n30 PIX4_IN.n20 1.70264
+r PIX4_IN.n34 PIX4_IN.n33 0.68576
+r PIX4_IN.n9 PIX4_IN.n8 0.3805
+r PIX4_IN.n1 PIX4_IN.n0 0.127167
+r PIX4_IN.n3 PIX4_IN.n2 0.0597301
+r PIX4_IN.n32 PIX4_IN.n31 0.0572308
+r PIX4_IN.n8 PIX4_IN.t1 0.0270659
+r PIX4_IN.n17 PIX4_IN.n16 0.0226154
+r PIX4_IN PIX4_IN.n34 0.0196125
+r PIX4_IN.n25 PIX4_IN.n13 0.0168462
+r PIX4_IN.n32 PIX4_IN.n15 0.0158846
+r PIX4_IN.n25 PIX4_IN.n23 0.0131648
+r PIX4_IN.n20 PIX4_IN.n19 0.0125252
+r PIX4_IN.n24 PIX4_IN.n21 0.00991089
+r PIX4_IN.n26 PIX4_IN.n21 0.00991089
+r PIX4_IN.n19 PIX4_IN.n11 0.00819231
+r PIX4_IN.n23 PIX4_IN.n17 0.00803229
+r PIX4_IN.n22 PIX4_IN.n20 0.00771751
+r PIX4_IN.n29 PIX4_IN.n11 0.00723077
+r PIX4_IN.n29 PIX4_IN.n28 0.00595856
+r PIX4_IN.n27 PIX4_IN.n26 0.00585714
+r PIX4_IN.n7 PIX4_IN.n1 0.00540435
+r PIX4_IN.n31 PIX4_IN.n16 0.00530769
+r PIX4_IN.n8 PIX4_IN.n7 0.00428043
+r PIX4_IN.n30 PIX4_IN.n18 0.0030931
+r PIX4_IN PIX4_IN.n9 0.00270343
+r PIX4_IN.n30 PIX4_IN.n12 0.0027013
+r PIX4_IN.n5 PIX4_IN.n1 0.00254348
+r PIX4_IN.n14 PIX4_IN.n10 0.00229606
+r PIX4_IN.n33 PIX4_IN.n14 0.00229606
+r PIX4_IN.n9 PIX4_IN.n0 0.00170833
+r PIX4_IN.n22 PIX4_IN.n13 0.00146154
+r PIX4_IN.n4 PIX4_IN.n3 0.00140938
+r PIX4_IN.n4 PIX4_IN.n0 0.00128444
+r PIX4_IN.n33 PIX4_IN.n12 0.0012435
+r PIX4_IN.n34 PIX4_IN.n10 0.00116642
+r PIX4_IN.n6 PIX4_IN.n3 0.00110645
+r PIX4_IN.n5 PIX4_IN.n4 0.001
+r PIX4_IN.n6 PIX4_IN.n5 0.000500121
+r PIX5_IN.n14 PIX5_IN.t0 1473.77
+r PIX5_IN.n15 PIX5_IN.n14 4.5005
+r PIX5_IN.n16 PIX5_IN.n15 4.5005
+r PIX5_IN.n8 PIX5_IN.n5 3.4105
+r PIX5_IN.n8 PIX5_IN.n6 3.4105
+r PIX5_IN.n9 PIX5_IN.n8 3.4105
+r PIX5_IN.n9 PIX5_IN.n0 3.4105
+r PIX5_IN.n20 PIX5_IN.n7 3.4105
+r PIX5_IN.n17 PIX5_IN.n12 3.4105
+r PIX5_IN.n21 PIX5_IN.n20 3.4105
+r PIX5_IN.n20 PIX5_IN.n19 3.4105
+r PIX5_IN.n23 PIX5_IN.n1 3.4105
+r PIX5_IN.n23 PIX5_IN.n3 3.4105
+r PIX5_IN.n23 PIX5_IN.n22 3.4105
+r PIX5_IN.n18 PIX5_IN.n11 2.25361
+r PIX5_IN.n18 PIX5_IN.n17 1.94062
+r PIX5_IN.n17 PIX5_IN.n13 1.93695
+r PIX5_IN.n5 PIX5_IN.n2 1.70876
+r PIX5_IN.n6 PIX5_IN.n4 1.70535
+r PIX5_IN.n20 PIX5_IN.n10 1.70264
+r PIX5_IN.n24 PIX5_IN.n23 0.68576
+r PIX5_IN.n22 PIX5_IN.n21 0.0572308
+r PIX5_IN PIX5_IN.t1 0.045538
+r PIX5_IN.n7 PIX5_IN.n6 0.0226154
+r PIX5_IN PIX5_IN.n24 0.0196125
+r PIX5_IN.n15 PIX5_IN.n3 0.0168462
+r PIX5_IN.n22 PIX5_IN.n5 0.0158846
+r PIX5_IN.n15 PIX5_IN.n13 0.0131648
+r PIX5_IN.n10 PIX5_IN.n9 0.0125252
+r PIX5_IN.n14 PIX5_IN.n11 0.00991089
+r PIX5_IN.n16 PIX5_IN.n11 0.00991089
+r PIX5_IN.n9 PIX5_IN.n1 0.00819231
+r PIX5_IN.n13 PIX5_IN.n7 0.00803229
+r PIX5_IN.n12 PIX5_IN.n10 0.00771751
+r PIX5_IN.n19 PIX5_IN.n1 0.00723077
+r PIX5_IN.n19 PIX5_IN.n18 0.00595856
+r PIX5_IN.n17 PIX5_IN.n16 0.00585714
+r PIX5_IN.n21 PIX5_IN.n6 0.00530769
+r PIX5_IN.n20 PIX5_IN.n8 0.0030931
+r PIX5_IN.n20 PIX5_IN.n2 0.0027013
+r PIX5_IN.n4 PIX5_IN.n0 0.00229606
+r PIX5_IN.n23 PIX5_IN.n4 0.00229606
+r PIX5_IN.n12 PIX5_IN.n3 0.00146154
+r PIX5_IN.n23 PIX5_IN.n2 0.0012435
+r PIX5_IN.n24 PIX5_IN.n0 0.00116642
+r PIX6_IN.n14 PIX6_IN.t0 1473.77
+r PIX6_IN.n15 PIX6_IN.n14 4.5005
+r PIX6_IN.n16 PIX6_IN.n15 4.5005
+r PIX6_IN.n8 PIX6_IN.n5 3.4105
+r PIX6_IN.n8 PIX6_IN.n6 3.4105
+r PIX6_IN.n9 PIX6_IN.n8 3.4105
+r PIX6_IN.n9 PIX6_IN.n0 3.4105
+r PIX6_IN.n20 PIX6_IN.n7 3.4105
+r PIX6_IN.n17 PIX6_IN.n12 3.4105
+r PIX6_IN.n21 PIX6_IN.n20 3.4105
+r PIX6_IN.n20 PIX6_IN.n19 3.4105
+r PIX6_IN.n23 PIX6_IN.n1 3.4105
+r PIX6_IN.n23 PIX6_IN.n3 3.4105
+r PIX6_IN.n23 PIX6_IN.n22 3.4105
+r PIX6_IN.n18 PIX6_IN.n11 2.25361
+r PIX6_IN.n18 PIX6_IN.n17 1.94062
+r PIX6_IN.n17 PIX6_IN.n13 1.93695
+r PIX6_IN.n5 PIX6_IN.n2 1.70876
+r PIX6_IN.n6 PIX6_IN.n4 1.70535
+r PIX6_IN.n20 PIX6_IN.n10 1.70264
+r PIX6_IN.n24 PIX6_IN.n23 0.68576
+r PIX6_IN.n22 PIX6_IN.n21 0.0572308
+r PIX6_IN PIX6_IN.t1 0.045538
+r PIX6_IN.n7 PIX6_IN.n6 0.0226154
+r PIX6_IN PIX6_IN.n24 0.0196125
+r PIX6_IN.n15 PIX6_IN.n3 0.0168462
+r PIX6_IN.n22 PIX6_IN.n5 0.0158846
+r PIX6_IN.n15 PIX6_IN.n13 0.0131648
+r PIX6_IN.n10 PIX6_IN.n9 0.0125252
+r PIX6_IN.n14 PIX6_IN.n11 0.00991089
+r PIX6_IN.n16 PIX6_IN.n11 0.00991089
+r PIX6_IN.n9 PIX6_IN.n1 0.00819231
+r PIX6_IN.n13 PIX6_IN.n7 0.00803229
+r PIX6_IN.n12 PIX6_IN.n10 0.00771751
+r PIX6_IN.n19 PIX6_IN.n1 0.00723077
+r PIX6_IN.n19 PIX6_IN.n18 0.00595856
+r PIX6_IN.n17 PIX6_IN.n16 0.00585714
+r PIX6_IN.n21 PIX6_IN.n6 0.00530769
+r PIX6_IN.n20 PIX6_IN.n8 0.0030931
+r PIX6_IN.n20 PIX6_IN.n2 0.0027013
+r PIX6_IN.n4 PIX6_IN.n0 0.00229606
+r PIX6_IN.n23 PIX6_IN.n4 0.00229606
+r PIX6_IN.n12 PIX6_IN.n3 0.00146154
+r PIX6_IN.n23 PIX6_IN.n2 0.0012435
+r PIX6_IN.n24 PIX6_IN.n0 0.00116642
+r ROW_SEL2.n3 ROW_SEL2.t0 207.716
+r ROW_SEL2.n1 ROW_SEL2.t1 207.716
+r ROW_SEL2.n0 ROW_SEL2.t2 207.716
+r ROW_SEL2.n2 ROW_SEL2 3.61161
+r ROW_SEL2.n3 ROW_SEL2.n2 1.82417
+r ROW_SEL2 ROW_SEL2.n0 1.69436
+r ROW_SEL2 ROW_SEL2.n1 1.69436
+r ROW_SEL2.n0 ROW_SEL2 0.304508
+r ROW_SEL2.n1 ROW_SEL2 0.304508
+r ROW_SEL2 ROW_SEL2.n3 0.304508
+r ROW_SEL2.n2 ROW_SEL2 0.0840556
+r PIX7_IN.n14 PIX7_IN.t0 1473.77
+r PIX7_IN.n15 PIX7_IN.n14 4.5005
+r PIX7_IN.n16 PIX7_IN.n15 4.5005
+r PIX7_IN.n8 PIX7_IN.n5 3.4105
+r PIX7_IN.n8 PIX7_IN.n6 3.4105
+r PIX7_IN.n9 PIX7_IN.n8 3.4105
+r PIX7_IN.n9 PIX7_IN.n0 3.4105
+r PIX7_IN.n20 PIX7_IN.n7 3.4105
+r PIX7_IN.n17 PIX7_IN.n12 3.4105
+r PIX7_IN.n21 PIX7_IN.n20 3.4105
+r PIX7_IN.n20 PIX7_IN.n19 3.4105
+r PIX7_IN.n23 PIX7_IN.n1 3.4105
+r PIX7_IN.n23 PIX7_IN.n3 3.4105
+r PIX7_IN.n23 PIX7_IN.n22 3.4105
+r PIX7_IN.n18 PIX7_IN.n11 2.25361
+r PIX7_IN.n18 PIX7_IN.n17 1.94062
+r PIX7_IN.n17 PIX7_IN.n13 1.93695
+r PIX7_IN.n5 PIX7_IN.n2 1.70876
+r PIX7_IN.n6 PIX7_IN.n4 1.70535
+r PIX7_IN.n20 PIX7_IN.n10 1.70264
+r PIX7_IN.n24 PIX7_IN.n23 0.68576
+r PIX7_IN.n22 PIX7_IN.n21 0.0572308
+r PIX7_IN PIX7_IN.t1 0.045538
+r PIX7_IN.n7 PIX7_IN.n6 0.0226154
+r PIX7_IN PIX7_IN.n24 0.0196125
+r PIX7_IN.n15 PIX7_IN.n3 0.0168462
+r PIX7_IN.n22 PIX7_IN.n5 0.0158846
+r PIX7_IN.n15 PIX7_IN.n13 0.0131648
+r PIX7_IN.n10 PIX7_IN.n9 0.0125252
+r PIX7_IN.n14 PIX7_IN.n11 0.00991089
+r PIX7_IN.n16 PIX7_IN.n11 0.00991089
+r PIX7_IN.n9 PIX7_IN.n1 0.00819231
+r PIX7_IN.n13 PIX7_IN.n7 0.00803229
+r PIX7_IN.n12 PIX7_IN.n10 0.00771751
+r PIX7_IN.n19 PIX7_IN.n1 0.00723077
+r PIX7_IN.n19 PIX7_IN.n18 0.00595856
+r PIX7_IN.n17 PIX7_IN.n16 0.00585714
+r PIX7_IN.n21 PIX7_IN.n6 0.00530769
+r PIX7_IN.n20 PIX7_IN.n8 0.0030931
+r PIX7_IN.n20 PIX7_IN.n2 0.0027013
+r PIX7_IN.n4 PIX7_IN.n0 0.00229606
+r PIX7_IN.n23 PIX7_IN.n4 0.00229606
+r PIX7_IN.n12 PIX7_IN.n3 0.00146154
+r PIX7_IN.n23 PIX7_IN.n2 0.0012435
+r PIX7_IN.n24 PIX7_IN.n0 0.00116642
+r PIX8_IN.n14 PIX8_IN.t0 1473.77
+r PIX8_IN.n15 PIX8_IN.n14 4.5005
+r PIX8_IN.n16 PIX8_IN.n15 4.5005
+r PIX8_IN.n8 PIX8_IN.n5 3.4105
+r PIX8_IN.n8 PIX8_IN.n6 3.4105
+r PIX8_IN.n9 PIX8_IN.n8 3.4105
+r PIX8_IN.n9 PIX8_IN.n0 3.4105
+r PIX8_IN.n20 PIX8_IN.n7 3.4105
+r PIX8_IN.n17 PIX8_IN.n12 3.4105
+r PIX8_IN.n21 PIX8_IN.n20 3.4105
+r PIX8_IN.n20 PIX8_IN.n19 3.4105
+r PIX8_IN.n23 PIX8_IN.n1 3.4105
+r PIX8_IN.n23 PIX8_IN.n3 3.4105
+r PIX8_IN.n23 PIX8_IN.n22 3.4105
+r PIX8_IN.n18 PIX8_IN.n11 2.25361
+r PIX8_IN.n18 PIX8_IN.n17 1.94062
+r PIX8_IN.n17 PIX8_IN.n13 1.93695
+r PIX8_IN.n5 PIX8_IN.n2 1.70876
+r PIX8_IN.n6 PIX8_IN.n4 1.70535
+r PIX8_IN.n20 PIX8_IN.n10 1.70264
+r PIX8_IN.n24 PIX8_IN.n23 0.68576
+r PIX8_IN.n22 PIX8_IN.n21 0.0572308
+r PIX8_IN PIX8_IN.t1 0.045538
+r PIX8_IN.n7 PIX8_IN.n6 0.0226154
+r PIX8_IN PIX8_IN.n24 0.0196125
+r PIX8_IN.n15 PIX8_IN.n3 0.0168462
+r PIX8_IN.n22 PIX8_IN.n5 0.0158846
+r PIX8_IN.n15 PIX8_IN.n13 0.0131648
+r PIX8_IN.n10 PIX8_IN.n9 0.0125252
+r PIX8_IN.n14 PIX8_IN.n11 0.00991089
+r PIX8_IN.n16 PIX8_IN.n11 0.00991089
+r PIX8_IN.n9 PIX8_IN.n1 0.00819231
+r PIX8_IN.n13 PIX8_IN.n7 0.00803229
+r PIX8_IN.n12 PIX8_IN.n10 0.00771751
+r PIX8_IN.n19 PIX8_IN.n1 0.00723077
+r PIX8_IN.n19 PIX8_IN.n18 0.00595856
+r PIX8_IN.n17 PIX8_IN.n16 0.00585714
+r PIX8_IN.n21 PIX8_IN.n6 0.00530769
+r PIX8_IN.n20 PIX8_IN.n8 0.0030931
+r PIX8_IN.n20 PIX8_IN.n2 0.0027013
+r PIX8_IN.n4 PIX8_IN.n0 0.00229606
+r PIX8_IN.n23 PIX8_IN.n4 0.00229606
+r PIX8_IN.n12 PIX8_IN.n3 0.00146154
+r PIX8_IN.n23 PIX8_IN.n2 0.0012435
+r PIX8_IN.n24 PIX8_IN.n0 0.00116642
+r COL_SEL2 COL_SEL2.t0 96.4422
+r ARRAY_OUT.n2 ARRAY_OUT.t0 5.48927
+r ARRAY_OUT.n0 ARRAY_OUT.t2 4.55052
+r ARRAY_OUT.n6 ARRAY_OUT.t1 4.55052
+r ARRAY_OUT.n6 ARRAY_OUT.n5 0.938
+r ARRAY_OUT.n3 ARRAY_OUT.n2 0.50725
+r ARRAY_OUT.n1 ARRAY_OUT.n0 0.50675
+r ARRAY_OUT ARRAY_OUT.n7 0.504125
+r ARRAY_OUT.n5 ARRAY_OUT.n1 0.43175
+r ARRAY_OUT.n4 ARRAY_OUT.n3 0.43175
+r ARRAY_OUT.n7 ARRAY_OUT.n6 0.00100015
+r ARRAY_OUT.n5 ARRAY_OUT.n4 0.000500678
+r COL_SEl1 COL_SEl1.t0 96.452
+r COL_SEL0 COL_SEL0.t0 96.477
+r GRING.n8 GRING.n3 0.51525
+r GRING GRING.n0 0.437312
+r GRING GRING.n4 0.350313
+r GRING.n4 GRING.n3 0.272375
+r GRING.n6 GRING.n5 0.272375
+r GRING.n7 GRING.n6 0.272375
+r GRING.n8 GRING.n7 0.272375
+r GRING.n12 GRING.n11 0.272375
+r GRING.n11 GRING.n10 0.272375
+r GRING.n10 GRING.n9 0.272375
+r GRING.n2 GRING.n0 0.272375
+r GRING.n2 GRING.n1 0.272375
+r GRING.n9 GRING.n8 0.243375
+r GRING.n1 GRING 0.18175
+r GRING GRING.n0 0.165437
+r GRING GRING.n2 0.165437
+r GRING.n12 GRING 0.165437
+r GRING.n11 GRING 0.165437
+r GRING.n5 GRING 0.165437
+r GRING.n6 GRING 0.165437
+r GRING.n10 GRING 0.165437
+r GRING.n7 GRING 0.165437
+r GRING.n11 GRING 0.0784375
+r GRING.n10 GRING 0.0784375
+r GRING.n5 GRING 0.0784375
+r GRING.n6 GRING 0.0784375
+r GRING.n4 GRING 0.0784375
+r GRING.n7 GRING 0.0784375
+r GRING GRING.n3 0.0784375
+r GRING GRING.n12 0.0784375
+C ARRAY_OUT0 7.8
+R ARRAY_OUT 8070
+R COL_SEL2 274
+R COL_SEl1 274
+R COL_SEL0 274
+C GRING.n00 3.8
+C GRING.n10 3.0
+C GRING.n20 3.0
+C GRING.n30 3.7
+C GRING.n40 3.0
+C GRING.n50 2.3
+C GRING.n60 3.3
+C GRING.n70 3.3
+C GRING.n80 4.6
+C GRING.n90 3.3
+C GRING.n100 3.3
+C GRING.n110 3.3
+C GRING.n120 2.3
+C SF_IB.n90 2.3
+C VDD.n560 6.1
+C VDD.n570 6.6
+C GRING0 52.2
+= GRING pixel_2/gring
+= GRING pixel_8/gring
+= GRING pixel_1/gring
+= GRING pixel_0/gring
+= GRING pixel_5/gring
+= GRING pixel_4/gring
+= GRING pixel_3/gring
+= GRING pixel_6/gring
+= GRING pixel_7/gring
+C PIX_OUT20 13.4
+R PIX_OUT2 3188
+= PIX_OUT2 pixel_2/PIX_OUT
+= PIX_OUT2 pixel_5/PIX_OUT
+= PIX_OUT2 pixel_8/PIX_OUT
+C PIX8_IN0 10.0
+R PIX8_IN 3269
+= PIX8_IN pixel_8/AMP_IN
+R pixel_8/test_net 1241
+R pixel_8/a_5750_n920# 607
+R pixel_8/a_4050_n2590# 3127
+R pixel_8/a_4120_n750# 2082
+R pixel_8/a_3860_n1150# 2394
+R pixel_8/a_4600_n810# 1299
+R pixel_8/a_4120_n520# 1912
+R pixel_8/a_5460_10# 563
+R pixel_8/a_4350_10# 1200
+R pixel_8/a_3860_n520# 2541
+C NB10 23.2
+R NB1 5857
+= NB1 pixel_0/NB1
+= NB1 pixel_2/NB1
+= NB1 pixel_1/NB1
+= NB1 pixel_3/NB1
+= NB1 pixel_5/NB1
+= NB1 pixel_4/NB1
+= NB1 pixel_6/NB1
+= NB1 pixel_8/NB1
+= NB1 pixel_7/NB1
+C PIX_OUT10 12.5
+R PIX_OUT1 3188
+= PIX_OUT1 pixel_1/PIX_OUT
+= PIX_OUT1 pixel_4/PIX_OUT
+= PIX_OUT1 pixel_7/PIX_OUT
+C ROW_SEL20 6.0
+R ROW_SEL2 974
+= ROW_SEL2 pixel_6/ROW_SEL
+= ROW_SEL2 pixel_8/ROW_SEL
+= ROW_SEL2 pixel_7/ROW_SEL
+C PIX7_IN0 9.9
+R PIX7_IN 3269
+= PIX7_IN pixel_7/AMP_IN
+C CSA_VREF0 24.9
+R CSA_VREF 6904
+= CSA_VREF pixel_0/CSA_VREF
+= CSA_VREF pixel_2/CSA_VREF
+= CSA_VREF pixel_1/CSA_VREF
+= CSA_VREF pixel_3/CSA_VREF
+= CSA_VREF pixel_5/CSA_VREF
+= CSA_VREF pixel_4/CSA_VREF
+= CSA_VREF pixel_6/CSA_VREF
+= CSA_VREF pixel_8/CSA_VREF
+= CSA_VREF pixel_7/CSA_VREF
+R pixel_7/test_net 1241
+C SF_IB0 13.5
+R SF_IB 2902
+= SF_IB pixel_0/SF_IB
+= SF_IB pixel_2/SF_IB
+= SF_IB pixel_1/SF_IB
+= SF_IB pixel_3/SF_IB
+= SF_IB pixel_5/SF_IB
+= SF_IB pixel_4/SF_IB
+= SF_IB pixel_6/SF_IB
+= SF_IB pixel_8/SF_IB
+= SF_IB pixel_7/SF_IB
+C VDD0 92.1
+R VDD 108047
+= VDD pixel_0/VDD
+= VDD pixel_2/VDD
+= VDD pixel_1/VDD
+= VDD pixel_3/VDD
+= VDD pixel_5/VDD
+= VDD pixel_4/VDD
+= VDD pixel_6/VDD
+= VDD pixel_8/VDD
+= VDD pixel_7/VDD
+R pixel_7/a_5750_n920# 607
+R pixel_7/a_4050_n2590# 3127
+R pixel_7/a_4120_n750# 2082
+R pixel_7/a_3860_n1150# 2394
+R pixel_7/a_4600_n810# 1299
+R pixel_7/a_4120_n520# 1912
+R pixel_7/a_5460_10# 563
+R pixel_7/a_4350_10# 1200
+R pixel_7/a_3860_n520# 2541
+C PIX_OUT00 12.6
+R PIX_OUT0 3188
+= PIX_OUT0 pixel_0/PIX_OUT
+= PIX_OUT0 pixel_3/PIX_OUT
+= PIX_OUT0 pixel_6/PIX_OUT
+C PIX6_IN0 9.9
+R PIX6_IN 3269
+= PIX6_IN pixel_6/AMP_IN
+R pixel_6/test_net 1241
+R GND 66489
+= GND pixel_2/GND
+= GND pixel_1/GND
+= GND pixel_0/GND
+= GND pixel_5/GND
+= GND pixel_4/GND
+= GND pixel_3/GND
+= GND pixel_8/GND
+= GND VSUBS
+= GND pixel_7/GND
+= GND m1_2860_n5910#
+= GND pixel_6/GND
+R pixel_6/a_5750_n920# 607
+R pixel_6/a_4050_n2590# 3127
+R pixel_6/a_4120_n750# 2082
+R pixel_6/a_3860_n1150# 2394
+R pixel_6/a_4600_n810# 1299
+R pixel_6/a_4120_n520# 1912
+R pixel_6/a_5460_10# 563
+R pixel_6/a_4350_10# 1200
+R pixel_6/a_3860_n520# 2541
+C PIX5_IN0 10.0
+R PIX5_IN 3269
+= PIX5_IN pixel_5/AMP_IN
+R pixel_5/test_net 1241
+R pixel_5/a_5750_n920# 607
+R pixel_5/a_4050_n2590# 3127
+R pixel_5/a_4120_n750# 2082
+R pixel_5/a_3860_n1150# 2394
+R pixel_5/a_4600_n810# 1299
+R pixel_5/a_4120_n520# 1912
+R pixel_5/a_5460_10# 563
+R pixel_5/a_4350_10# 1200
+R pixel_5/a_3860_n520# 2541
+C ROW_SEL10 6.0
+R ROW_SEL1 974
+= ROW_SEL1 pixel_3/ROW_SEL
+= ROW_SEL1 pixel_5/ROW_SEL
+= ROW_SEL1 pixel_4/ROW_SEL
+C PIX4_IN0 9.0
+R PIX4_IN 3269
+= PIX4_IN pixel_4/AMP_IN
+R pixel_4/test_net 1241
+R pixel_4/a_5750_n920# 607
+R pixel_4/a_4050_n2590# 3127
+R pixel_4/a_4120_n750# 2082
+R pixel_4/a_3860_n1150# 2394
+R pixel_4/a_4600_n810# 1299
+R pixel_4/a_4120_n520# 1912
+R pixel_4/a_5460_10# 563
+R pixel_4/a_4350_10# 1200
+R pixel_4/a_3860_n520# 2541
+C NB20 24.1
+R NB2 2438
+= NB2 pixel_2/NB2
+= NB2 pixel_5/NB2
+= NB2 pixel_8/NB2
+= NB2 pixel_1/NB2
+= NB2 pixel_4/NB2
+= NB2 pixel_7/NB2
+= NB2 pixel_0/NB2
+= NB2 pixel_6/NB2
+= NB2 pixel_3/NB2
+C VREF0 17.8
+R VREF 24361
+= VREF pixel_2/VREF
+= VREF pixel_5/VREF
+= VREF pixel_8/VREF
+= VREF pixel_1/VREF
+= VREF pixel_4/VREF
+= VREF pixel_7/VREF
+= VREF pixel_0/VREF
+= VREF pixel_6/VREF
+= VREF pixel_3/VREF
+C VBIAS0 14.3
+R VBIAS 3320
+= VBIAS pixel_2/VBIAS
+= VBIAS pixel_5/VBIAS
+= VBIAS pixel_8/VBIAS
+= VBIAS pixel_1/VBIAS
+= VBIAS pixel_4/VBIAS
+= VBIAS pixel_7/VBIAS
+= VBIAS pixel_0/VBIAS
+= VBIAS pixel_6/VBIAS
+= VBIAS pixel_3/VBIAS
+C PIX3_IN0 9.9
+R PIX3_IN 3269
+= PIX3_IN pixel_3/AMP_IN
+R pixel_3/test_net 1241
+R pixel_3/a_5750_n920# 607
+R pixel_3/a_4050_n2590# 3127
+R pixel_3/a_4120_n750# 2082
+R pixel_3/a_3860_n1150# 2394
+R pixel_3/a_4600_n810# 1299
+R pixel_3/a_4120_n520# 1912
+R pixel_3/a_5460_10# 563
+R pixel_3/a_4350_10# 1200
+R pixel_3/a_3860_n520# 2541
+C PIX2_IN0 10.0
+R PIX2_IN 3269
+= PIX2_IN pixel_2/AMP_IN
+R pixel_2/test_net 1241
+R pixel_2/a_5750_n920# 607
+R pixel_2/a_4050_n2590# 3127
+R pixel_2/a_4120_n750# 2082
+R pixel_2/a_3860_n1150# 2394
+R pixel_2/a_4600_n810# 1299
+R pixel_2/a_4120_n520# 1912
+R pixel_2/a_5460_10# 563
+R pixel_2/a_4350_10# 1200
+R pixel_2/a_3860_n520# 2541
+C ROW_SEL00 6.0
+R ROW_SEL0 974
+= ROW_SEL0 pixel_0/ROW_SEL
+= ROW_SEL0 pixel_2/ROW_SEL
+= ROW_SEL0 pixel_1/ROW_SEL
+C PIX1_IN0 9.8
+R PIX1_IN 3269
+= PIX1_IN pixel_1/AMP_IN
+R pixel_1/test_net 1241
+R pixel_1/a_5750_n920# 607
+R pixel_1/a_4050_n2590# 3127
+R pixel_1/a_4120_n750# 2082
+R pixel_1/a_3860_n1150# 2394
+R pixel_1/a_4600_n810# 1299
+R pixel_1/a_4120_n520# 1912
+R pixel_1/a_5460_10# 563
+R pixel_1/a_4350_10# 1200
+R pixel_1/a_3860_n520# 2541
+C PIX0_IN0 9.8
+R PIX0_IN 3269
+= PIX0_IN pixel_0/AMP_IN
+R pixel_0/test_net 1241
+R pixel_0/a_5750_n920# 607
+R pixel_0/a_4050_n2590# 3127
+R pixel_0/a_4120_n750# 2082
+R pixel_0/a_3860_n1150# 2394
+R pixel_0/a_4600_n810# 1299
+R pixel_0/a_4120_n520# 1912
+R pixel_0/a_5460_10# 563
+R pixel_0/a_4350_10# 1200
+R pixel_0/a_3860_n520# 2541

@@ -1,0 +1,50 @@
+| units: 500000 tech: sky130A format: MIT
+x GND GND GND GND d=140000,1500 l=400 w=400 x=6120 y=-2539 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=4030 y=-339 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS a_4120_n750# a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=4120 y=-679 sky130_fd_pr__nfet_01v8_lvt
+x a_4600_n810# GND test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=6130 y=-19 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=6430 y=-19 sky130_fd_pr__pfet_01v8_lvt
+x a_4350_10# VDD a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=5060 y=10 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS a_3860_n1150# a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=3860 y=-679 sky130_fd_pr__nfet_01v8_lvt
+x a_4120_n520# a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=4600 y=-709 sky130_fd_pr__nfet_01v8_lvt
+x a_3860_n520# a_3860_n520# a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=3950 y=10 sky130_fd_pr__pfet_01v8_lvt
+x AMP_IN a_4050_n2590# a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=4130 y=-2219 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=5250 y=-1869 sky130_fd_pr__nfet_01v8_lvt
+x a_3860_n520# a_5460_10# a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=5530 y=10 sky130_fd_pr__pfet_01v8_lvt
+x NB1 a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=4120 y=-2589 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL PIX_OUT a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=5750 y=-1119 sky130_fd_pr__nfet_01v8_lvt
+x VREF a_3860_n1150# a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=4020 y=-2219 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=4600 y=-1039 sky130_fd_pr__nfet_01v8_lvt
+x AMP_IN a_4600_n810# s=233000,2320 l=400 w=400 x=5340 y=-809 sky130_fd_pr__cap_mim_m3_1
+x a_4350_10# a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=4420 y=10 sky130_fd_pr__pfet_01v8_lvt
+x test_net a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=5750 y=-729 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF a_4600_n810# AMP_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=5020 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=4650 y=-2359 sky130_fd_pr__nfet_01v8_lvt
+C AMP_IN gring 3.1
+C gring0 3.7
+C NB10 2.8
+R NB1 532
+C PIX_OUT0 2.6
+R PIX_OUT 223
+C ROW_SEL0 2.0
+R ROW_SEL 228
+R NB2 131
+R VREF 2588
+R VBIAS 244
+C AMP_IN0 6.0
+R AMP_IN 3269
+R CSA_VREF 650
+R test_net 1241
+R SF_IB 194
+C VDD0 7.2
+R VDD 10862
+R GND 6678
+R a_5750_n920# 607
+R a_4050_n2590# 3127
+R a_4120_n750# 2082
+R a_3860_n1150# 2394
+R a_4600_n810# 1299
+R a_4120_n520# 1912
+R a_5460_10# 563
+R a_4350_10# 1200
+R a_3860_n520# 2541

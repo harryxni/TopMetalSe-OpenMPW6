@@ -1,4 +1,4 @@
-v {xschem version=3.4.0 file_version=1.2
+v {xschem version=3.4.5 file_version=1.2
 }
 G {}
 K {}
@@ -98,7 +98,7 @@ lab=pix_out}
 N 1080 30 1080 100 {
 lab=#net1}
 N 1080 -90 1080 -20 {
-lab=#net2}
+lab=test1}
 N 1300 40 1400 40 {
 lab=pix_out}
 N 1400 100 1400 140 {
@@ -112,25 +112,27 @@ lab=VDD}
 N 1080 -200 1110 -200 {
 lab=VDD}
 N 1080 -140 1080 -90 {
-lab=#net2}
+lab=test1}
 N 1080 -110 1140 -110 {
-lab=#net2}
+lab=test1}
 N 1180 -200 1180 -140 {
 lab=VDD}
 N 1180 -80 1180 40 {
-lab=#net3}
+lab=#net2}
 N 1180 -110 1200 -110 {
 lab=GND}
 N 720 240 720 280 {
-lab=gring}
+lab=node1}
+N 720 180 720 240 {
+lab=node1}
 C {devices/vsource.sym} 400 -380 0 0 {name=V1 value=1.8 net_name=true}
-C {devices/vsource.sym} 470 -380 0 0 {name=V2 only_toplevel=true value="DC=0.60"}
+C {devices/vsource.sym} 470 -380 0 0 {name=V2 only_toplevel=true value="DC=0.9"}
 C {devices/lab_pin.sym} 470 -440 0 1 {name=l10 sig_type=std_logic lab=PLUS}
 C {devices/vsource.sym} 610 -380 0 0 {name=V3 only_toplevel=true value="DC=1"}
 C {devices/lab_pin.sym} 610 -440 0 1 {name=l15 sig_type=std_logic lab=vbias}
 C {sky130_fd_pr/nfet_01v8_lvt.sym} 210 10 0 0 {name=M1
-L=1.2
-W=1
+L=1
+W=1.2
 nf=1
 mult=1
 ad="'int((nf+1)/2) * W/nf * 0.29'" 
@@ -145,13 +147,13 @@ spiceprefix=X
 C {devices/ngspice_probe.sym} 230 -50 0 0 {name=r2}
 C {devices/lab_pin.sym} 270 10 0 1 {name=l5 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 230 100 0 1 {name=l7 sig_type=std_logic lab=GND}
-C {devices/isource.sym} 230 -110 0 0 {name=I0 value=400n}
+C {devices/isource.sym} 230 -110 0 0 {name=I0 value=600n}
 C {devices/vdd.sym} 230 -140 0 0 {name=l6 lab=VDD}
 C {devices/lab_pin.sym} 150 -180 0 1 {name=l17 sig_type=std_logic lab=NB1}
 C {devices/gnd.sym} 400 -350 0 0 {name=l23 lab=GND}
 C {devices/gnd.sym} 470 -350 0 0 {name=l25 lab=GND}
 C {devices/gnd.sym} 610 -350 0 0 {name=l26 lab=GND}
-C {devices/vsource.sym} 710 -380 0 0 {name=V4 only_toplevel=true value="DC=0.35"}
+C {devices/vsource.sym} 710 -380 0 0 {name=V4 only_toplevel=true value="DC=0.75"}
 C {devices/lab_pin.sym} 710 -440 0 1 {name=l30 sig_type=std_logic lab=CSA}
 C {devices/lab_pin.sym} 840 -110 0 1 {name=l1 sig_type=std_logic lab=CSA}
 C {devices/lab_pin.sym} 800 90 3 0 {name=l3 sig_type=std_logic lab=NB2}
@@ -188,12 +190,7 @@ C {devices/lab_pin.sym} 570 520 0 1 {name=l18 sig_type=std_logic lab=GND}
 C {devices/lab_pin.sym} 440 320 0 0 {name=l19 sig_type=std_logic lab=SF_IB}
 C {devices/gnd.sym} 710 -350 0 0 {name=l13 lab=GND}
 C {devices/vdd.sym} 400 -410 0 0 {name=l29 lab=VDD}
-C {devices/capa.sym} 720 210 0 0 {name=C1
-m=1
-value=3.3f
-footprint=1206
-device="ceramic capacitor"}
-C {devices/vsource.sym} 720 310 0 0 {name=V8 only_toplevel=true value="PULSE(0 100m 30m 0.01m 0.01m 1000s 1s)"}
+C {devices/vsource.sym} 720 310 0 0 {name=V8 only_toplevel=true value="DC=0.89 AC 1"}
 C {devices/gnd.sym} 720 340 0 0 {name=l24 lab=GND}
 C {sky130_fd_pr/pfet_01v8_lvt.sym} 550 320 0 0 {name=M4
 L=1
@@ -214,7 +211,7 @@ C {devices/lab_pin.sym} 1220 100 2 0 {name=l11 sig_type=std_logic lab=row_sel}
 C {devices/lab_pin.sym} 1400 260 0 1 {name=l33 sig_type=std_logic lab=GND}
 C {sky130_fd_pr/nfet_01v8_lvt.sym} 1210 60 3 0 {name=M2
 L=1
-W=2
+W=5
 nf=1
 mult=1
 ad="'int((nf+1)/2) * W/nf * 0.29'" 
@@ -263,7 +260,7 @@ C {devices/opin.sym} 1590 40 0 0 {name=pix_out2 lab=pix_out
 }
 C {devices/vdd.sym} 1110 0 1 0 {name=l31 lab=VDD}
 C {sky130_fd_pr/nfet_01v8_lvt.sym} 1160 -110 0 0 {name=M7
-L=0.15
+L=1
 W=1
 nf=1
 mult=1
@@ -280,10 +277,8 @@ C {devices/vdd.sym} 1180 -200 0 0 {name=l38 lab=VDD}
 C {devices/isource.sym} 1400 170 0 0 {name=I3 value=1u}
 C {devices/lab_pin.sym} 1200 -110 0 1 {name=l39 sig_type=std_logic lab=GND}
 C {devices/ammeter.sym} 1080 130 0 0 {name=Vmeas1}
-C {csa.sym} 860 0 0 0 {name=x1}
 C {devices/lab_pin.sym} 670 120 0 0 {name=p2 sig_type=std_logic lab=node1}
-C {devices/lab_pin.sym} 720 260 2 0 {name=p1 sig_type=std_logic lab=gring}
-C {devices/code.sym} 230 400 0 0 {name=STIMULI2 
+C {devices/code.sym} 220 410 0 0 {name=STIMULI2 
 only_toplevel=true
 place=end
 value="
@@ -293,18 +288,24 @@ value="
 .control
 save all
 set filetype=ascii
-tran 1m 600m
+*tran 0.01m 50m
 *plot v(test)
-plot v(pix_out)
+*plot v(pix_out)
+
+
+op
+noise v(pix_out) V8 dec 10 100 100Meg
+setplot noise1
+plot onoise_spectrum*1E9 xlog ylog
+setplot noise2
+print onoise_total
+
 
 *noise v(PIX_OUT) V8 dec 10 1 1Meg
 *setplot noise2
 *print onoise_total
-
-*noise v(PIX_OUT) V8 dec 10 1 1Meg
-*setplot noise2
-*print onoise_total
-wrdata csa_output_55.txt v(pix_out) v(gring)
+*setplot noise1
+*wrdata /home/hni/spectrum.txt onoise_spectrum*1E9
 .endc
 "}
 C {devices/code.sym} 230 220 0 0 {name=TT_MODELS2
@@ -316,3 +317,12 @@ value="
 
 "
 spice_ignore=false}
+C {csa.sym} 860 0 0 0 {name=x1}
+C {devices/capa.sym} 940 390 0 0 {name=C2
+m=1
+value=3.1f
+footprint=1206
+device="ceramic capacitor"}
+C {devices/vsource.sym} 940 450 0 0 {name=V6 only_toplevel=true value="PULSE(0 0.05 2m 0.01m 0.01m)"}
+C {devices/gnd.sym} 940 480 0 0 {name=l12 lab=GND}
+C {devices/lab_pin.sym} 1110 -110 3 0 {name=p3 sig_type=std_logic lab=test1}

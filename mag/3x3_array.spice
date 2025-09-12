@@ -1,0 +1,87 @@
+* SPICE3 file created from 3x3_array.ext - technology: sky130A
+
+.subckt pixel gring test_net VDD GND VREF ROW_SEL NB1 VBIAS NB2 AMP_IN SF_IB PIX_OUT
++ CSA_VREF
+X0 GND GND GND GND sky130_fd_pr__nfet_01v8_lvt ad=3.5 pd=7.5 as=25.3 ps=56.2 w=2 l=2
+X1 VDD VDD VDD VDD sky130_fd_pr__pfet_01v8_lvt ad=0.292 pd=2.2 as=1.57 ps=12.3 w=0.65 l=0.65
+X2 a_4120_n520# VBIAS a_4120_n750# GND sky130_fd_pr__nfet_01v8_lvt ad=0.35 pd=2.7 as=2 ps=8.8 w=1 l=0.8
+X3 test_net a_4600_n810# GND VDD sky130_fd_pr__pfet_01v8_lvt ad=0.25 pd=1.5 as=0.35 ps=2.7 w=1 l=1
+X4 VDD SF_IB test_net VDD sky130_fd_pr__pfet_01v8_lvt ad=0.35 pd=2.7 as=0.25 ps=1.5 w=1 l=1
+X5 a_5460_10# a_4350_10# VDD VDD sky130_fd_pr__pfet_01v8_lvt ad=0.175 pd=1.35 as=0.35 ps=2.7 w=1 l=2
+X6 a_3860_n520# VBIAS a_3860_n1150# GND sky130_fd_pr__nfet_01v8_lvt ad=0.35 pd=2.7 as=1.76 ps=8.8 w=1 l=0.8
+X7 VDD a_4120_n520# a_4600_n810# GND sky130_fd_pr__nfet_01v8_lvt ad=0.3 pd=2.6 as=0.25 ps=1.5 w=1 l=1
+X8 a_4350_10# a_3860_n520# a_3860_n520# VDD sky130_fd_pr__pfet_01v8_lvt ad=0.175 pd=1.35 as=0.35 ps=2.7 w=1 l=2
+X9 a_4120_n750# AMP_IN a_4050_n2590# GND sky130_fd_pr__nfet_01v8_lvt ad=2 pd=8.8 as=1.4 ps=7.4 w=7 l=0.15
+X10 GND GND GND GND sky130_fd_pr__nfet_01v8_lvt ad=3.12 pd=7.15 as=0 ps=0 w=2 l=3.35
+X11 a_4120_n520# a_3860_n520# a_5460_10# VDD sky130_fd_pr__pfet_01v8_lvt ad=0.35 pd=2.7 as=0.175 ps=1.35 w=1 l=2
+X12 GND NB1 a_4050_n2590# GND sky130_fd_pr__nfet_01v8_lvt ad=0.42 pd=3.1 as=0.42 ps=3.1 w=1.2 l=1
+X13 a_5750_n920# ROW_SEL PIX_OUT GND sky130_fd_pr__nfet_01v8_lvt ad=0.6 pd=2.95 as=5.4 ps=9.4 w=2 l=1
+X14 a_4050_n2590# VREF a_3860_n1150# GND sky130_fd_pr__nfet_01v8_lvt ad=1.4 pd=7.4 as=1.76 ps=8.8 w=7 l=0.15
+X15 a_4600_n810# NB2 GND GND sky130_fd_pr__nfet_01v8_lvt ad=0.25 pd=1.5 as=0.5 ps=3 w=1 l=1.15
+X16 AMP_IN a_4600_n810# sky130_fd_pr__cap_mim_m3_1 l=2 w=2
+X17 VDD a_4350_10# a_4350_10# VDD sky130_fd_pr__pfet_01v8_lvt ad=0.35 pd=2.7 as=0.175 ps=1.35 w=1 l=2
+X18 VDD test_net a_5750_n920# GND sky130_fd_pr__nfet_01v8_lvt ad=0.35 pd=2.7 as=0.6 ps=2.95 w=1 l=0.15
+X19 AMP_IN CSA_VREF a_4600_n810# VDD sky130_fd_pr__pfet_01v8_lvt ad=0.294 pd=2.24 as=0.273 ps=2.14 w=0.42 l=8
+X20 GND GND GND GND sky130_fd_pr__nfet_01v8_lvt ad=10.7 pd=15.9 as=0 ps=0 w=2.6 l=0.35
+C0 gring AMP_IN 3.09f
+C1 gring GND 3.71f
+C2 NB1 GND 2.78f
+C3 PIX_OUT GND 2.6f
+C4 ROW_SEL GND 2.01f
+C5 AMP_IN GND 6.01f
+C6 VDD GND 7.16f
+.ends
+
+.subckt x3x3_array VBIAS VREF NB2 VDD SF_IB CSA_VREF NB1 ROW_SEL0 GND ROW_SEL1 ROW_SEL2
++ PIX0_IN GRING PIX1_IN PIX2_IN PIX3_IN PIX4_IN PIX5_IN PIX6_IN PIX_OUT0 PIX7_IN PIX_OUT1
++ PIX8_IN PIX_OUT2 ARRAY_OUT COL_SEL0 COL_SEl1 COL_SEL2
+Xpixel_0 GRING pixel_0/test_net VDD GND VREF ROW_SEL0 NB1 VBIAS NB2 PIX0_IN SF_IB
++ PIX_OUT0 CSA_VREF pixel
+Xpixel_1 GRING pixel_1/test_net VDD GND VREF ROW_SEL0 NB1 VBIAS NB2 PIX1_IN SF_IB
++ PIX_OUT1 CSA_VREF pixel
+Xpixel_2 GRING pixel_2/test_net VDD GND VREF ROW_SEL0 NB1 VBIAS NB2 PIX2_IN SF_IB
++ PIX_OUT2 CSA_VREF pixel
+Xpixel_3 GRING pixel_3/test_net VDD GND VREF ROW_SEL1 NB1 VBIAS NB2 PIX3_IN SF_IB
++ PIX_OUT0 CSA_VREF pixel
+Xpixel_4 GRING pixel_4/test_net VDD GND VREF ROW_SEL1 NB1 VBIAS NB2 PIX4_IN SF_IB
++ PIX_OUT1 CSA_VREF pixel
+Xpixel_5 GRING pixel_5/test_net VDD GND VREF ROW_SEL1 NB1 VBIAS NB2 PIX5_IN SF_IB
++ PIX_OUT2 CSA_VREF pixel
+Xpixel_6 GRING pixel_6/test_net VDD GND VREF ROW_SEL2 NB1 VBIAS NB2 PIX6_IN SF_IB
++ PIX_OUT0 CSA_VREF pixel
+Xpixel_7 GRING pixel_7/test_net VDD GND VREF ROW_SEL2 NB1 VBIAS NB2 PIX7_IN SF_IB
++ PIX_OUT1 CSA_VREF pixel
+Xpixel_8 GRING pixel_8/test_net VDD GND VREF ROW_SEL2 NB1 VBIAS NB2 PIX8_IN SF_IB
++ PIX_OUT2 CSA_VREF pixel
+X0 PIX_OUT2 COL_SEL2 ARRAY_OUT GND sky130_fd_pr__nfet_01v8_lvt ad=4 pd=17 as=3.2 ps=16.8 w=8 l=2
+X1 PIX_OUT1 COL_SEl1 ARRAY_OUT GND sky130_fd_pr__nfet_01v8_lvt ad=4 pd=17 as=3.2 ps=16.8 w=8 l=2
+X2 PIX_OUT0 COL_SEL0 ARRAY_OUT GND sky130_fd_pr__nfet_01v8_lvt ad=4 pd=17 as=3.2 ps=16.8 w=8 l=2
+C0 NB1 VDD 2f
+C1 SF_IB NB1 4.07f
+C2 GRING VDD 6.12f
+C3 ARRAY_OUT GND 7.81f
+C4 GRING GND 11.8f
+C5 PIX_OUT2 GND 10.7f
+C6 PIX8_IN GND 5.92f
+C7 NB1 GND 19.9f
+C8 PIX_OUT1 GND 9.76f
+C9 ROW_SEL2 GND 5.98f
+C10 PIX7_IN GND 5.8f
+C11 CSA_VREF GND 18.7f
+C12 SF_IB GND 4.57f
+C13 VDD GND 90.3f
+C14 PIX_OUT0 GND 9.8f
+C15 PIX6_IN GND 5.8f
+C16 PIX5_IN GND 5.95f
+C17 ROW_SEL1 GND 6f
+C18 PIX4_IN GND 5.82f
+C19 NB2 GND 20.8f
+C20 VREF GND 14.6f
+C21 VBIAS GND 12.3f
+C22 PIX3_IN GND 5.82f
+C23 PIX2_IN GND 5.9f
+C24 ROW_SEL0 GND 6f
+C25 PIX1_IN GND 5.75f
+C26 PIX0_IN GND 5.75f
+.ends
+

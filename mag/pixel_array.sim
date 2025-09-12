@@ -1,0 +1,469 @@
+| units: 500000 tech: sky130A format: MIT
+x GND GND GND GND d=140000,1500 l=400 w=400 x=2320 y=161 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=230 y=2361 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_0/a_4120_n750# pixel_0/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=320 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_4600_n810# GND pixel_0/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=2330 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_0/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=2630 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/a_4350_10# VDD pixel_0/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=1260 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_0/a_3860_n1150# pixel_0/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=60 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_4120_n520# pixel_0/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=800 y=1991 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_3860_n520# pixel_0/a_3860_n520# pixel_0/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=150 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x PIX0_IN pixel_0/a_4050_n2590# pixel_0/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=330 y=481 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=1450 y=831 sky130_fd_pr__nfet_01v8_lvt
+x pixel_0/a_3860_n520# pixel_0/a_5460_10# pixel_0/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=1730 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_0/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=320 y=111 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL0 PIX_OUT0 pixel_0/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=1950 y=1581 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_0/a_3860_n1150# pixel_0/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=220 y=481 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_0/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=800 y=1661 sky130_fd_pr__nfet_01v8_lvt
+x PIX0_IN pixel_0/a_4600_n810# s=233000,2320 l=400 w=400 x=1540 y=1891 sky130_fd_pr__cap_mim_m3_1
+x pixel_0/a_4350_10# pixel_0/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=620 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_0/test_net pixel_0/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=1950 y=1971 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_0/a_4600_n810# PIX0_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=1220 y=2381 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=850 y=341 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=5320 y=161 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=3230 y=2361 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_1/a_4120_n750# pixel_1/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=3320 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_4600_n810# GND pixel_1/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=5330 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_1/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=5630 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/a_4350_10# VDD pixel_1/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=4260 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_1/a_3860_n1150# pixel_1/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=3060 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_4120_n520# pixel_1/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=3800 y=1991 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_3860_n520# pixel_1/a_3860_n520# pixel_1/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=3150 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x PIX1_IN pixel_1/a_4050_n2590# pixel_1/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=3330 y=481 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=4450 y=831 sky130_fd_pr__nfet_01v8_lvt
+x pixel_1/a_3860_n520# pixel_1/a_5460_10# pixel_1/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=4730 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_1/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=3320 y=111 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL0 PIX_OUT1 pixel_1/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=4950 y=1581 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_1/a_3860_n1150# pixel_1/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=3220 y=481 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_1/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=3800 y=1661 sky130_fd_pr__nfet_01v8_lvt
+x PIX1_IN pixel_1/a_4600_n810# s=233000,2320 l=400 w=400 x=4540 y=1891 sky130_fd_pr__cap_mim_m3_1
+x pixel_1/a_4350_10# pixel_1/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=3620 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_1/test_net pixel_1/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=4950 y=1971 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_1/a_4600_n810# PIX1_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=4220 y=2381 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=3850 y=341 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=8320 y=161 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=6230 y=2361 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_2/a_4120_n750# pixel_2/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=6320 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_4600_n810# GND pixel_2/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=8330 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_2/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=8630 y=2681 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/a_4350_10# VDD pixel_2/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=7260 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_2/a_3860_n1150# pixel_2/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=6060 y=2021 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_4120_n520# pixel_2/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=6800 y=1991 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_3860_n520# pixel_2/a_3860_n520# pixel_2/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=6150 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x PIX2_IN pixel_2/a_4050_n2590# pixel_2/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=6330 y=481 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=7450 y=831 sky130_fd_pr__nfet_01v8_lvt
+x pixel_2/a_3860_n520# pixel_2/a_5460_10# pixel_2/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=7730 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_2/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=6320 y=111 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL0 PIX_OUT2 pixel_2/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=7950 y=1581 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_2/a_3860_n1150# pixel_2/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=6220 y=481 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_2/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=6800 y=1661 sky130_fd_pr__nfet_01v8_lvt
+x PIX2_IN pixel_2/a_4600_n810# s=233000,2320 l=400 w=400 x=7540 y=1891 sky130_fd_pr__cap_mim_m3_1
+x pixel_2/a_4350_10# pixel_2/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=6620 y=2710 sky130_fd_pr__pfet_01v8_lvt
+x pixel_2/test_net pixel_2/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=7950 y=1971 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_2/a_4600_n810# PIX2_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=7220 y=2381 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=6850 y=341 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=2320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_3/a_4120_n750# pixel_3/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_4600_n810# GND pixel_3/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=2330 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_3/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=2630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/a_4350_10# VDD pixel_3/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=1260 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_3/a_3860_n1150# pixel_3/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=60 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_4120_n520# pixel_3/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=800 y=-1009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_3860_n520# pixel_3/a_3860_n520# pixel_3/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=150 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x PIX3_IN pixel_3/a_4050_n2590# pixel_3/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=1450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_3/a_3860_n520# pixel_3/a_5460_10# pixel_3/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=1730 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_3/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL1 PIX_OUT0 pixel_3/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=1950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_3/a_3860_n1150# pixel_3/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_3/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x PIX3_IN pixel_3/a_4600_n810# s=233000,2320 l=400 w=400 x=1540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x pixel_3/a_4350_10# pixel_3/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=620 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_3/test_net pixel_3/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=1950 y=-1029 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_3/a_4600_n810# PIX3_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=1220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=5320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=3230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_4/a_4120_n750# pixel_4/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=3320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_4600_n810# GND pixel_4/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=5330 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_4/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=5630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/a_4350_10# VDD pixel_4/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=4260 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_4/a_3860_n1150# pixel_4/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=3060 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_4120_n520# pixel_4/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=3800 y=-1009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_3860_n520# pixel_4/a_3860_n520# pixel_4/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=3150 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x PIX4_IN pixel_4/a_4050_n2590# pixel_4/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=3330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=4450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_4/a_3860_n520# pixel_4/a_5460_10# pixel_4/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=4730 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_4/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=3320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL1 PIX_OUT1 pixel_4/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=4950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_4/a_3860_n1150# pixel_4/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=3220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_4/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=3800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x PIX4_IN pixel_4/a_4600_n810# s=233000,2320 l=400 w=400 x=4540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x pixel_4/a_4350_10# pixel_4/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=3620 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_4/test_net pixel_4/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=4950 y=-1029 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_4/a_4600_n810# PIX4_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=4220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=3850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=8320 y=-2839 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=6230 y=-639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_5/a_4120_n750# pixel_5/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=6320 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_4600_n810# GND pixel_5/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=8330 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_5/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=8630 y=-319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/a_4350_10# VDD pixel_5/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=7260 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_5/a_3860_n1150# pixel_5/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=6060 y=-979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_4120_n520# pixel_5/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=6800 y=-1009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_3860_n520# pixel_5/a_3860_n520# pixel_5/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=6150 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x PIX5_IN pixel_5/a_4050_n2590# pixel_5/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=6330 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=7450 y=-2169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_5/a_3860_n520# pixel_5/a_5460_10# pixel_5/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=7730 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_5/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=6320 y=-2889 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL1 PIX_OUT2 pixel_5/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=7950 y=-1419 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_5/a_3860_n1150# pixel_5/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=6220 y=-2519 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_5/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=6800 y=-1339 sky130_fd_pr__nfet_01v8_lvt
+x PIX5_IN pixel_5/a_4600_n810# s=233000,2320 l=400 w=400 x=7540 y=-1109 sky130_fd_pr__cap_mim_m3_1
+x pixel_5/a_4350_10# pixel_5/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=6620 y=-290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_5/test_net pixel_5/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=7950 y=-1029 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_5/a_4600_n810# PIX5_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=7220 y=-619 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=6850 y=-2659 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=2320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_6/a_4120_n750# pixel_6/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_4600_n810# GND pixel_6/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=2330 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_6/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=2630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/a_4350_10# VDD pixel_6/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=1260 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_6/a_3860_n1150# pixel_6/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=60 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_4120_n520# pixel_6/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=800 y=-4009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_3860_n520# pixel_6/a_3860_n520# pixel_6/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=150 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x PIX6_IN pixel_6/a_4050_n2590# pixel_6/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=1450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_6/a_3860_n520# pixel_6/a_5460_10# pixel_6/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=1730 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_6/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL2 PIX_OUT0 pixel_6/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=1950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_6/a_3860_n1150# pixel_6/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_6/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x PIX6_IN pixel_6/a_4600_n810# s=233000,2320 l=400 w=400 x=1540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x pixel_6/a_4350_10# pixel_6/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=620 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_6/test_net pixel_6/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=1950 y=-4029 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_6/a_4600_n810# PIX6_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=1220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=5320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=3230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_7/a_4120_n750# pixel_7/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=3320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_4600_n810# GND pixel_7/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=5330 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_7/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=5630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/a_4350_10# VDD pixel_7/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=4260 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_7/a_3860_n1150# pixel_7/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=3060 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_4120_n520# pixel_7/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=3800 y=-4009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_3860_n520# pixel_7/a_3860_n520# pixel_7/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=3150 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x PIX7_IN pixel_7/a_4050_n2590# pixel_7/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=3330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=4450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_7/a_3860_n520# pixel_7/a_5460_10# pixel_7/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=4730 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_7/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=3320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL2 PIX_OUT1 pixel_7/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=4950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_7/a_3860_n1150# pixel_7/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=3220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_7/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=3800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x PIX7_IN pixel_7/a_4600_n810# s=233000,2320 l=400 w=400 x=4540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x pixel_7/a_4350_10# pixel_7/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=3620 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_7/test_net pixel_7/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=4950 y=-4029 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_7/a_4600_n810# PIX7_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=4220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=3850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=140000,1500 l=400 w=400 x=8320 y=-5839 sky130_fd_pr__nfet_01v8_lvt
+x VDD VDD VDD VDD d=11700,440 l=130 w=130 x=6230 y=-3639 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_8/a_4120_n750# pixel_8/a_4120_n520# GND s=79800,1760 d=14000,540 l=160 w=200 x=6320 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_4600_n810# GND pixel_8/test_net VDD s=14000,540 d=10000,300 l=200 w=200 x=8330 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x SF_IB pixel_8/test_net VDD VDD s=10000,300 d=14000,540 l=200 w=200 x=8630 y=-3319 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/a_4350_10# VDD pixel_8/a_5460_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=7260 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x VBIAS pixel_8/a_3860_n1150# pixel_8/a_3860_n520# GND s=70400,1760 d=14000,540 l=160 w=200 x=6060 y=-3979 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_4120_n520# pixel_8/a_4600_n810# VDD GND s=10000,300 d=12000,520 l=200 w=200 x=6800 y=-4009 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_3860_n520# pixel_8/a_3860_n520# pixel_8/a_4350_10# VDD s=14000,540 d=7000,270 l=400 w=200 x=6150 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x PIX8_IN pixel_8/a_4050_n2590# pixel_8/a_4120_n750# GND s=56000,1480 d=79800,1760 l=30 w=1400 x=6330 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x GND GND GND GND d=124775,1430 l=670 w=400 x=7450 y=-5169 sky130_fd_pr__nfet_01v8_lvt
+x pixel_8/a_3860_n520# pixel_8/a_5460_10# pixel_8/a_4120_n520# VDD s=7000,270 d=14000,540 l=400 w=200 x=7730 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x NB1 pixel_8/a_4050_n2590# GND GND s=16800,620 d=16800,620 l=200 w=240 x=6320 y=-5889 sky130_fd_pr__nfet_01v8_lvt
+x ROW_SEL2 PIX_OUT2 pixel_8/a_5750_n920# GND s=216000,1880 d=24000,590 l=200 w=400 x=7950 y=-4419 sky130_fd_pr__nfet_01v8_lvt
+x VREF pixel_8/a_3860_n1150# pixel_8/a_4050_n2590# GND s=70400,1760 d=56000,1480 l=30 w=1400 x=6220 y=-5519 sky130_fd_pr__nfet_01v8_lvt
+x NB2 GND pixel_8/a_4600_n810# GND s=20000,600 d=10000,300 l=230 w=200 x=6800 y=-4339 sky130_fd_pr__nfet_01v8_lvt
+x PIX8_IN pixel_8/a_4600_n810# s=233000,2320 l=400 w=400 x=7540 y=-4109 sky130_fd_pr__cap_mim_m3_1
+x pixel_8/a_4350_10# pixel_8/a_4350_10# VDD VDD s=7000,270 d=14000,540 l=400 w=200 x=6620 y=-3290 sky130_fd_pr__pfet_01v8_lvt
+x pixel_8/test_net pixel_8/a_5750_n920# VDD GND s=24000,590 d=14000,540 l=30 w=200 x=7950 y=-4029 sky130_fd_pr__nfet_01v8_lvt
+x CSA_VREF pixel_8/a_4600_n810# PIX8_IN VDD s=10920,428 d=11760,448 l=1600 w=84 x=7220 y=-3619 sky130_fd_pr__pfet_01v8_lvt
+x GND GND GND GND d=428600,3180 l=70 w=520 x=6850 y=-5659 sky130_fd_pr__nfet_01v8_lvt
+x COL_SEL2 ARRAY_OUT PIX_OUT2 GND s=128000,3360 d=160000,3400 l=400 w=1600 x=6540 y=-6799 sky130_fd_pr__nfet_01v8_lvt
+x COL_SEl1 ARRAY_OUT PIX_OUT1 GND s=128000,3360 d=160000,3400 l=400 w=1600 x=3540 y=-6799 sky130_fd_pr__nfet_01v8_lvt
+x COL_SEL0 ARRAY_OUT PIX_OUT0 GND s=128000,3360 d=160000,3400 l=400 w=1600 x=540 y=-6799 sky130_fd_pr__nfet_01v8_lvt
+C PIX3_IN GRING 3.1
+C PIX6_IN GRING 3.1
+C GRING SF_IB 2.8
+C NB1 SF_IB 4.1
+C CSA_VREF SF_IB 8.4
+C NB2 VDD 4.0
+C PIX5_IN GRING 3.1
+C GRING PIX_OUT0 4.5
+C GRING PIX_OUT1 4.5
+C VREF VDD 4.1
+C GRING PIX7_IN 3.1
+C NB2 VBIAS 3.1
+C PIX_OUT2 GRING 4.4
+C GRING VDD 7.9
+C PIX0_IN GRING 3.1
+C NB1 VDD 2.0
+C VBIAS VDD 4.0
+C PIX2_IN GRING 3.1
+C CSA_VREF VDD 9.7
+C VBIAS VREF 4.5
+C GRING PIX1_IN 3.1
+C NB1 GRING 2.8
+C GRING PIX8_IN 3.1
+C VDD SF_IB 9.2
+C PIX4_IN GRING 3.1
+C ARRAY_OUT0 7.8
+R ARRAY_OUT 8070
+R COL_SEL2 274
+R COL_SEl1 274
+R COL_SEL0 274
+C GRING0 11.8
+= GRING pixel_2/gring
+= GRING pixel_8/gring
+= GRING pixel_1/gring
+= GRING pixel_0/gring
+= GRING pixel_5/gring
+= GRING pixel_4/gring
+= GRING pixel_3/gring
+= GRING pixel_6/gring
+= GRING pixel_7/gring
+C PIX_OUT20 10.7
+R PIX_OUT2 3188
+= PIX_OUT2 pixel_2/PIX_OUT
+= PIX_OUT2 pixel_5/PIX_OUT
+= PIX_OUT2 pixel_8/PIX_OUT
+C PIX8_IN0 5.9
+R PIX8_IN 3269
+= PIX8_IN pixel_8/AMP_IN
+R pixel_8/test_net 1241
+R pixel_8/a_5750_n920# 607
+R pixel_8/a_4050_n2590# 3127
+R pixel_8/a_4120_n750# 2082
+R pixel_8/a_3860_n1150# 2394
+R pixel_8/a_4600_n810# 1299
+R pixel_8/a_4120_n520# 1912
+R pixel_8/a_5460_10# 563
+R pixel_8/a_4350_10# 1200
+R pixel_8/a_3860_n520# 2541
+C NB10 19.9
+R NB1 5857
+= NB1 pixel_0/NB1
+= NB1 pixel_2/NB1
+= NB1 pixel_1/NB1
+= NB1 pixel_3/NB1
+= NB1 pixel_5/NB1
+= NB1 pixel_4/NB1
+= NB1 pixel_6/NB1
+= NB1 pixel_8/NB1
+= NB1 pixel_7/NB1
+C PIX_OUT10 9.8
+R PIX_OUT1 3188
+= PIX_OUT1 pixel_1/PIX_OUT
+= PIX_OUT1 pixel_4/PIX_OUT
+= PIX_OUT1 pixel_7/PIX_OUT
+C ROW_SEL20 6.0
+R ROW_SEL2 974
+= ROW_SEL2 pixel_6/ROW_SEL
+= ROW_SEL2 pixel_8/ROW_SEL
+= ROW_SEL2 pixel_7/ROW_SEL
+C PIX7_IN0 5.8
+R PIX7_IN 3269
+= PIX7_IN pixel_7/AMP_IN
+C CSA_VREF0 18.7
+R CSA_VREF 6904
+= CSA_VREF pixel_0/CSA_VREF
+= CSA_VREF pixel_2/CSA_VREF
+= CSA_VREF pixel_1/CSA_VREF
+= CSA_VREF pixel_3/CSA_VREF
+= CSA_VREF pixel_5/CSA_VREF
+= CSA_VREF pixel_4/CSA_VREF
+= CSA_VREF pixel_6/CSA_VREF
+= CSA_VREF pixel_8/CSA_VREF
+= CSA_VREF pixel_7/CSA_VREF
+R pixel_7/test_net 1241
+C SF_IB0 4.6
+R SF_IB 2902
+= SF_IB pixel_0/SF_IB
+= SF_IB pixel_2/SF_IB
+= SF_IB pixel_1/SF_IB
+= SF_IB pixel_3/SF_IB
+= SF_IB pixel_5/SF_IB
+= SF_IB pixel_4/SF_IB
+= SF_IB pixel_6/SF_IB
+= SF_IB pixel_8/SF_IB
+= SF_IB pixel_7/SF_IB
+C VDD0 90.3
+R VDD 108047
+= VDD pixel_0/VDD
+= VDD pixel_2/VDD
+= VDD pixel_1/VDD
+= VDD pixel_3/VDD
+= VDD pixel_5/VDD
+= VDD pixel_4/VDD
+= VDD pixel_6/VDD
+= VDD pixel_8/VDD
+= VDD pixel_7/VDD
+R pixel_7/a_5750_n920# 607
+R pixel_7/a_4050_n2590# 3127
+R pixel_7/a_4120_n750# 2082
+R pixel_7/a_3860_n1150# 2394
+R pixel_7/a_4600_n810# 1299
+R pixel_7/a_4120_n520# 1912
+R pixel_7/a_5460_10# 563
+R pixel_7/a_4350_10# 1200
+R pixel_7/a_3860_n520# 2541
+C PIX_OUT00 9.8
+R PIX_OUT0 3188
+= PIX_OUT0 pixel_0/PIX_OUT
+= PIX_OUT0 pixel_3/PIX_OUT
+= PIX_OUT0 pixel_6/PIX_OUT
+C PIX6_IN0 5.8
+R PIX6_IN 3269
+= PIX6_IN pixel_6/AMP_IN
+R pixel_6/test_net 1241
+R GND 66489
+= GND pixel_2/GND
+= GND pixel_1/GND
+= GND pixel_0/GND
+= GND pixel_5/GND
+= GND pixel_4/GND
+= GND pixel_3/GND
+= GND pixel_8/GND
+= GND VSUBS
+= GND pixel_7/GND
+= GND m1_2860_n5910#
+= GND pixel_6/GND
+R pixel_6/a_5750_n920# 607
+R pixel_6/a_4050_n2590# 3127
+R pixel_6/a_4120_n750# 2082
+R pixel_6/a_3860_n1150# 2394
+R pixel_6/a_4600_n810# 1299
+R pixel_6/a_4120_n520# 1912
+R pixel_6/a_5460_10# 563
+R pixel_6/a_4350_10# 1200
+R pixel_6/a_3860_n520# 2541
+C PIX5_IN0 5.9
+R PIX5_IN 3269
+= PIX5_IN pixel_5/AMP_IN
+R pixel_5/test_net 1241
+R pixel_5/a_5750_n920# 607
+R pixel_5/a_4050_n2590# 3127
+R pixel_5/a_4120_n750# 2082
+R pixel_5/a_3860_n1150# 2394
+R pixel_5/a_4600_n810# 1299
+R pixel_5/a_4120_n520# 1912
+R pixel_5/a_5460_10# 563
+R pixel_5/a_4350_10# 1200
+R pixel_5/a_3860_n520# 2541
+C ROW_SEL10 6.0
+R ROW_SEL1 974
+= ROW_SEL1 pixel_3/ROW_SEL
+= ROW_SEL1 pixel_5/ROW_SEL
+= ROW_SEL1 pixel_4/ROW_SEL
+C PIX4_IN0 5.8
+R PIX4_IN 3269
+= PIX4_IN pixel_4/AMP_IN
+R pixel_4/test_net 1241
+R pixel_4/a_5750_n920# 607
+R pixel_4/a_4050_n2590# 3127
+R pixel_4/a_4120_n750# 2082
+R pixel_4/a_3860_n1150# 2394
+R pixel_4/a_4600_n810# 1299
+R pixel_4/a_4120_n520# 1912
+R pixel_4/a_5460_10# 563
+R pixel_4/a_4350_10# 1200
+R pixel_4/a_3860_n520# 2541
+C NB20 20.8
+R NB2 2438
+= NB2 pixel_2/NB2
+= NB2 pixel_5/NB2
+= NB2 pixel_8/NB2
+= NB2 pixel_1/NB2
+= NB2 pixel_4/NB2
+= NB2 pixel_7/NB2
+= NB2 pixel_0/NB2
+= NB2 pixel_6/NB2
+= NB2 pixel_3/NB2
+C VREF0 14.6
+R VREF 24361
+= VREF pixel_2/VREF
+= VREF pixel_5/VREF
+= VREF pixel_8/VREF
+= VREF pixel_1/VREF
+= VREF pixel_4/VREF
+= VREF pixel_7/VREF
+= VREF pixel_0/VREF
+= VREF pixel_6/VREF
+= VREF pixel_3/VREF
+C VBIAS0 12.3
+R VBIAS 3320
+= VBIAS pixel_2/VBIAS
+= VBIAS pixel_5/VBIAS
+= VBIAS pixel_8/VBIAS
+= VBIAS pixel_1/VBIAS
+= VBIAS pixel_4/VBIAS
+= VBIAS pixel_7/VBIAS
+= VBIAS pixel_0/VBIAS
+= VBIAS pixel_6/VBIAS
+= VBIAS pixel_3/VBIAS
+C PIX3_IN0 5.8
+R PIX3_IN 3269
+= PIX3_IN pixel_3/AMP_IN
+R pixel_3/test_net 1241
+R pixel_3/a_5750_n920# 607
+R pixel_3/a_4050_n2590# 3127
+R pixel_3/a_4120_n750# 2082
+R pixel_3/a_3860_n1150# 2394
+R pixel_3/a_4600_n810# 1299
+R pixel_3/a_4120_n520# 1912
+R pixel_3/a_5460_10# 563
+R pixel_3/a_4350_10# 1200
+R pixel_3/a_3860_n520# 2541
+C PIX2_IN0 5.9
+R PIX2_IN 3269
+= PIX2_IN pixel_2/AMP_IN
+R pixel_2/test_net 1241
+R pixel_2/a_5750_n920# 607
+R pixel_2/a_4050_n2590# 3127
+R pixel_2/a_4120_n750# 2082
+R pixel_2/a_3860_n1150# 2394
+R pixel_2/a_4600_n810# 1299
+R pixel_2/a_4120_n520# 1912
+R pixel_2/a_5460_10# 563
+R pixel_2/a_4350_10# 1200
+R pixel_2/a_3860_n520# 2541
+C ROW_SEL00 6.0
+R ROW_SEL0 974
+= ROW_SEL0 pixel_0/ROW_SEL
+= ROW_SEL0 pixel_2/ROW_SEL
+= ROW_SEL0 pixel_1/ROW_SEL
+C PIX1_IN0 5.8
+R PIX1_IN 3269
+= PIX1_IN pixel_1/AMP_IN
+R pixel_1/test_net 1241
+R pixel_1/a_5750_n920# 607
+R pixel_1/a_4050_n2590# 3127
+R pixel_1/a_4120_n750# 2082
+R pixel_1/a_3860_n1150# 2394
+R pixel_1/a_4600_n810# 1299
+R pixel_1/a_4120_n520# 1912
+R pixel_1/a_5460_10# 563
+R pixel_1/a_4350_10# 1200
+R pixel_1/a_3860_n520# 2541
+C PIX0_IN0 5.8
+R PIX0_IN 3269
+= PIX0_IN pixel_0/AMP_IN
+R pixel_0/test_net 1241
+R pixel_0/a_5750_n920# 607
+R pixel_0/a_4050_n2590# 3127
+R pixel_0/a_4120_n750# 2082
+R pixel_0/a_3860_n1150# 2394
+R pixel_0/a_4600_n810# 1299
+R pixel_0/a_4120_n520# 1912
+R pixel_0/a_5460_10# 563
+R pixel_0/a_4350_10# 1200
+R pixel_0/a_3860_n520# 2541

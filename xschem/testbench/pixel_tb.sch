@@ -1,4 +1,4 @@
-v {xschem version=3.1.0 file_version=1.2
+v {xschem version=3.4.5 file_version=1.2
 }
 G {}
 K {}
@@ -193,7 +193,7 @@ C {devices/lab_pin.sym} 840 100 1 1 {name=l9 sig_type=std_logic lab=vbias}
 C {devices/lab_pin.sym} 700 -10 3 1 {name=l22 sig_type=std_logic lab=PLUS}
 C {devices/vdd.sym} 820 -110 0 0 {name=l27 lab=VDD}
 C {devices/gnd.sym} 750 -200 0 0 {name=l28 lab=GND}
-C {devices/vsource.sym} 840 -390 0 0 {name=V5 net_name=true value="dc=1.8" PULSE(0 1.8 20m 20u 20u 50m)"}
+C {devices/vsource.sym} 840 -390 0 0 {name=V5 net_name=true value="PULSE(0 1.8 20m 20u 20u 50m)"}
 C {devices/gnd.sym} 840 -360 0 0 {name=l34 lab=GND}
 C {devices/lab_pin.sym} 870 -450 2 0 {name=l35 sig_type=std_logic lab=row_sel}
 C {devices/vdd.sym} 520 -110 0 0 {name=l21 lab=VDD}
@@ -316,3 +316,9 @@ C {devices/ammeter.sym} 1080 130 0 0 {name=Vmeas1}
 C {csa.sym} 860 0 0 0 {name=x1}
 C {devices/lab_pin.sym} 670 120 0 0 {name=p2 sig_type=std_logic lab=node1}
 C {devices/lab_pin.sym} 720 260 2 0 {name=p1 sig_type=std_logic lab=gring}
+C {devices/capa.sym} 1490 70 0 0 {name=C2
+m=1
+value=330f
+footprint=1206
+device="ceramic capacitor"}
+C {devices/gnd.sym} 1490 100 0 0 {name=l8 lab=GND}
